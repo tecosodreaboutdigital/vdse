@@ -6469,9 +6469,9 @@ Lacuna
 
 - faltam casos de limite de WIP e de gargalo
 #### Os casos
+BUSCAR NOS CASOS
 RÓTULO
-POP
-·
+PROCEDIMENTO · ESCOLHA UM POP PARA VER OS PASSOS
 Evite
 C01 · fonte grau A
 ##### Knight Capital, 2012: implantação incorreta reativa função antiga

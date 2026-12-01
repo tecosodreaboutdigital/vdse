@@ -131,12 +131,18 @@ def chip(c, escuro=False):
     ev = ' · evidência' if c['evidencia'] else ''
     return f'<span class="fe-chip" style="{cor}">{ROT[c["rotulo"]]}{ev}</span>'
 
+def nz(t):
+    import unicodedata
+    t = unicodedata.normalize('NFD', str(t).lower())
+    return re.sub(r'\s+', ' ', ''.join(ch for ch in t if unicodedata.category(ch) != 'Mn')).strip()
+
 def card(c, num):
     pops = ' '.join(p['pop'] for p in c['pops'])
     passos = ' '.join(f'{p["pop"]}-{n}' for p in c['pops'] for n in p['passos'])
     dims = ' '.join('d' + d for d in c['dimensoes'])
     ferr = ' '.join(re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-') for f in c['ferramentas'])
-    H = [f'<article class="caso" id="caso-{c["id"].lower()}" data-rot="{c["rotulo"]}" data-pops="{pops}" data-passos="{passos}" data-dims="{dims}" data-ferr="{ferr}">',
+    busca = E(nz(' '.join([c['id'], c['titulo']['pt'], c['resumo']['pt'], c['correcao']['pt'], c['licao']['pt'], ' '.join(c['ferramentas']), ' '.join(f['rotulo'] for f in c['fontes'])])))
+    H = [f'<article class="caso" id="caso-{c["id"].lower()}" data-rot="{c["rotulo"]}" data-pops="{pops}" data-passos="{passos}" data-dims="{dims}" data-ferr="{ferr}" data-busca="{busca}">',
          f'<div class="fe-topo">{chip(c)}<span class="fe-id">{c["id"]} · fonte grau {E(c["confianca"])}</span></div>',
          f'<h4>{E(cab_titulo(c))}</h4>']
     rot_res = 'O que descreve' if c['rotulo'] == 'faca' else 'O que aconteceu'
@@ -191,15 +197,39 @@ CSS = """<style id="vdse-fe-css">
 #faca-evite .fe-onde a,#faca-evite .fe-meta a,#faca-evite .fe-fonte a{color:#A9541F}
 #faca-evite .fe-meta,#faca-evite .fe-fonte{font-size:13px!important;color:#686C6F!important}
 #faca-evite .fe-pend{font-size:13px!important;color:#8A4416!important;background:#F6F4F0;border-radius:6px;padding:6px 9px}
-#faca-evite .fe-filtros{display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border-radius:12px;padding:16px 18px;margin-top:26px}
-#faca-evite .fe-linha{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
-#faca-evite .fe-linha>span{font-size:12px;font-weight:600;letter-spacing:.07em;color:#686C6F;min-width:88px}
-#faca-evite .fe-pill{font:600 13px/1 'Inter',Arial,sans-serif;min-height:36px;padding:0 13px;border-radius:999px;border:0;background:#ECE8E1;color:#24282C;cursor:pointer}
-#faca-evite .fe-pill:hover{background:#DDD8CF}
-#faca-evite .fe-passos,#faca-evite .fe-mais{display:none}
-.fe-mais-on #faca-evite .fe-mais{display:flex}
-#faca-evite .fe-rodape{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:14px;color:#3B4045}
-#faca-evite .fe-txt{font:600 13px/1 'Inter',Arial,sans-serif;background:none;border:0;color:#A9541F;cursor:pointer;padding:8px 0;min-height:36px}
+#faca-evite .fe-filtros{display:flex;flex-direction:column;gap:18px;background:#FFFFFF;border-radius:12px;padding:22px 24px;margin-top:22px}
+#faca-evite .fx-topo{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:16px 28px;align-items:end}
+@media (max-width:820px){#faca-evite .fx-topo{grid-template-columns:1fr}}
+#faca-evite .fx-lab{display:block;font-size:12px;font-weight:600;letter-spacing:.07em;color:#686C6F;margin:0 0 8px}
+#faca-evite .fx-busca{width:100%;box-sizing:border-box;min-height:46px;border:0;border-radius:8px;background:#F6F4F0;padding:0 14px;font:400 15px 'Inter',Arial,sans-serif;color:#24282C}
+#faca-evite .fx-busca:focus{outline:2px solid #24282C;outline-offset:1px}
+#faca-evite .fx-tabs,#faca-evite .fx-chks,#faca-evite .fx-passos{display:flex;flex-wrap:wrap;gap:6px}
+#faca-evite .fx-tab,#faca-evite .fx-chk,#faca-evite .fx-passo,#faca-evite .fx-on{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 14px;border:0;border-radius:6px;background:#F6F4F0;color:#24282C;font:600 14px/1.2 'Inter',Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+#faca-evite .fx-tab:hover,#faca-evite .fx-chk:hover,#faca-evite .fx-passo:hover,#faca-evite .fx-pop:hover{background:#ECE8E1}
+#faca-evite .fx-n{font-weight:500;color:#686C6F}
+#faca-evite .dot{width:8px;height:8px;border-radius:50%;flex:none}
+#faca-evite .fx-pops{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+#faca-evite .fx-pop{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:0;border-radius:10px;background:#F6F4F0;padding:12px 14px;cursor:pointer;min-height:92px;transition:background .2s}
+#faca-evite .fx-pop .cod{font:600 11.5px/1 'Inter',Arial,sans-serif;letter-spacing:.08em;color:#A9541F}
+#faca-evite .fx-pop .nome{font:600 14px/1.3 'Inter',Arial,sans-serif;color:#24282C}
+#faca-evite .fx-pop .fx-n{font-size:12.5px;margin-top:auto}
+@media (max-width:1100px){#faca-evite .fx-pops{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;scrollbar-width:thin}#faca-evite .fx-pop{flex:0 0 156px;scroll-snap-align:start}}
+#faca-evite .fx-passos{display:none}
+#faca-evite .fx-passo{font-weight:500;padding:0 13px 0 11px}
+#faca-evite .fx-passo .num{font:600 17px/1 'Source Serif 4',Georgia,serif;color:#A9541F;min-width:12px}
+#faca-evite .fx-chk{font-weight:500}
+#faca-evite .fx-chk .cb{width:16px;height:16px;border-radius:4px;background:#DDD8CF;display:inline-flex;align-items:center;justify-content:center;font-size:11px;line-height:1;color:transparent;flex:none}
+#faca-evite .fx-mais{display:none;flex-direction:column;gap:16px}
+.fe-mais-on #faca-evite .fx-mais{display:flex}
+#faca-evite .fx-abrir{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;margin-left:-12px;border:0;border-radius:6px;background:none;color:#A9541F;font:600 14px 'Inter',Arial,sans-serif;cursor:pointer}
+#faca-evite .fx-abrir:hover{background:#F6F4F0}
+#faca-evite .fx-abrir .seta{transition:transform .2s}
+.fe-mais-on #faca-evite .fx-abrir .seta{transform:rotate(180deg)}
+#faca-evite .fx-resumo{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;border-top:1px solid #ECE8E1;padding-top:14px}
+#faca-evite #fe-n{font:600 15px 'Inter',Arial,sans-serif;color:#24282C;margin-right:6px}
+#faca-evite .fx-on{display:none;min-height:34px;padding:0 10px 0 12px;font-weight:500;font-size:13.5px;background:#24282C;color:#FFFFFF}
+#faca-evite .fx-on .x{opacity:.7;font-size:15px}
+#faca-evite .fe-txt{font:600 14px/1 'Inter',Arial,sans-serif;background:none;border:0;color:#A9541F;cursor:pointer;padding:8px 4px;min-height:36px;margin-left:auto}
 #faca-evite #fe-vazio{display:none;background:#FFFFFF;border-radius:10px;padding:18px 20px;margin-top:18px}
 #faca-evite .fe-sint{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:12px;margin-top:18px}
 #faca-evite .fe-sint>div{background:#FFFFFF;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
@@ -230,24 +260,50 @@ CSS = """<style id="vdse-fe-css">
 
 JS = r"""<script id="vdse-fe-js">
 (function(){
-var S={rot:'',pop:'',passo:'',dim:'',ferr:''};
-var est=function(){return document.getElementById('fe-estado');};
-function casa(c){
-  return (!S.rot||c.getAttribute('data-rot')===S.rot)&&(!S.pop||(' '+c.getAttribute('data-pops')+' ').indexOf(' '+S.pop+' ')>=0)
-   &&(!S.passo||(' '+c.getAttribute('data-passos')+' ').indexOf(' '+S.passo+' ')>=0)&&(!S.dim||(' '+c.getAttribute('data-dims')+' ').indexOf(' '+S.dim+' ')>=0)
-   &&(!S.ferr||(' '+c.getAttribute('data-ferr')+' ').indexOf(' '+S.ferr+' ')>=0);}
+var VAZIO=function(){return {rot:'',pop:'',passo:'',dim:[],ferr:[],q:''};};
+var S=VAZIO();
+var MULTI={dim:'data-dims',ferr:'data-ferr'};
+function nz(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();}
+function tem(c,attr,v){return (' '+c.getAttribute(attr)+' ').indexOf(' '+v+' ')>=0;}
+function casa(c,ex){
+  if(ex!=='rot'&&S.rot&&c.getAttribute('data-rot')!==S.rot)return false;
+  if(ex!=='pop'&&S.pop&&!tem(c,'data-pops',S.pop))return false;
+  if(ex!=='pop'&&ex!=='passo'&&S.passo&&!tem(c,'data-passos',S.passo))return false;
+  for(var k in MULTI){if(ex!==k&&S[k].length&&!S[k].some(function(v){return tem(c,MULTI[k],v);}))return false;}
+  if(S.q){var b=c.getAttribute('data-busca')||'',t=S.q.split(' ');for(var i=0;i<t.length;i++){if(b.indexOf(t[i])<0)return false;}}
+  return true;}
+function esc(t){return String(t).replace(/\\/g,'\\\\').replace(/"/g,'\\"');}
 function aplicar(rolar){
-  var sel='#faca-evite .caso',r=[];
+  var r=[],sel='#faca-evite .caso';
   if(S.rot)sel+='[data-rot="'+S.rot+'"]';if(S.pop)sel+='[data-pops~="'+S.pop+'"]';if(S.passo)sel+='[data-passos~="'+S.passo+'"]';
-  if(S.dim)sel+='[data-dims~="'+S.dim+'"]';if(S.ferr)sel+='[data-ferr~="'+S.ferr+'"]';
+  for(var k in MULTI){if(S[k].length)sel+=':is('+S[k].map(function(v){return '['+MULTI[k]+'~="'+v+'"]';}).join(',')+')';}
+  if(S.q)S.q.split(' ').forEach(function(t){sel+='[data-busca*="'+esc(t)+'"]';});
   if(sel!=='#faca-evite .caso')r.push('#faca-evite .caso{display:none}',sel+'{display:flex}');
-  ['rot','pop','passo','dim','ferr'].forEach(function(k){r.push('#faca-evite [data-fv="'+k+':'+S[k]+'"]{background:#24282C;color:#FFFFFF}');});
-  if(S.pop)r.push('#faca-evite .fe-passos[data-pop="'+S.pop+'"]{display:flex}');
-  var cs=document.querySelectorAll('#faca-evite .caso'),n=0,prim=null;
-  for(var i=0;i<cs.length;i++){if(casa(cs[i])){n++;if(!prim)prim=cs[i];}}
+  var ativo='background:#24282C;color:#FFFFFF';
+  ['rot','pop','passo'].forEach(function(k){r.push('#faca-evite [data-fv="'+k+':'+S[k]+'"]{'+ativo+'}','#faca-evite [data-fv="'+k+':'+S[k]+'"] .fx-n{color:rgba(255,255,255,.72)}');
+    if(S[k])r.push('#faca-evite .fx-on[data-fv="'+k+':'+S[k]+'"]{display:inline-flex}');});
+  r.push('#faca-evite .fx-pop[data-fv="pop:'+S.pop+'"] .cod{color:#E8A87C}','#faca-evite .fx-pop[data-fv="pop:'+S.pop+'"] .nome{color:#FFFFFF}',
+         '#faca-evite .fx-passo[data-fv="passo:'+S.passo+'"] .num{color:#E8A87C}');
+  for(var m in MULTI){S[m].forEach(function(v){r.push('#faca-evite .fx-chk[data-fv="'+m+':'+v+'"] .cb{background:#24282C;color:#FFFFFF}',
+    '#faca-evite .fx-chk[data-fv="'+m+':'+v+'"]{background:#ECE8E1}','#faca-evite .fx-on[data-fv="'+m+':'+v+'"]{display:inline-flex}');});}
+  if(S.pop)r.push('#faca-evite .fx-passos[data-pop="'+S.pop+'"]{display:flex}');
+  if(S.q)r.push('#faca-evite #fx-q-on{display:inline-flex}','#fx-q-on .t::after{content:"Busca: \\201C'+esc(S.q)+'\\201D"}');
+  var nm=S.dim.length+S.ferr.length;r.push('#fx-mais-n::after{content:"'+(nm?' · '+nm+' selecionado'+(nm>1?'s':''):'')+'"}');
+  var cs=[].slice.call(document.querySelectorAll('#faca-evite .caso')),n=0,prim=null;
+  cs.forEach(function(c){if(casa(c,'')){n++;if(!prim)prim=c;}});
   r.push('#fe-n::after{content:"'+n+' de '+cs.length+' casos"}');
   if(!n)r.push('#faca-evite #fe-vazio{display:block}');
-  var e=est();if(e)e.textContent=r.join('\n');
+  [].forEach.call(document.querySelectorAll('#faca-evite [data-n]'),function(el){
+    var p=el.getAttribute('data-n').split(':'),k=p[0],v=p.slice(1).join(':'),q=0;
+    cs.forEach(function(c){if(!casa(c,k))return;
+      if(!v){q++;return;}
+      if(k==='rot'){if(c.getAttribute('data-rot')===v)q++;}
+      else if(k==='pop'){if(tem(c,'data-pops',v))q++;}
+      else if(k==='passo'){if(tem(c,'data-pops',v.slice(0,6))&&tem(c,'data-passos',v))q++;}
+      else if(tem(c,MULTI[k],v))q++;});
+    r.push('#faca-evite [data-n="'+k+':'+v+'"]::after{content:"'+q+(el.classList.contains('lg')?(q===1?' caso':' casos'):'')+'"}');
+    if(!q&&v)r.push('#faca-evite [data-fv="'+k+':'+v+'"]{opacity:.45}');});
+  var e=document.getElementById('fe-estado');if(e)e.textContent=r.join('\n');
   if(rolar&&prim){var b=prim.getBoundingClientRect();if(b.top>innerHeight-80){var h=document.querySelector('header');var t=h?h.getBoundingClientRect().bottom:0;
     scrollTo({top:scrollY+b.top-t-24,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}}
 }
@@ -255,13 +311,18 @@ document.addEventListener('click',function(e){
   var t=e.target;if(!t||!t.closest)return;
   var b=t.closest('#faca-evite [data-fv]');
   if(b){e.preventDefault();var p=b.getAttribute('data-fv').split(':'),k=p[0],v=p.slice(1).join(':');
-    if(k==='limpar'){S={rot:'',pop:'',passo:'',dim:'',ferr:''};}
+    if(k==='limpar'){S=VAZIO();var qi=document.getElementById('fe-q');if(qi)qi.value='';}
     else if(k==='mais'){document.documentElement.classList.toggle('fe-mais-on');return;}
+    else if(k==='q'){S.q='';var qi2=document.getElementById('fe-q');if(qi2)qi2.value='';}
+    else if(MULTI[k]){var i=S[k].indexOf(v);if(i>=0)S[k].splice(i,1);else if(v)S[k].push(v);else S[k]=[];}
     else{S[k]=(S[k]===v?'':v);if(k==='pop')S.passo='';}
-    aplicar(true);return;}
+    aplicar(!b.classList.contains('fx-on'));return;}
   var a=t.closest('a[href*="#caso-"]');
-  if(a){var id=a.getAttribute('href').split('#')[1];var c=document.getElementById(id);if(c&&c.closest('#faca-evite')&&!casa(c)){S={rot:'',pop:'',passo:'',dim:'',ferr:''};aplicar(false);}}
+  if(a){var id=a.getAttribute('href').split('#')[1];var c=document.getElementById(id);if(c&&c.closest('#faca-evite')&&!casa(c,'')){S=VAZIO();var qi3=document.getElementById('fe-q');if(qi3)qi3.value='';aplicar(false);}}
 },true);
+var tq;
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='fe-q'){clearTimeout(tq);var v=e.target.value;tq=setTimeout(function(){S.q=nz(v);aplicar(false);},120);}},true);
+document.addEventListener('keydown',function(e){if(e.target&&e.target.id==='fe-q'&&e.key==='Enter'){e.preventDefault();S.q=nz(e.target.value);aplicar(true);}},true);
 function iniciar(){if(document.getElementById('faca-evite')){aplicar(false);}else setTimeout(iniciar,150);}
 iniciar();
 })();
@@ -287,16 +348,37 @@ def secao(dados):
         pid, nome, _ = POPS[pop]
         blocos = ''.join(f'<p><b>{k}</b></p><ul>' + ''.join(f'<li>{linka(x)}</li>' for x in v) + '</ul>' for k, v in d.items())
         sint.append(f'<div><h4><a href="#{pid}">{pop} · {E(nome)}</a></h4>{blocos}</div>')
-    pills = lambda k, itens: ''.join(f'<button type="button" class="fe-pill" data-fv="{k}:{v}">{E(r)}</button>' for v, r in itens)
     ferrs = sorted({f for c in casos for f in c['ferramentas']}, key=str.lower)
-    passos_rows = ''.join(f'<div class="fe-linha fe-passos" data-pop="{pop}"><span>PASSO</span>' + pills('passo', [('', 'Todos')] + [(f'{pop}-{i}', f'{i} · {n}') for i, n in enumerate(POPS[pop][2], 1)]) + '</div>' for pop in POPS)
-    filtros = ('<div class="fe-filtros" role="group" aria-label="Filtros dos casos">'
-               '<div class="fe-linha"><span>RÓTULO</span>' + pills('rot', [('', 'Todos'), ('evite', 'Evite'), ('evite-faca', 'Evite → Faça'), ('faca', 'Faça')]) + '</div>'
-               '<div class="fe-linha"><span>POP</span>' + pills('pop', [('', 'Todos')] + [(p, f'{p} {POPS[p][1]}') for p in POPS]) + '</div>' + passos_rows +
-               '<div class="fe-linha fe-mais"><span>DIMENSÃO</span>' + pills('dim', [('', 'Todas')] + [(f'd{d}', f'{d} {n}') for d, (_, n) in DIMS.items() if any(d in c['dimensoes'] for c in casos)]) + '</div>'
-               '<div class="fe-linha fe-mais"><span>FERRAMENTA</span>' + pills('ferr', [('', 'Todas')] + [(re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-'), f) for f in ferrs]) + '</div>'
-               '<div class="fe-rodape"><span id="fe-n" aria-live="polite"></span><span><button type="button" class="fe-txt" data-fv="mais:">Mais filtros: dimensão e ferramenta</button> · '
-               '<button type="button" class="fe-txt" data-fv="limpar:">Limpar filtros</button></span></div></div>')
+    slug = lambda f: re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-')
+    cor = {'evite': '#A9541F', 'evite-faca': '#7A5A3A', 'faca': '#3B4045'}
+    tabs = ''.join(f'<button type="button" class="fx-tab" data-fv="rot:{v}">' + (f'<span class="dot" style="background: {cor[v]}"></span>' if v else '')
+                   + f'{E(r)} <span class="fx-n" data-n="rot:{v}"></span></button>'
+                   for v, r in [('', 'Todos'), ('evite', 'Evite'), ('evite-faca', 'Evite → Faça'), ('faca', 'Faça')])
+    pops = (f'<button type="button" class="fx-pop" data-fv="pop:"><span class="cod">TODOS</span><span class="nome">Todos os POPs</span><span class="fx-n lg" data-n="pop:"></span></button>'
+            + ''.join(f'<button type="button" class="fx-pop" data-fv="pop:{p}"><span class="cod">{p}</span><span class="nome">{E(POPS[p][1])}</span><span class="fx-n lg" data-n="pop:{p}"></span></button>' for p in POPS))
+    passos = ''.join(f'<div class="fx-passos" data-pop="{pop}" role="group" aria-label="Passos do {pop}">'
+                     + ''.join(f'<button type="button" class="fx-passo" data-fv="passo:{pop}-{i}"><span class="num">{i}</span>{E(n)} <span class="fx-n" data-n="passo:{pop}-{i}"></span></button>'
+                               for i, n in enumerate(POPS[pop][2], 1)) + '</div>' for pop in POPS)
+    chk = lambda k, itens: ''.join(f'<button type="button" class="fx-chk" data-fv="{k}:{v}"><span class="cb">✓</span>{E(r)} <span class="fx-n" data-n="{k}:{v}"></span></button>' for v, r in itens)
+    dims_it = [(f'd{d}', f'{d} {n}') for d, (_, n) in DIMS.items() if any(d in c['dimensoes'] for c in casos)]
+    ferr_it = [(slug(f), f) for f in ferrs]
+    on = lambda k, itens: ''.join(f'<button type="button" class="fx-on" data-fv="{k}:{v}" aria-label="Remover filtro {E(r)}">{E(r)} <span class="x">×</span></button>' for v, r in itens)
+    filtros = ('<div class="fe-filtros" role="search" aria-label="Filtros dos casos">'
+               '<div class="fx-topo"><div><label class="fx-lab" for="fe-q">BUSCAR NOS CASOS</label>'
+               '<input id="fe-q" class="fx-busca" type="search" autocomplete="off" placeholder="Empresa, ferramenta ou termo: Cloudflare, segredo, canário..."></div>'
+               '<div><span class="fx-lab">RÓTULO</span><div class="fx-tabs" role="group" aria-label="Rótulo">' + tabs + '</div></div></div>'
+               '<div><span class="fx-lab">PROCEDIMENTO · ESCOLHA UM POP PARA VER OS PASSOS</span><div class="fx-pops" role="group" aria-label="POP">' + pops + '</div></div>'
+               + passos +
+               '<button type="button" class="fx-abrir" data-fv="mais:"><span>Dimensões da escala e ferramentas</span><span id="fx-mais-n"></span><span class="seta">▾</span></button>'
+               '<div class="fx-mais"><div><span class="fx-lab">DIMENSÕES DA ESCALA · SELEÇÃO MÚLTIPLA</span><div class="fx-chks">' + chk('dim', dims_it) + '</div></div>'
+               '<div><span class="fx-lab">FERRAMENTAS · SELEÇÃO MÚLTIPLA</span><div class="fx-chks">' + chk('ferr', ferr_it) + '</div></div></div>'
+               '<div class="fx-resumo" aria-live="polite"><span id="fe-n"></span>'
+               + on('rot', [('evite', 'Evite'), ('evite-faca', 'Evite → Faça'), ('faca', 'Faça')])
+               + on('pop', [(p, f'{p} {POPS[p][1]}') for p in POPS])
+               + on('passo', [(f'{p}-{i}', f'{p} · passo {i}') for p in POPS for i in range(1, len(POPS[p][2]) + 1)])
+               + on('dim', dims_it) + on('ferr', ferr_it)
+               + '<button type="button" class="fx-on" id="fx-q-on" data-fv="q:" aria-label="Remover busca"><span class="t"></span> <span class="x">×</span></button>'
+               '<button type="button" class="fe-txt" data-fv="limpar:">Limpar filtros</button></div></div>')
     cards = '<div class="fe-grid">' + ''.join(card(c, num) for c in casos) + '</div>'
     fontes = '<ol class="fe-fontes">' + ''.join(f'<li id="fe-f-{num[f["url"]]}">{E(f["rotulo"])}. <a href="{E(f["url"])}" target="_blank" rel="noopener">{E(f["url"])}</a> <a href="#caso-{cid.lower()}" aria-label="Voltar ao caso {cid}">↩</a></li>' for f, cid in ordem) + '</ol>'
     n = {k: sum(1 for c in casos if c['rotulo'] == k) for k in ROT}
