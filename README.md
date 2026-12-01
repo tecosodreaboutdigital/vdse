@@ -47,6 +47,7 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 - Não há etapa de build, framework, banco de dados nem coleta de dados. A autoavaliação da maturidade roda apenas no navegador e nada é enviado.
 - Os links entre as três partes são relativos (`index.html`, `playbook.html`, `maturidade.html`). Os links de idioma (o seletor PT · EN · ES e as tags `hreflang`) usam endereço completo, como pedem os buscadores, e preservam a seção aberta.
 - Cada página declara `lang` e `hreflang` próprios, e o glossário, as dicas de leitura e a busca são próprios de cada idioma.
+- Menu superior: Glossário e Fontes ficam num submenu, no botão com ícone de livro ao lado do seletor de idioma. Ele abre ao passar o mouse no computador e ao tocar no celular. O submenu é aplicado por `tools/menu_referencias.py` depois da exportação do Claude Design.
 - Recursos interativos: busca global (botão Buscar, tecla `/` ou `Ctrl+K`), glossário com definição ao passar o mouse e link de volta, jornada animada da demanda com reprodução automática, ampulheta das disciplinas agênticas, filtros de normas e referências, degraus e linha do tempo da maturidade.
 - Links externos verificados em 30 de novembro de 2026.
 
@@ -62,6 +63,7 @@ O site é público e aberto a buscadores e a modelos de linguagem.
 **Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
 
 ```bash
+python tools/menu_referencias.py site         # idempotente: Glossário e Fontes no submenu do livro
 python tools/enderecos_completos.py site      # idempotente: links de idioma e metas do <head>
 python tools/gerar_llms_full.py site          # texto integral dos três idiomas
 python tools/gerar_descoberta.py              # llms.txt e sitemap.xml
