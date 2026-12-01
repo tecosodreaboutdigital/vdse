@@ -79,9 +79,12 @@ Este repositório é ligado a um site Netlify próprio, com deploy a cada push n
 | `robots.txt` | libera todos os robôs, inclusive os de busca e de IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot e outros), e aponta o sitemap |
 | `sitemap.xml` | as nove páginas, cada uma com as alternativas de idioma |
 | `llms.txt` | resumo do VDSE e links das nove páginas para modelos de linguagem (formato llmstxt.org) |
+| `og-vdse.jpg` | imagem de compartilhamento (WhatsApp, LinkedIn, Instagram, X, Slack) de todas as páginas |
 | `llms-full.txt`, `en/llms-full.txt`, `es/llms-full.txt` | texto integral de cada idioma, já renderizado e com todas as abas expandidas, porque parte do conteúdo das páginas é montada no navegador e a maioria dos robôs de IA não executa JavaScript |
 
-Cada página também ganhou no `<head>`: `canonical`, `og:url`, `og:locale:alternate`, `twitter:card` e dados estruturados (JSON-LD `WebPage` com autor e editora). O texto visível das páginas não foi alterado.
+Cada página também ganhou no `<head>`: `canonical`, `og:url`, `og:locale:alternate`, `twitter:card` de imagem grande, `og:image` e dados estruturados (JSON-LD `WebPage` com autor e editora). O texto visível das páginas não foi alterado.
+
+**Imagem de compartilhamento:** `site/og-vdse.jpg` (1200x630, JPEG progressivo) é a mesma para as nove páginas, com texto que vale nos três idiomas; só o texto alternativo muda por idioma. A fonte é `tools/og/og-vdse.html` (com `base.css` e a marca About Digital em negativo, `logo-neg-seta.png`): abra no navegador em 1200x630, capture a tela e salve como JPEG progressivo com o mesmo nome.
 
 **Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
 

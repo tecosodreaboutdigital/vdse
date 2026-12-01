@@ -1,9 +1,13 @@
 """Troca os links de idioma (hreflang e seletor PT·EN·ES) por enderecos completos e
-acrescenta canonical, og:url, og:locale:alternate e JSON-LD no <head>. Idempotente."""
+acrescenta canonical, og:url, og:locale:alternate, og:image (site/og-vdse.jpg, a mesma
+imagem de compartilhamento em todas as paginas) e JSON-LD no <head>. Idempotente."""
 import sys, os, re, json, posixpath, html
 BASE = 'https://vdse.aboutdigital.com.br'
 root = sys.argv[1]
 PAGES = ['index.html','playbook.html','maturidade.html']
+ALT = {'': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: duas curvas que se cruzam sobre fundo escuro.',
+       'en/': 'VDSE · Value-Driven Software Engineering, by Fernando “Teco” Sodré · About Digital: two crossing curves on a dark background.',
+       'es/': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: dos curvas que se cruzan sobre fondo oscuro.'}
 DIRS = {'': ('pt-BR','pt_BR'), 'en/': ('en','en_US'), 'es/': ('es-419','es_LA')}
 def url(rel):  # rel: caminho a partir da raiz do site
     rel = rel.lstrip('/')
@@ -42,5 +46,14 @@ for d,(lang,loc) in DIRS.items():
         if 'rel="canonical"' not in s:
             ultimo = [m.end() for m in re.finditer(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n', s)][-1]
             s = s[:ultimo] + bloco + s[ultimo:]
+        if 'property="og:image"' not in s:
+            img = ('<meta name="twitter:card" content="summary_large_image">\n'
+                   f'<meta property="og:image" content="{BASE}/og-vdse.jpg">\n'
+                   '<meta property="og:image:type" content="image/jpeg">\n'
+                   '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+                   f'<meta property="og:image:alt" content="{html.escape(ALT[d])}">\n')
+            antigo = '<meta name="twitter:card" content="summary">\n'
+            assert s.count(antigo) == 1, path
+            s = s.replace(antigo, img)
         open(path, 'w', encoding='utf-8', newline='').write(s)
         print('ok', d+p, '->', me)
