@@ -1,0 +1,33 @@
+# VDSE · Value-Driven Software Engineering
+
+> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Três partes (Framework, Playbook para equipes e Escala de maturidade), publicadas em português do Brasil, inglês e espanhol da América Latina. Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.3, novembro de 2026.
+
+As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.
+
+Ao citar, atribua a Fernando “Teco” Sodré · About Digital e indique o endereço da página. Ensaios do autor: https://tecofernandosodre.substack.com
+
+## Português
+
+- [VDSE · Value-Driven Software Engineering](https://vdse.aboutdigital.com.br/): VDSE · Value-Driven Software Engineering. Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software.
+- [Playbook VDSE · equipes de desenvolvimento e qualidade](https://vdse.aboutdigital.com.br/playbook.html): Playbook do VDSE para equipes de desenvolvimento e de qualidade: rituais, critérios por etapa, testes, modelos de documento, catálogo de métodos e normas técnicas.
+- [Escala de maturidade VDSE · desenvolvimento, documentação e arquitetura](https://vdse.aboutdigital.com.br/maturidade.html): Escala de maturidade do VDSE em engenharia de software: cinco níveis e doze dimensões, com documentos, práticas e normas exigidos em cada nível.
+- [Texto integral em português](https://vdse.aboutdigital.com.br/llms-full.txt): as três partes em texto, com todas as abas expandidas
+
+## English
+
+- [VDSE · Value-Driven Software Engineering](https://vdse.aboutdigital.com.br/en/): VDSE · Value-Driven Software Engineering. A method to conceive, develop and prove the value of software-based digital products and services.
+- [VDSE Playbook · development and quality teams](https://vdse.aboutdigital.com.br/en/playbook.html): VDSE playbook for development and quality teams: rituals, criteria by stage, testing, document templates, a catalog of methods and technical standards.
+- [VDSE maturity scale · development, documentation and architecture](https://vdse.aboutdigital.com.br/en/maturidade.html): VDSE software engineering maturity scale: five levels and twelve dimensions, with the documents, practices and standards required at each level.
+- [Full text in English](https://vdse.aboutdigital.com.br/en/llms-full.txt): the three parts as plain text, with every tab expanded
+
+## Español
+
+- [VDSE · Value-Driven Software Engineering](https://vdse.aboutdigital.com.br/es/): VDSE · Value-Driven Software Engineering. Método para concebir, desarrollar y demostrar el valor de productos y servicios digitales basados en software.
+- [Playbook VDSE · equipos de desarrollo y calidad](https://vdse.aboutdigital.com.br/es/playbook.html): Playbook del VDSE para equipos de desarrollo y de calidad: rituales, criterios por etapa, pruebas, plantillas de documentos, catálogo de métodos y normas técnicas.
+- [Escala de madurez VDSE · desarrollo, documentación y arquitectura](https://vdse.aboutdigital.com.br/es/maturidade.html): Escala de madurez del VDSE en ingeniería de software: cinco niveles y doce dimensiones, con los documentos, las prácticas y las normas exigidos en cada nivel.
+- [Texto completo en español](https://vdse.aboutdigital.com.br/es/llms-full.txt): las tres partes en texto, con todas las pestañas expandidas
+
+## Optional
+
+- [Mapa do site](https://vdse.aboutdigital.com.br/sitemap.xml)
+- [Substack do autor](https://tecofernandosodre.substack.com)

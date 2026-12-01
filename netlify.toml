@@ -1,8 +1,10 @@
 # VDSE · Value-Driven Software Engineering
 # Site estático: três páginas HTML autocontidas, sem etapa de build.
+# Publicado em https://vdse.aboutdigital.com.br, aberto a buscadores e a modelos de linguagem.
 
 [build]
   publish = "site"
+  command = ""
 
 [[headers]]
   for = "/*"
@@ -17,3 +19,16 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Arquivos de descoberta: acentos corretos e cache curto
+[[headers]]
+  for = "/*.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+    Cache-Control = "public, max-age=3600"

@@ -28,7 +28,7 @@ vdse-briefing/
 - Cada página HTML é autocontida: estilos, scripts, logotipos e o índice de busca estão embutidos no próprio arquivo.
 - A única dependência externa é o Google Fonts (Inter e Source Serif 4). Sem conexão, o navegador usa Arial e Georgia.
 - Não há etapa de build, framework, banco de dados nem coleta de dados. A autoavaliação da maturidade roda apenas no navegador e nada é enviado.
-- Os links entre páginas são relativos (`index.html`, `playbook.html`, `maturidade.html`) e funcionam em qualquer domínio ou subpasta.
+- Os links entre as três partes são relativos (`index.html`, `playbook.html`, `maturidade.html`). Os links de idioma (o seletor PT · EN · ES e as tags `hreflang`) usam endereço completo em `https://vdse.aboutdigital.com.br`, como pedem os buscadores.
 - Idiomas: português na raiz (`/`), inglês em `/en/` e espanhol em `/es/`. O seletor PT · EN · ES no menu superior leva à mesma página no outro idioma e preserva a seção aberta. Cada página declara `lang` e `hreflang` próprios, e o glossário, as dicas de leitura e a busca são próprios de cada idioma.
 - Recursos interativos: busca global (botão Buscar, tecla `/` ou `Ctrl+K`), glossário com definição ao passar o mouse e link de volta, jornada animada da demanda com reprodução automática, ampulheta das disciplinas agênticas, filtros de normas e referências, degraus e linha do tempo da maturidade.
 - Links externos verificados em 30 de novembro de 2026.
@@ -69,6 +69,29 @@ Suba a pasta `vdse-briefing/` para um repositório e conecte-o ao Netlify. O `ne
 ## Sugestão de instrução para o Claude Code
 
 > Publique a pasta `site/` deste pacote como um novo site no meu Netlify usando o Netlify CLI, com o `netlify.toml` da raiz. Faça primeiro um deploy de pré-visualização, confira se as nove páginas (raiz, `/en/` e `/es/`) e a 404 abrem sem erro no console, e só então publique em produção. Não altere o conteúdo dos arquivos HTML e não publique a pasta `fonte-claude-design/`.
+
+## Publicação em vdse.aboutdigital.com.br (desde 01/12/2026)
+
+Este repositório é ligado a um site Netlify próprio, com deploy a cada push na `main`. O site é público e aberto a buscadores e a modelos de linguagem. Além das páginas do pacote, `site/` traz:
+
+| Arquivo | Para quê |
+|---|---|
+| `robots.txt` | libera todos os robôs, inclusive os de busca e de IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot e outros), e aponta o sitemap |
+| `sitemap.xml` | as nove páginas, cada uma com as alternativas de idioma |
+| `llms.txt` | resumo do VDSE e links das nove páginas para modelos de linguagem (formato llmstxt.org) |
+| `llms-full.txt`, `en/llms-full.txt`, `es/llms-full.txt` | texto integral de cada idioma, já renderizado e com todas as abas expandidas, porque parte do conteúdo das páginas é montada no navegador e a maioria dos robôs de IA não executa JavaScript |
+
+Cada página também ganhou no `<head>`: `canonical`, `og:url`, `og:locale:alternate`, `twitter:card` e dados estruturados (JSON-LD `WebPage` com autor e editora). O texto visível das páginas não foi alterado.
+
+**Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
+
+```bash
+python tools/enderecos_completos.py site      # idempotente: links de idioma e metas do <head>
+python tools/gerar_llms_full.py site          # texto integral dos três idiomas
+python tools/gerar_descoberta.py              # llms.txt e sitemap.xml
+```
+
+**DNS:** no registro.br, a zona de `aboutdigital.com.br` tem um registro `CNAME` de `vdse` apontando para o endereço `*.netlify.app` do site. O certificado HTTPS é emitido pelo Netlify depois que o DNS propaga.
 
 ## Sobre a pasta fonte-claude-design
 

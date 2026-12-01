@@ -12,10 +12,17 @@
 <meta property="og:title" content="VDSE Playbook · development and quality teams">
 <meta property="og:description" content="VDSE playbook for development and quality teams: rituals, criteria by stage, testing, document templates, a catalog of methods and technical standards. © 2026 Fernando “Teco” Sodré · About Digital.">
 <meta name="theme-color" content="#F6F4F0">
-<link rel="alternate" hreflang="pt-BR" href="../playbook.html">
-<link rel="alternate" hreflang="en" href="playbook.html">
-<link rel="alternate" hreflang="es-419" href="../es/playbook.html">
-<link rel="alternate" hreflang="x-default" href="../playbook.html">
+<link rel="alternate" hreflang="pt-BR" href="https://vdse.aboutdigital.com.br/playbook.html">
+<link rel="alternate" hreflang="en" href="https://vdse.aboutdigital.com.br/en/playbook.html">
+<link rel="alternate" hreflang="es-419" href="https://vdse.aboutdigital.com.br/es/playbook.html">
+<link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/playbook.html">
+<!-- endereco canonico e dados estruturados (publicacao em vdse.aboutdigital.com.br) -->
+<link rel="canonical" href="https://vdse.aboutdigital.com.br/en/playbook.html">
+<meta property="og:url" content="https://vdse.aboutdigital.com.br/en/playbook.html">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_LA">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://vdse.aboutdigital.com.br/en/playbook.html#pagina", "url": "https://vdse.aboutdigital.com.br/en/playbook.html", "name": "VDSE Playbook · development and quality teams", "description": "VDSE playbook for development and quality teams: rituals, criteria by stage, testing, document templates, a catalog of methods and technical standards. © 2026 Fernando “Teco” Sodré · About Digital.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "@id": "https://vdse.aboutdigital.com.br/#site", "name": "VDSE · Value-Driven Software Engineering", "url": "https://vdse.aboutdigital.com.br/"}, "author": {"@type": "Person", "name": "Fernando “Teco” Sodré", "url": "https://tecofernandosodre.substack.com", "sameAs": ["https://tecofernandosodre.substack.com"]}, "publisher": {"@type": "Organization", "name": "About Digital Inovação em Negócios"}, "copyrightYear": 2026, "copyrightHolder": {"@type": "Person", "name": "Fernando “Teco” Sodré"}, "version": "1.3"}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324282C'/%3E%3Cpath d='M14 22 L32 46 L50 22' fill='none' stroke='%23E8A87C' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
@@ -77,7 +84,7 @@ span.gl{display:inline!important}span.gl .tip{display:block}
 <a class="navl" href="{{item.href}}" onClick="{{item.go}}" style="{{item.style}}">{{item.label}}</a>
 </sc-for>
 </nav>
-<nav class="lsw" aria-label="Language"><a class="lswl" href="../playbook.html" hreflang="pt-BR" lang="pt-BR">PT</a><a class="lswl" href="playbook.html" hreflang="en" lang="en" aria-current="true">EN</a><a class="lswl" href="../es/playbook.html" hreflang="es-419" lang="es-419">ES</a></nav>
+<nav class="lsw" aria-label="Language"><a class="lswl" href="https://vdse.aboutdigital.com.br/playbook.html" hreflang="pt-BR" lang="pt-BR">PT</a><a class="lswl" href="https://vdse.aboutdigital.com.br/en/playbook.html" hreflang="en" lang="en" aria-current="true">EN</a><a class="lswl" href="https://vdse.aboutdigital.com.br/es/playbook.html" hreflang="es-419" lang="es-419">ES</a></nav>
 <button class="btn sbtn" onClick="{{sToggle}}" aria-expanded="{{sExp}}" aria-controls="vdse-search" aria-label="Search VDSE"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="#24282C" stroke-width="1.8"/><path d="M11 11 L14.5 14.5" stroke="#24282C" stroke-width="1.8" stroke-linecap="round"/></svg>Search<kbd>/</kbd></button>
 <sc-if value="{{sOpen}}" hint-placeholder-val="{{ false }}">
 <div id="vdse-search" class="spanel fade" role="search">
