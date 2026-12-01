@@ -1,6 +1,6 @@
 # VDSE · Value-Driven Software Engineering: texto integral em português
 
-> Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0. Fonte oficial: https://vdse.aboutdigital.com.br/
+> Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Licenças: toda a parte Procedimentos (página, POPs e modelos) é licenciada sob CC BY-NC 4.0, para uso não comercial com crédito ao autor (https://creativecommons.org/licenses/by-nc/4.0/); o Framework, o Playbook e a Escala de maturidade têm todos os direitos reservados. Fonte oficial: https://vdse.aboutdigital.com.br/
 
 
 ---
@@ -4812,6 +4812,8 @@ VALUE-DRIVEN SOFTWARE ENGINEERING · PROCEDIMENTOS
 
 Seis procedimentos, um por processo, que transformam as exigências da escala de maturidade em passos, registros e evidências. Cada passo indica a norma e a cláusula ou o controle a que atende e o nível a partir do qual é exigido.
 
+Licença CC BY-NC 4.0. Os procedimentos, os POPs e os modelos desta página podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito ao autor. Detalhes da licença
+
 POP-01
 Ambientes
 POP-02
@@ -4873,9 +4875,19 @@ NÍVEL DO VDSE	PROCEDIMENTOS	NÍVEL DO CMMI (INDICATIVO)	NÍVEL DO MPS.BR (INDIC
 
 Cada procedimento segue a mesma estrutura: objetivo, escopo, papéis, entradas, passos, critérios de saída, exigências por nível, registros e evidências, indicadores e matriz de rastreabilidade. Os modelos de documento citados estão na seção Modelos.
 
+Pacote completo. Os seis POPs em Markdown e PDF e os oito modelos, organizados em pastas, num arquivo .zip. Licença CC BY-NC 4.0.
+
+Baixar o pacote
+.zip · 1,9 MB
 POP-01 · DIMENSÃO 07 · AMBIENTES E HOSPEDAGEM
 #### Ambientes
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 13 KB
+PDF
+412 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Manter os ambientes de desenvolvimento, homologação e produção separados, reproduzíveis e com dados adequados à finalidade de cada um, para que toda mudança seja testada sem expor clientes e dados reais.
 
@@ -4972,6 +4984,12 @@ Modelos. Inventário de ambientes · Modelo de POP · Ambientes e hospedagem, na
 POP-02 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Codificação e revisão
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 12 KB
+PDF
+410 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que todo código integrado ao tronco siga os padrões da equipe e tenha sido revisado por pessoa diferente do autor, com a revisão registrada na plataforma de desenvolvimento.
 
@@ -5060,6 +5078,12 @@ Modelos. Modelo de pull request · Checklist de revisão de código · Definitio
 POP-03 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Gestão de mudanças
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 12 KB
+PDF
+411 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que toda mudança em produção seja registrada, classificada, avaliada quanto a impacto e risco, aprovada por quem tem autoridade e reversível.
 
@@ -5153,6 +5177,12 @@ Modelos. Solicitação de mudança (CR) · Plano de rollback · Post-mortem e Re
 POP-04 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Pipeline de CI/CD
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 12 KB
+PDF
+413 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que todo artefato que chega a produção seja construído, verificado e rastreado por um pipeline automatizado, com quality gates proporcionais ao nível de maturidade.
 
@@ -5251,6 +5281,12 @@ Modelos. Matriz de quality gates · Definition of Done por nível · Estratégia
 POP-05 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Release e reversão
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 10 KB
+PDF
+393 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Liberar versões de forma controlada, comunicada e reversível, separando a implantação do código da liberação da funcionalidade ao usuário.
 
@@ -5342,6 +5378,12 @@ Modelos. Plano de rollback · Definition of Done por nível
 POP-06 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE, COM AS DIMENSÕES 10 E 12
 #### Fluxo upstream e downstream
 Ver a dimensão na escala ↗
+BAIXAR ESTE POP
+Markdown
+.md · 10 KB
+PDF
+400 KB
+Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Tornar visível e medir o fluxo de trabalho do pedido à operação, limitando o trabalho em andamento para reduzir filas, lead time e variabilidade.
 
@@ -5429,8 +5471,10 @@ Modelos. Modelo de POP · Definition of Done por nível
 
 Os modelos desta seção são os artefatos que a equipe usa no dia a dia dos procedimentos. Eles complementam os seis modelos do Playbook (hipótese de valor, registro de gate, spec, ADR, caso de eval e post-mortem), que são citados nos POPs e não se repetem aqui. Cada modelo traz no início instruções para agentes de código, para uso com o harness MEDIR[26], e pode ser copiado para o repositório da empresa.
 
-Licença dos modelos. Os modelos desta seção são licenciados sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)[25]: podem ser copiados e adaptados, inclusive para uso comercial, com crédito ao autor, link para a licença e indicação das alterações. O restante do VDSE mantém todos os direitos reservados.
+Licença. Toda a parte Procedimentos (o texto desta página, os seis POPs, os modelos e os arquivos para download em Markdown e PDF) é licenciada sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)[25]: pode ser copiada, adaptada e compartilhada para fins não comerciais, com crédito ao autor, link para a licença e indicação das alterações. Para uso comercial, fale com o autor. O Framework, o Playbook e a Escala de maturidade mantêm todos os direitos reservados.
 
+Baixar o pacote
+.zip · 1,9 MB
 Modelo de pull request
 
 Quando usar. Em todo pull request. No GitHub, salve em .github/pull_request_template.md para que o texto apareça ao abrir o pedido.
@@ -5486,13 +5530,15 @@ Instruções para agentes de código:
 - [ ] Mudança produzida ou alterada por agente de IA: [ferramenta e escopo]
 
 ---
-Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licenciado sob CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.pt-br
+Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licenciado sob CC BY-NC 4.0 (uso não comercial): https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
 ```
 
 **Solicitação de mudança (CR)**
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Solicitação de mudança (CR)
 
 Quando usar. Em mudanças normais e emergenciais. Mudanças padrão podem usar o próprio pull request como registro.
@@ -5557,6 +5603,8 @@ Instruções para agentes de código:
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Checklist de revisão de código
 
 Quando usar. Na revisão de todo pull request, por pessoa diferente do autor. Serve também como contexto para agentes que fazem uma primeira revisão.
@@ -5609,6 +5657,8 @@ Instruções para agentes de código:
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Definition of Done por nível
 
 Quando usar. Para definir, no nível de maturidade da equipe, o que precisa estar pronto antes de uma mudança ir a produção. Complementa os critérios por etapa do Playbook.
@@ -5659,6 +5709,8 @@ Evidências: [links]
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Matriz de quality gates
 
 Quando usar. Ao configurar ou revisar o pipeline. A matriz mostra o que cada estágio verifica e a partir de qual nível a verificação é obrigatória.
@@ -5705,6 +5757,8 @@ Instruções para agentes de código:
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Plano de rollback
 
 Quando usar. Em toda mudança normal ou emergencial e em todo release. Revise o plano antes da implantação e ensaie em homologação a partir do nível 3.
@@ -5758,6 +5812,8 @@ Instruções para agentes de código:
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Inventário de ambientes
 
 Quando usar. Ao criar, alterar ou desativar um ambiente, e na revisão periódica de acessos.
@@ -5801,6 +5857,8 @@ Instruções para agentes de código:
 
 ### Modelos
 
+Baixar o pacote
+.zip · 1,9 MB
 Modelo de POP
 
 Quando usar. Para adaptar um dos seis POPs à realidade da empresa ou escrever um procedimento novo no mesmo formato.
@@ -6049,14 +6107,14 @@ Links verificados em 1º de dezembro de 2026. O link ↩ volta ao primeiro trech
 - Danilo Sato. Canary Release. ↩
 - Google. Code Review Developer Guide. ↩
 - GitHub Docs. Creating a pull request template for your repository. ↩
-- Creative Commons. Atribuição 4.0 Internacional (CC BY 4.0). ↩
+- Creative Commons. Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0). ↩
 - Fernando “Teco” Sodré. Harness MEDIR. ↩
 - MITRE. CWE Top 25 Most Dangerous Software Weaknesses. ↩
 
-Procedimentos operacionais padrão do VDSE. Versão 1.4, dezembro de 2026. Parte do framework Value-Driven Software Engineering, do Playbook para equipes e da Escala de maturidade. Modelos licenciados sob CC BY 4.0.
+Procedimentos operacionais padrão do VDSE. Versão 1.4, dezembro de 2026. Parte do framework Value-Driven Software Engineering, do Playbook para equipes e da Escala de maturidade. Toda a parte Procedimentos, com os POPs e os modelos, é licenciada sob CC BY-NC 4.0.
 
 Fernando “Teco” Sodré | Opinião
 tecofernandosodre.substack.com
 @teco_sodre
 Contato: tecosodre@aboutdigital.com.br
-© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Todos os direitos reservados.
+© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Procedimentos licenciados sob CC BY-NC 4.0; demais partes do VDSE com todos os direitos reservados.

@@ -21,4 +21,4 @@ Os modelos complementam os seis modelos do Playbook (hipótese de valor, registr
 
 © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios.
 
-Os arquivos desta pasta são licenciados sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/deed.pt-br. Podem ser copiados e adaptados, inclusive para uso comercial, com crédito ao autor, link para a licença e indicação das alterações. O restante do VDSE mantém todos os direitos reservados.
+Os arquivos desta pasta, como toda a parte Procedimentos do VDSE (página, POPs e modelos), são licenciados sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br. Podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito ao autor, link para a licença e indicação das alterações. Para uso comercial, fale com o autor. O Framework, o Playbook e a Escala de maturidade mantêm todos os direitos reservados.

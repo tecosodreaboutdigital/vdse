@@ -24,7 +24,7 @@ L = ['# VDSE · Value-Driven Software Engineering', '',
      'com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Quatro partes (Framework, Playbook para equipes, '
      'Escala de maturidade e Procedimentos), em português do Brasil; as três primeiras também em inglês e espanhol da América Latina. '
      'Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4 (português), dezembro de 2026; inglês e espanhol na versão 1.3. '
-     'Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0; o restante tem todos os direitos reservados.', '',
+     'Licenças: toda a parte Procedimentos (página, POPs e modelos, inclusive os arquivos Markdown e PDF) é licenciada sob CC BY-NC 4.0; o Framework, o Playbook e a Escala de maturidade têm todos os direitos reservados. Detalhes na seção Licenças, abaixo.', '',
      'As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, '
      'prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.', '',
      'Ao citar, atribua a Fernando “Teco” Sodré · About Digital e indique o endereço da página. '
@@ -35,10 +35,20 @@ for d, lang, nome in LANGS:
         t, m = meta(d, p); L.append(f'- [{t}]({url(d, p)}): {m}')
     L.append(f'- [{INTEGRAL[d][0]}]({BASE}/{d}llms-full.txt): {INTEGRAL[d][1]}')
     L.append('')
+POPS_DL = [('01', 'Ambientes', 'Ambientes'), ('02', 'Codificacao-e-revisao', 'Codificação e revisão'), ('03', 'Gestao-de-mudancas', 'Gestão de mudanças'), ('04', 'Pipeline-de-CI-CD', 'Pipeline de CI/CD'), ('05', 'Release-e-reversao', 'Release e reversão'), ('06', 'Fluxo-upstream-e-downstream', 'Fluxo upstream e downstream')]
+L += ['## Procedimentos para download (CC BY-NC 4.0)', '',
+      'Os seis POPs em Markdown, no formato de documento controlado (controle do documento, procedimento, exigências por nível, registros, matriz de rastreabilidade, histórico de revisões e aprovação). Há também versão em PDF com o mesmo nome e o pacote completo.', '']
+L += [f'- [VDSE-POP-{n} · {nome}]({BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.md): Markdown; PDF em {BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.pdf' for n, t, nome in POPS_DL]
+L += [f'- [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos]({BASE}/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)', '']
+L += ['## Licenças', '',
+      '- Procedimentos: a página https://vdse.aboutdigital.com.br/procedimentos.html, os POPs e os modelos, em HTML, Markdown e PDF, são licenciados sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/. Podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito a Fernando “Teco” Sodré · About Digital, link para a licença e indicação das alterações. Uso comercial depende de autorização do autor.',
+      '- Framework, Playbook e Escala de maturidade: © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, todos os direitos reservados. Podem ser lidos, resumidos e citados com atribuição e link.', '']
 L += ['## Optional', '', f'- [Mapa do site]({BASE}/sitemap.xml)', '- [Substack do autor](https://tecofernandosodre.substack.com)', '']
 open(os.path.join(SITE, 'llms.txt'), 'w', encoding='utf-8', newline='\n').write('\n'.join(L))
 # sitemap.xml com alternativas de idioma
 X = ['<?xml version="1.0" encoding="UTF-8"?>',
+     '<!-- Licenças: /procedimentos.html e /procedimentos/ (POPs e modelos em Markdown e PDF) sob CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/ ;',
+     '     Framework, Playbook e Escala de maturidade com todos os direitos reservados. Detalhes: https://vdse.aboutdigital.com.br/llms.txt -->',
      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for d, lang, _ in LANGS:
     for p in paginas(d):

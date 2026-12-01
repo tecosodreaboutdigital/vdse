@@ -17,7 +17,7 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 | Framework (página principal) | [/](https://vdse.aboutdigital.com.br/) | [/en/](https://vdse.aboutdigital.com.br/en/) | [/es/](https://vdse.aboutdigital.com.br/es/) |
 | Playbook para equipes de desenvolvimento e qualidade | [playbook](https://vdse.aboutdigital.com.br/playbook.html) | [playbook](https://vdse.aboutdigital.com.br/en/playbook.html) | [playbook](https://vdse.aboutdigital.com.br/es/playbook.html) |
 | Escala de maturidade em engenharia de software | [maturidade](https://vdse.aboutdigital.com.br/maturidade.html) | [maturity](https://vdse.aboutdigital.com.br/en/maturidade.html) | [madurez](https://vdse.aboutdigital.com.br/es/maturidade.html) |
-| Procedimentos (POPs) e modelos para auditoria, desde a versão 1.4 | [procedimentos](https://vdse.aboutdigital.com.br/procedimentos.html) | em tradução | en traducción |
+| Procedimentos (POPs) e modelos para auditoria, desde a versão 1.4 (CC BY-NC 4.0) | [procedimentos](https://vdse.aboutdigital.com.br/procedimentos.html) | em tradução | en traducción |
 
 ## Estrutura do repositório
 
@@ -26,7 +26,8 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 │   ├── index.html             Framework, em português
 │   ├── playbook.html          Playbook para equipes
 │   ├── maturidade.html        Escala de maturidade
-│   ├── procedimentos.html     Procedimentos (POPs), só em português por enquanto
+│   ├── procedimentos.html     Procedimentos (POPs), só em português por enquanto (CC BY-NC 4.0)
+│   ├── procedimentos/downloads/  os seis POPs em Markdown e PDF e o pacote .zip (CC BY-NC 4.0)
 │   ├── en/                    as mesmas três páginas em inglês (EUA)
 │   ├── es/                    as mesmas três páginas em espanhol neutro da América Latina
 │   ├── 404.html               página de erro nos três idiomas
@@ -36,8 +37,9 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 │   ├── llms.txt               resumo e índice para modelos de linguagem (llmstxt.org)
 │   └── llms-full.txt          texto integral renderizado (também em en/ e es/)
 ├── fonte-claude-design/       fontes editáveis no Claude Design, em português (não publicadas)
-├── procedimentos/templates/   modelos dos Procedimentos em Markdown (CC BY 4.0)
-├── .github/                   modelo de pull request dos Procedimentos (CC BY 4.0)
+├── procedimentos/templates/   modelos dos Procedimentos em Markdown (CC BY-NC 4.0)
+├── procedimentos/pops/        os seis POPs em Markdown, cópia para leitura no GitHub (CC BY-NC 4.0)
+├── .github/                   modelo de pull request dos Procedimentos (CC BY-NC 4.0)
 ├── tools/                     scripts que geram os metadados e os arquivos de descoberta
 │   └── og/                    fonte da imagem de compartilhamento
 ├── netlify.toml               configuração do Netlify (publica a pasta site/, sem build)
@@ -65,12 +67,18 @@ O site é público e aberto a buscadores e a modelos de linguagem.
 - **Partes só em português:** os Procedimentos ainda não têm tradução. Nos scripts, a lista `SO_PT` traz essas páginas, que recebem só `hreflang` `pt-BR` e `x-default`; a versão em vigor por idioma fica em `VERSAO`, em `tools/enderecos_completos.py`.
 - **Imagem de compartilhamento:** `site/og-vdse.jpg` (1200x630, JPEG progressivo), com texto que vale nos três idiomas. A fonte é `tools/og/og-vdse.html`: abra no navegador em 1200x630, capture a tela e salve como JPEG progressivo com o mesmo nome.
 
+- **POPs para download:** `tools/gerar_pops.py` lê os seis POPs da página e gera, em `site/procedimentos/downloads/`, um Markdown e um PDF por POP (formato de documento controlado: controle do documento, corpo, histórico de revisões e aprovação) e o pacote `.zip` com os modelos. `tools/procedimentos_pagina.py` põe a licença e os botões de download na página.
+- **Botões e filtros:** `tools/ux_foco.py` leva a tela até o conteúdo que um botão mudou quando a mudança acontece fora da área visível (por exemplo, o seletor de nível dos Procedimentos e as listas de normas do Playbook).
+
 **Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
 
 ```bash
 python tools/menu_referencias.py site         # idempotente: Glossário e Fontes no submenu do livro
 python tools/enderecos_completos.py site      # idempotente: links de idioma e metas do <head>
 python tools/gerar_llms_full.py site          # texto integral dos três idiomas
+python tools/ux_foco.py site                  # idempotente: botões levam a tela até o que mudaram
+python tools/gerar_pops.py                    # POPs em Markdown e PDF e pacote .zip
+python tools/procedimentos_pagina.py          # idempotente: licença e botões de download dos Procedimentos
 python tools/gerar_descoberta.py              # llms.txt e sitemap.xml
 ```
 
@@ -93,6 +101,6 @@ Os ajustes da revisão da versão 1.4 (os itens ◇ como recomendação, a vers�
 
 ## Direitos autorais
 
-**Modelos dos Procedimentos:** os arquivos de `procedimentos/templates/` e `.github/pull_request_template.md`, que também aparecem na seção Modelos da página dos Procedimentos, são licenciados sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Podem ser copiados e adaptados, inclusive para uso comercial, com crédito ao autor, link para a licença e indicação das alterações.
+**Procedimentos (CC BY-NC 4.0):** toda a parte Procedimentos, ou seja, a página `procedimentos.html`, os seis POPs em Markdown e PDF (`site/procedimentos/downloads/` e `procedimentos/pops/`) e os modelos (`procedimentos/templates/` e `.github/pull_request_template.md`), é licenciada sob [Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br). Pode ser copiada, adaptada e compartilhada para fins não comerciais, com crédito ao autor, link para a licença e indicação das alterações. Para uso comercial, fale com o autor. Os modelos ficaram publicados sob CC BY 4.0 por cerca de uma hora em 1º de dezembro de 2026; desde então, tudo é CC BY-NC 4.0.
 
 **Todo o resto:** o código está aberto para leitura e referência, sem licença de uso livre. Textos, método, imagens e código são © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, com todos os direitos reservados, como dizem as próprias páginas. Para citar o VDSE, use o nome e o link de [vdse.aboutdigital.com.br](https://vdse.aboutdigital.com.br). Para outros usos, fale com o autor pelo contato indicado nas páginas.

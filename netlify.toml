@@ -32,3 +32,20 @@
   [headers.values]
     Content-Type = "application/xml; charset=utf-8"
     Cache-Control = "public, max-age=3600"
+
+# Procedimentos: licença CC BY-NC 4.0 também no cabeçalho HTTP, inclusive nos downloads
+[[headers]]
+  for = "/procedimentos.html"
+  [headers.values]
+    Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
+
+[[headers]]
+  for = "/procedimentos/*"
+  [headers.values]
+    Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/procedimentos/downloads/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"

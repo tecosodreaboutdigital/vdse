@@ -52,4 +52,4 @@ Versão: [x.y] · Aprovado por: [nome e papel] · Data: [AAAA-MM-DD] · Próxima
 |---|---|---|---|
 
 ---
-Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licenciado sob CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.pt-br
+Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licenciado sob CC BY-NC 4.0 (uso não comercial): https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br

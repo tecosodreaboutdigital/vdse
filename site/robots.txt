@@ -1,6 +1,12 @@
 # VDSE · Value-Driven Software Engineering
 # Conteudo aberto a buscadores e a modelos de linguagem.
 # Versao para LLMs: https://vdse.aboutdigital.com.br/llms.txt
+#
+# Licencas do conteudo (o acesso dos robos nao altera os direitos):
+# - /procedimentos.html, /procedimentos/ e os POPs e modelos em Markdown e PDF:
+#   CC BY-NC 4.0, uso nao comercial com credito ao autor - https://creativecommons.org/licenses/by-nc/4.0/
+# - Demais paginas (Framework, Playbook e Escala de maturidade): todos os direitos reservados.
+# (c) 2026 Fernando "Teco" Sodre - About Digital Inovacao em Negocios
 
 User-agent: *
 Allow: /

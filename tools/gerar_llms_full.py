@@ -53,7 +53,7 @@ def processa(page):
     return t, rel
 HEAD = {
  '': ('VDSE · Value-Driven Software Engineering: texto integral em português',
-      'Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0. Fonte oficial: '+BASE+'/'),
+      'Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Licenças: toda a parte Procedimentos (página, POPs e modelos) é licenciada sob CC BY-NC 4.0, para uso não comercial com crédito ao autor (https://creativecommons.org/licenses/by-nc/4.0/); o Framework, o Playbook e a Escala de maturidade têm todos os direitos reservados. Fonte oficial: '+BASE+'/'),
  'en/': ('VDSE · Value-Driven Software Engineering: full text in English',
       'Text version of the three VDSE pages, generated from the published pages for reading by language models. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Version 1.3, November 2026. Official source: '+BASE+'/en/'),
  'es/': ('VDSE · Value-Driven Software Engineering: texto completo en español',

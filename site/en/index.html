@@ -1157,5 +1157,34 @@ if(!t.closest('[data-refm]'))set(false);},true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&H.classList.contains('ref-open')){set(false);var b=btn();if(b)b.focus();}});
 })();
 </script>
+<script id="vdse-foco-js">
+(function(){
+var rec=new Map();
+var mo=new MutationObserver(function(ms){var t=performance.now();for(var i=0;i<ms.length;i++){var n=ms[i].target;if(n.nodeType!==1)n=n.parentElement;if(n)rec.set(n,t);}});
+mo.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','hidden','aria-selected','aria-pressed','aria-expanded','open']});
+function grupo(b){var g=b.parentElement;while(g&&g!==document.body&&g.querySelectorAll('button').length<2)g=g.parentElement;if(!g||g===document.body||g.querySelectorAll('button').length>12)g=b.parentElement;return g;}
+function topoFixo(){var h=document.querySelector('header');if(!h)return 0;var r=h.getBoundingClientRect();return (getComputedStyle(h).position==='sticky'||getComputedStyle(h).position==='fixed')?Math.max(0,r.bottom):0;}
+document.addEventListener('click',function(e){
+  var b=e.target&&e.target.closest?e.target.closest('button'):null;
+  if(!b||b.closest('header')||b.closest('[role="dialog"]'))return;
+  var t0=performance.now(),g=grupo(b);
+  var antes=new Set();rec.forEach(function(t,n){if(t>t0-700)antes.add(n);});
+  setTimeout(function(){
+    var vh=innerHeight,topo=topoFixo(),visivel=false,alvo=null;
+    rec.forEach(function(t,n){
+      if(t<t0||antes.has(n)||!n.isConnected)return;
+      if(n===b||b.contains(n)||n.contains(b)||(g&&g.contains(n))||n.closest('header'))return;
+      var cs=getComputedStyle(n);if(cs.position==='fixed')return;
+      var r=n.getBoundingClientRect();if(r.width===0&&r.height===0)return;
+      if(r.bottom>topo&&r.top<vh){visivel=true;return;}
+      if(!alvo||r.top<alvo.top)alvo=r;
+    });
+    if(visivel||!alvo)return;
+    var suave=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollTo({top:Math.max(0,scrollY+alvo.top-topo-16),behavior:suave?'smooth':'auto'});
+  },320);
+},true);
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,212 @@
+---
+documento: VDSE-POP-03
+titulo: "Gestão de mudanças"
+tipo: Procedimento Operacional Padrão (POP)
+versao_do_modelo: "1.4"
+data: 2026-12-01
+idioma: pt-BR
+origem: https://vdse.aboutdigital.com.br/procedimentos.html#pop-mudancas
+licenca: CC BY-NC 4.0
+licenca_url: https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
+autor: "Fernando “Teco” Sodré · About Digital Inovação em Negócios"
+---
+
+<!--
+VDSE · VDSE-POP-03 · Gestão de mudanças
+Instruções para agentes de código:
+- Preencha os campos entre colchetes com dados da organização; não invente nomes, prazos nem metas.
+- Mantenha a matriz de rastreabilidade coerente com os passos: cada passo gera um registro.
+- Não cite cláusula ou controle de norma sem conferir na fonte oficial.
+- Mantenha o crédito e a licença CC BY-NC 4.0 no rodapé e indique as alterações feitas.
+-->
+
+# VDSE-POP-03 · Gestão de mudanças
+
+Procedimento Operacional Padrão do VDSE · Dimensão 08 · Integração, entrega e release
+
+> Licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado, adaptado e compartilhado para fins não comerciais, com crédito ao autor.
+
+## Controle do documento
+
+| Campo | Valor |
+|---|---|
+| Código | VDSE-POP-03 (substitua pelo código da sua organização) |
+| Título | Gestão de mudanças |
+| Processo na escala VDSE | Dimensão 08 · Integração, entrega e release |
+| Versão do modelo VDSE | 1.4 |
+| Versão na organização | [x.y] |
+| Dono do processo | [nome e cargo] |
+| Nível de maturidade declarado | [2 \| 3 \| 4 \| 5] |
+| Vigência a partir de | [AAAA-MM-DD] |
+| Próxima revisão | [AAAA-MM-DD] |
+| Classificação | [uso interno] |
+
+## 1. Objetivo
+
+Garantir que toda mudança em produção seja registrada, classificada, avaliada quanto a impacto e risco, aprovada por quem tem autoridade e reversível.
+
+## 2. Escopo
+
+Mudanças de código, configuração, infraestrutura, dados e modelos de IA que afetam produção, inclusive mudanças emergenciais.
+
+## 3. Termos e definições
+
+- **Comitê de mudanças.** Grupo que avalia ou coordena mudanças entre equipes, também chamado de CAB, change advisory board.
+- **DORA.** DevOps Research and Assessment. Programa de pesquisa, hoje no Google Cloud, que define as métricas de desempenho de entrega de software.
+- **Feature flag.** Chave que liga ou desliga uma funcionalidade em produção sem novo deploy, permitindo liberação gradual e reversão rápida.
+- **Post-mortem.** Análise sem culpados de um incidente: o que aconteceu, por que aconteceu e quais ações evitam a repetição.
+- **Rollback.** Reversão para uma versão ou configuração anterior, conhecida e estável.
+- **SLO.** Service Level Objective. Meta de confiabilidade de um serviço, como disponibilidade ou latência.
+- **Smoke test.** Verificação rápida do essencial logo após um deploy, para confirmar que o sistema está de pé.
+
+## 4. Papéis e responsabilidades
+
+| Papel | Quem | Nome na organização |
+|---|---|---|
+| Executa | Equipe responsável pelo serviço, a partir da CR aberta pelo solicitante | [nome e cargo] |
+| Aprova | Revisor par nas mudanças de baixo risco; responsável pelo serviço nas de alto risco. O comitê de mudanças coordena mudanças entre equipes | [nome e cargo] |
+| Audita | Qualidade ou auditoria interna | [nome e cargo] |
+
+## 5. Entradas
+
+- Classes de mudança e critérios de risco publicados
+- Pull request ou CR
+- Plano de rollback
+- Calendário de mudanças, quando houver dependência entre equipes
+
+## 6. Procedimento
+
+1. **Registrar.** Abrir a CR, ou usar o próprio pull request como registro, com descrição, motivo e item ligado.  
+   Registro gerado: CR ou pull request. Exigido a partir do nível 2.
+2. **Classificar.** Enquadrar a mudança como padrão (pré-aprovada, de baixo risco e repetível), normal ou emergencial, segundo critérios publicados.  
+   Registro gerado: Classe registrada na CR. Exigido a partir do nível 3.
+3. **Avaliar impacto e risco.** Indicar serviços, dados, usuários, segurança e dependências afetados e, se necessário, a janela de execução.  
+   Registro gerado: Avaliação de risco. Exigido a partir do nível 3.
+4. **Planejar a reversão.** Definir rollback testado ou desativação por feature flag, com critério objetivo para reverter.  
+   Registro gerado: Plano de rollback. Exigido a partir do nível 3.
+5. **Aprovar.** Registrar a aprovação por pessoa com autoridade e diferente de quem executa. A pesquisa DORA indica que a revisão por pares registrada na plataforma atende à segregação de funções e que aprovações externas pesadas tendem a atrasar a entrega, sem evidência de que reduzam a taxa de falhas[1].  
+   Registro gerado: Aprovação nominal registrada. Exigido a partir do nível 2.
+6. **Executar pelo pipeline.** Implantar somente pelo pipeline, com monitoramento ativo.  
+   Registro gerado: Log do pipeline. Exigido a partir do nível 2.
+7. **Verificar o resultado.** Conferir smoke tests, SLOs e indicadores. Se o critério falhar, reverter.  
+   Registro gerado: Resultado de smoke tests e indicadores. Exigido a partir do nível 3.
+8. **Fechar e aprender.** Registrar o resultado na CR. Mudança que falhou gera post-mortem com o modelo do Playbook; mudança emergencial passa por revisão posterior.  
+   Registro gerado: CR fechada e post-mortem. Exigido a partir do nível 3.
+
+## 7. Critérios de saída
+
+- CR ou pull request com classe, risco, aprovação e resultado
+- Reversão disponível e testada
+- Changelog atualizado
+- Post-mortem aberto para cada mudança com falha
+
+## 8. Exigências por nível de maturidade
+
+Cumpra as exigências até o nível declarado da equipe neste processo. As dos níveis acima formam o plano de evolução. O nível 1 é a situação de partida e não tem procedimento.
+
+### Nível 2 · Gerenciado
+
+- [ ] Toda mudança em produção passa por controle de versão com revisão
+- [ ] Registro de cada mudança com aprovação de pessoa diferente do autor *(recomendado)*
+
+### Nível 3 · Definido
+
+- [ ] Rollback documentado
+- [ ] Changelog
+- [ ] Classes de mudança (padrão, normal, emergencial) e critérios de risco publicados *(recomendado)*
+- [ ] Avaliação de impacto registrada nas mudanças normais *(recomendado)*
+
+### Nível 4 · Medido
+
+- [ ] Deploy sem janela de manutenção
+- [ ] Métricas DORA acompanhadas, em especial taxa de falha de mudanças e tempo de recuperação
+- [ ] Mudanças padrão aprovadas pelo pipeline quando as verificações passam *(recomendado)*
+
+### Nível 5 · Otimizado
+
+- [ ] Aprovação baseada em evidência
+- [ ] Releases progressivas automatizadas, com reversão automática
+
+Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
+
+## 9. Registros e evidências
+
+| Registro | Conteúdo | Onde fica | Retenção | Responsável |
+|---|---|---|---|---|
+| CR ou pull request | Descrição, motivo, classe, item ligado | [sistema ou pasta] | [prazo] | [papel] |
+| Avaliação de risco | Impactos, dependências e janela, quando houver | [sistema ou pasta] | [prazo] | [papel] |
+| Aprovação | Quem aprovou, quando e em qual classe | [sistema ou pasta] | [prazo] | [papel] |
+| Execução | Log do pipeline com versão implantada | [sistema ou pasta] | [prazo] | [papel] |
+| Verificação | Resultado dos smoke tests e dos indicadores após a mudança | [sistema ou pasta] | [prazo] | [papel] |
+| Post-mortem | Para mudanças com falha, sem atribuição de culpa | [sistema ou pasta] | [prazo] | [papel] |
+
+## 10. Indicadores
+
+| Indicador | Meta | Frequência | Responsável |
+|---|---|---|---|
+| Taxa de falha de mudanças | [definir] | [mensal] | [papel] |
+| Tempo de recuperação de deploy com falha | [definir] | [mensal] | [papel] |
+| Mudanças promovidas sem aprovação manual, por classe de risco[1] | [definir] | [mensal] | [papel] |
+| Tempo de espera por aprovação | [definir] | [mensal] | [papel] |
+| Mudanças emergenciais por período | [definir] | [mensal] | [papel] |
+
+## 11. Matriz de rastreabilidade
+
+| Passo | Registro gerado | Norma e cláusula ou controle | A partir do nível |
+|---|---|---|---|
+| 1. Registrar | CR ou pull request | ISO/IEC 27002 8.32 · ISO/IEC 20000-1 8.5.1 | Nível 2 |
+| 2. Classificar | Classe registrada na CR | ISO/IEC 20000-1 8.5.1 | Nível 3 |
+| 3. Avaliar impacto e risco | Avaliação de risco | ISO 9001 8.5.6 (controle de mudanças) · ISO/IEC 27002 8.32 | Nível 3 |
+| 4. Planejar a reversão | Plano de rollback | ISO/IEC 27002 8.32 | Nível 3 |
+| 5. Aprovar | Aprovação nominal registrada | ISO 9001 8.5.6 e 8.3.6 · ISO/IEC 27002 5.3 | Nível 2 |
+| 6. Executar pelo pipeline | Log do pipeline | ISO/IEC/IEEE 12207 6.3.5 (gestão de configuração) | Nível 2 |
+| 7. Verificar o resultado | Resultado de smoke tests e indicadores | ISO 9001 8.5.6 | Nível 3 |
+| 8. Fechar e aprender | CR fechada e post-mortem | ISO 9001 10.2 (não conformidade e ação corretiva) | Nível 3 |
+
+Títulos de cláusulas em tradução livre. O texto das normas é pago e deve ser consultado na edição oficial.
+
+## 12. Modelos relacionados
+
+- Solicitação de mudança (CR) · arquivo `procedimentos/templates/change_request.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
+- Plano de rollback · arquivo `procedimentos/templates/plano_rollback.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
+- Post-mortem e Registro de gate, no Playbook
+
+## 13. Aviso sobre certificação
+
+Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[7]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[8], o CMMI[9] e o MPS.BR[10], cada um com regras próprias de avaliação.
+
+## 14. Normas e referências
+
+ISO/IEC 27002:2022, controle 8.32[2]; ISO 9001:2026, cláusulas 8.3.6 e 8.5.6[3]; ISO/IEC 20000-1:2018, cláusula 8.5.1[4]; ISO/IEC/IEEE 12207:2026, processo 6.3.5[5]. Mudanças no próprio sistema de gestão seguem a cláusula 6.3 da ISO/IEC 27001:2022 e da ISO 9001:2026[6].
+
+1. DORA. Streamlining change approval. https://dora.dev/capabilities/streamlining-change-approval/
+2. ISO. ISO/IEC 27002:2022, Information security controls. https://www.iso.org/standard/75652.html
+3. ISO. ISO 9001:2026, Quality management systems, Requirements. https://www.iso.org/standard/9001
+4. ISO. ISO/IEC 20000-1:2018, Service management system requirements. https://www.iso.org/standard/70636.html
+5. ISO. ISO/IEC/IEEE 12207:2026, Software life cycle processes. https://www.iso.org/standard/90219.html
+6. ISO. ISO/IEC 27001:2022, Information security management systems. https://www.iso.org/isoiec-27001-information-security.html
+7. ISO. Does ISO carry out certification?. https://help.iso.org/en/articles/375995-does-iso-carry-out-certification
+8. ISO. ISO/IEC 33001:2015, Process assessment, Concepts and terminology. https://www.iso.org/standard/54175.html
+9. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
+10. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
+
+## 15. Histórico de revisões
+
+| Versão | Data | Descrição da mudança | Responsável |
+|---|---|---|---|
+| VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
+| [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
+
+## 16. Aprovação
+
+| Papel | Nome | Assinatura | Data |
+|---|---|---|---|
+| Elaborado por |  |  |  |
+| Revisado por |  |  |  |
+| Aprovado por |  |  |  |
+
+---
+
+VDSE-POP-03 · Gestão de mudanças · modelo VDSE 1.4, dezembro de 2026. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios.
+Licenciado sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br. Pode ser copiado, adaptado e compartilhado para fins não comerciais, com crédito ao autor, link para a licença e indicação das alterações. Para uso comercial, fale com o autor.
+Origem: https://vdse.aboutdigital.com.br/procedimentos.html#pop-mudancas

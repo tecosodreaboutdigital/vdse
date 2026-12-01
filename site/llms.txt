@@ -1,6 +1,6 @@
 # VDSE · Value-Driven Software Engineering
 
-> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Quatro partes (Framework, Playbook para equipes, Escala de maturidade e Procedimentos), em português do Brasil; as três primeiras também em inglês e espanhol da América Latina. Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4 (português), dezembro de 2026; inglês e espanhol na versão 1.3. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0; o restante tem todos os direitos reservados.
+> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Quatro partes (Framework, Playbook para equipes, Escala de maturidade e Procedimentos), em português do Brasil; as três primeiras também em inglês e espanhol da América Latina. Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4 (português), dezembro de 2026; inglês e espanhol na versão 1.3. Licenças: toda a parte Procedimentos (página, POPs e modelos, inclusive os arquivos Markdown e PDF) é licenciada sob CC BY-NC 4.0; o Framework, o Playbook e a Escala de maturidade têm todos os direitos reservados. Detalhes na seção Licenças, abaixo.
 
 As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.
 
@@ -27,6 +27,23 @@ Ao citar, atribua a Fernando “Teco” Sodré · About Digital e indique o ende
 - [Playbook VDSE · equipos de desarrollo y calidad](https://vdse.aboutdigital.com.br/es/playbook.html): Playbook del VDSE para equipos de desarrollo y de calidad: rituales, criterios por etapa, pruebas, plantillas de documentos, catálogo de métodos y normas técnicas.
 - [Escala de madurez VDSE · desarrollo, documentación y arquitectura](https://vdse.aboutdigital.com.br/es/maturidade.html): Escala de madurez del VDSE en ingeniería de software: cinco niveles y doce dimensiones, con los documentos, las prácticas y las normas exigidos en cada nivel.
 - [Texto completo en español](https://vdse.aboutdigital.com.br/es/llms-full.txt): las tres partes en texto, con todas las pestañas expandidas
+
+## Procedimentos para download (CC BY-NC 4.0)
+
+Os seis POPs em Markdown, no formato de documento controlado (controle do documento, procedimento, exigências por nível, registros, matriz de rastreabilidade, histórico de revisões e aprovação). Há também versão em PDF com o mesmo nome e o pacote completo.
+
+- [VDSE-POP-01 · Ambientes](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-01-Ambientes-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-01-Ambientes-v1.4.pdf
+- [VDSE-POP-02 · Codificação e revisão](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-02-Codificacao-e-revisao-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-02-Codificacao-e-revisao-v1.4.pdf
+- [VDSE-POP-03 · Gestão de mudanças](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-03-Gestao-de-mudancas-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-03-Gestao-de-mudancas-v1.4.pdf
+- [VDSE-POP-04 · Pipeline de CI/CD](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-04-Pipeline-de-CI-CD-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-04-Pipeline-de-CI-CD-v1.4.pdf
+- [VDSE-POP-05 · Release e reversão](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-05-Release-e-reversao-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-05-Release-e-reversao-v1.4.pdf
+- [VDSE-POP-06 · Fluxo upstream e downstream](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-06-Fluxo-upstream-e-downstream-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-06-Fluxo-upstream-e-downstream-v1.4.pdf
+- [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)
+
+## Licenças
+
+- Procedimentos: a página https://vdse.aboutdigital.com.br/procedimentos.html, os POPs e os modelos, em HTML, Markdown e PDF, são licenciados sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/. Podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito a Fernando “Teco” Sodré · About Digital, link para a licença e indicação das alterações. Uso comercial depende de autorização do autor.
+- Framework, Playbook e Escala de maturidade: © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, todos os direitos reservados. Podem ser lidos, resumidos e citados com atribuição e link.
 
 ## Optional
 
