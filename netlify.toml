@@ -1,0 +1,19 @@
+# VDSE · Value-Driven Software Engineering
+# Site estático: três páginas HTML autocontidas, sem etapa de build.
+
+[build]
+  publish = "site"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    # Para manter a página fora dos buscadores, remova o # da linha abaixo:
+    # X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
