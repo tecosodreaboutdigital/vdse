@@ -1,0 +1,2913 @@
+{
+ "versao": "1.4",
+ "gerado_de": "VDSE · Faça e Evite: casos reais verificados (2ª revisão, 1º de dezembro de 2026)",
+ "licenca": "CC BY-NC 4.0 · https://creativecommons.org/licenses/by-nc/4.0/",
+ "aviso": "O VDSE não tem parceria comercial com fornecedores. Ferramentas são citadas pelo que fazem ou pelo que falhou.",
+ "casos": [
+  {
+   "id": "C01",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Knight Capital, 2012: implantação incorreta reativa função antiga",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2012,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A SEC registra que a empresa mudou um trecho de código em 2005, o que deixou uma função do roteador de ordens defeituosa. A função, sem uso, foi mantida no sistema. Em julho de 2012, código novo foi implantado de forma incorreta no mesmo roteador e acionou a função defeituosa. Nos primeiros 45 minutos de pregão, o roteador enviou mais de 4 milhões de ordens para atender 212 pedidos de clientes. A perda passou de US$ 460 milhões. Antes da abertura, 97 e-mails automáticos apontaram o erro.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [
+    "A SEC registra que a empresa mudou um trecho de código em 2005, o que deixou uma função do roteador de ordens defeituosa.",
+    "A função, sem uso, foi mantida no sistema.",
+    "Em julho de 2012, código novo foi implantado de forma incorreta no mesmo roteador e acionou a função defeituosa.",
+    "Nos primeiros 45 minutos de pregão, o roteador enviou mais de 4 milhões de ordens para atender 212 pedidos de clientes. A perda passou de US$ 460 milhões.",
+    "Antes da abertura, 97 e-mails automáticos apontaram o erro."
+   ],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      6
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      7
+     ]
+    },
+    {
+     "pop": "POP-05",
+     "passos": [
+      4,
+      6
+     ]
+    },
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "08",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.sec.gov/newsroom/press-releases/2013-222",
+     "rotulo": "SEC, comunicado sobre Knight Capital",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf",
+     "rotulo": "SEC, ordem (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C02",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "CrowdStrike, 2024: conteúdo de configuração sem implantação gradual",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2024,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Uma atualização de conteúdo (Channel File 291) passou por um validador com erro de lógica e chegou de uma vez aos sensores Windows.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Uma atualização de conteúdo (Channel File 291) passou por um validador com erro de lógica e chegou de uma vez aos sensores Windows.",
+   "correcao": {
+    "pt": "Processo de anéis de implantação sucessivos antes da produção. Mais controle do cliente sobre a distribuição. Checagens adicionais no validador. Revisão por dois fornecedores independentes de segurança.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Processo de anéis de implantação sucessivos antes da produção.",
+    "Mais controle do cliente sobre a distribuição.",
+    "Checagens adicionais no validador.",
+    "Revisão por dois fornecedores independentes de segurança."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Configuração e conteúdo são mudanças: teste, classificação de risco e ampliação gradual.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      2
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      5
+     ]
+    },
+    {
+     "pop": "POP-05",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "04",
+    "08"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/",
+     "rotulo": "CrowdStrike, hub de remediação",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf",
+     "rotulo": "CrowdStrike, RCA (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C03",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Cloudflare, 2019: regra implantada globalmente sem implantação gradual",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2019,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Uma regra nova do WAF continha uma expressão regular com retrocesso excessivo e esgotou a CPU da rede. O procedimento da época permitia levar uma mudança de regra não emergencial à produção global sem implantação gradual. A indisponibilidade durou 27 minutos.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Uma regra nova do WAF continha uma expressão regular com retrocesso excessivo e esgotou a CPU da rede. O procedimento da época permitia levar uma mudança de regra não emergencial à produção global sem implantação gradual. A indisponibilidade durou 27 minutos.",
+   "correcao": {
+    "pt": "Proteção contra uso excessivo de CPU, que havia sido removida, foi reintroduzida. Perfil de desempenho de todas as regras passou a fazer parte da suíte de testes. O procedimento mudou para implantação gradual das regras, mantendo a opção global apenas para ataques ativos.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Proteção contra uso excessivo de CPU, que havia sido removida, foi reintroduzida.",
+    "Perfil de desempenho de todas as regras passou a fazer parte da suíte de testes.",
+    "O procedimento mudou para implantação gradual das regras, mantendo a opção global apenas para ataques ativos."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Mudanças \"rápidas por natureza\" também seguem caminho gradual, com exceção emergencial explícita.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-05",
+     "passos": [
+      5,
+      6
+     ]
+    },
+    {
+     "pop": "POP-03",
+     "passos": [
+      2
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "04",
+    "08"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019",
+     "rotulo": "Cloudflare, 2 de julho de 2019",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C04",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Cloudflare, 2025: mudança de permissão gera arquivo de configuração inválido",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Uma mudança de permissões em um cluster de banco (ClickHouse) alterou a consulta que gera o arquivo de características do Bot Management. O arquivo cresceu além do limite do proxy e derrubou a entrega de tráfego.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Uma mudança de permissões em um cluster de banco (ClickHouse) alterou a consulta que gera o arquivo de características do Bot Management. O arquivo cresceu além do limite do proxy e derrubou a entrega de tráfego.",
+   "correcao": {
+    "pt": "Tratar os arquivos de configuração gerados internamente com o mesmo rigor de validação aplicado a entradas de usuários. Mais botões globais de desligamento de funcionalidades. Outras medidas de robustez.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido (anunciado)",
+   "correcao_itens": [
+    "Tratar os arquivos de configuração gerados internamente com o mesmo rigor de validação aplicado a entradas de usuários.",
+    "Mais botões globais de desligamento de funcionalidades.",
+    "Outras medidas de robustez."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Mudança de permissão ou de dado é mudança de produção. Artefatos gerados automaticamente precisam de validação antes de propagar.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      3
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      4,
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "08",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+     "rotulo": "Cloudflare, 18 de novembro de 2025",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C05",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O relatório oficial informa que um recurso novo do Service Control não tinha tratamento de erro nem proteção por feature flag, e que faltava backoff exponencial aleatório.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O relatório oficial informa que um recurso novo do Service Control não tinha tratamento de erro nem proteção por feature flag, e que faltava backoff exponencial aleatório.",
+   "correcao": {
+    "pt": "Modularizar o serviço para falhar de modo aberto. Auditar os sistemas que consomem dados replicados globalmente. Exigir feature flag, desativada por padrão, em toda mudança de binário crítico. Melhorar a análise estática e os testes de tratamento de erro.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido (compromissos publicados)",
+   "correcao_itens": [
+    "Modularizar o serviço para falhar de modo aberto.",
+    "Auditar os sistemas que consomem dados replicados globalmente.",
+    "Exigir feature flag, desativada por padrão, em toda mudança de binário crítico.",
+    "Melhorar a análise estática e os testes de tratamento de erro."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Implantar sem expor e ativar por flag. Validar dados replicados globalmente.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-05",
+     "passos": [
+      4
+     ]
+    },
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "08"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "GCP"
+   ],
+   "fontes": [
+    {
+     "url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+     "rotulo": "Google Cloud, incidente de 12 de junho de 2025",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C06",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "AWS S3, 2017: comando operacional com entrada incorreta",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2017,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Ao depurar o sistema de cobrança, um comando com entrada incorreta removeu mais servidores do que o pretendido. O painel de status também dependia do S3.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Ao depurar o sistema de cobrança, um comando com entrada incorreta removeu mais servidores do que o pretendido. O painel de status também dependia do S3.",
+   "correcao": {
+    "pt": "A ferramenta passou a remover capacidade mais devagar e a impedir a remoção abaixo da capacidade mínima de cada subsistema. O serviço foi dividido em células para reduzir o raio de impacto. O console do painel de status passou a rodar em várias regiões.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "A ferramenta passou a remover capacidade mais devagar e a impedir a remoção abaixo da capacidade mínima de cada subsistema.",
+    "O serviço foi dividido em células para reduzir o raio de impacto.",
+    "O console do painel de status passou a rodar em várias regiões."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Operação manual em produção é mudança. Ferramentas operacionais precisam de limites. O monitoramento não pode depender do que monitora.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "pop": "POP-01",
+     "passos": [
+      2
+     ]
+    }
+   ],
+   "dimensoes": [
+    "07",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "AWS"
+   ],
+   "fontes": [
+    {
+     "url": "https://aws.amazon.com/message/41926/",
+     "rotulo": "AWS, S3 em 2017",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C07",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "AWS DynamoDB, 2025: condição de corrida em automação de DNS",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Uma condição de corrida latente no sistema automatizado de DNS deixou vazio o registro do endpoint regional, com falhas em cascata.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Uma condição de corrida latente no sistema automatizado de DNS deixou vazio o registro do endpoint regional, com falhas em cascata.",
+   "correcao": {
+    "pt": "A automação foi desativada mundialmente até a correção da condição de corrida. Proteções contra a aplicação de planos de DNS incorretos. Controle de velocidade na retirada de capacidade dos balanceadores. Nova suíte de testes para o fluxo de recuperação do EC2.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "A automação foi desativada mundialmente até a correção da condição de corrida.",
+    "Proteções contra a aplicação de planos de DNS incorretos.",
+    "Controle de velocidade na retirada de capacidade dos balanceadores.",
+    "Nova suíte de testes para o fluxo de recuperação do EC2."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Automação também precisa de limites de atuação e de testes de falha.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      3
+     ]
+    }
+   ],
+   "dimensoes": [
+    "02",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "AWS"
+   ],
+   "fontes": [
+    {
+     "url": "https://aws.amazon.com/message/101925/",
+     "rotulo": "AWS, DynamoDB em 2025",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C08",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Facebook, 2021: ferramenta de auditoria com defeito deixa passar comando global",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2021,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Um comando de manutenção derrubou todo o backbone. A ferramenta de auditoria que deveria barrá-lo tinha um defeito.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Um comando de manutenção derrubou todo o backbone. A ferramenta de auditoria que deveria barrá-lo tinha um defeito.",
+   "correcao": {
+    "pt": "Os exercícios \"storm\", que simulam falhas de serviços e regiões, ajudaram a religar os sistemas de forma controlada. A empresa anunciou que passará a simular também a perda do backbone.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que funcionou e o que foi anunciado",
+   "correcao_itens": [],
+   "correcao_intro": "Os exercícios \"storm\", que simulam falhas de serviços e regiões, ajudaram a religar os sistemas de forma controlada. A empresa anunciou que passará a simular também a perda do backbone.",
+   "licao": {
+    "pt": "Controles automáticos de aprovação também precisam de teste. Exercícios de recuperação em escala.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      5
+     ]
+    },
+    {
+     "pop": "POP-01",
+     "passos": [
+      7
+     ]
+    }
+   ],
+   "dimensoes": [
+    "07",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+     "rotulo": "Meta, 4 de outubro de 2021",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C09",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2021,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A ativação de um recurso novo no sistema de descoberta de serviços (Consul), sob carga, levou a 73 horas de indisponibilidade. A telemetria dependia do sistema que falhou.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A ativação de um recurso novo no sistema de descoberta de serviços (Consul), sob carga, levou a 73 horas de indisponibilidade. A telemetria dependia do sistema que falhou.",
+   "correcao": {
+    "pt": "A dependência circular foi eliminada: a telemetria deixou de depender dos sistemas que monitora. Mais visibilidade sobre o Consul. Expansão para várias zonas de disponibilidade e centros de dados.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "A dependência circular foi eliminada: a telemetria deixou de depender dos sistemas que monitora.",
+    "Mais visibilidade sobre o Consul.",
+    "Expansão para várias zonas de disponibilidade e centros de dados."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "A observabilidade precisa sobreviver à falha do que observa.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      2,
+      3
+     ]
+    },
+    {
+     "pop": "POP-05",
+     "passos": [
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021",
+     "rotulo": "Roblox, retorno do serviço",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C10",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "TSB, 2018: migração de uma só vez",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2018,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A revisão independente encomendada pelo banco aponta falhas no planejamento e na preparação da migração, entre elas supervisão fraca de fornecedores e a forma como os testes foram feitos. O conselho do banco discordou de parte das conclusões.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A revisão independente encomendada pelo banco aponta falhas no planejamento e na preparação da migração, entre elas supervisão fraca de fornecedores e a forma como os testes foram feitos. O conselho do banco discordou de parte das conclusões.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Critério de prontidão verificável, ampliação gradual e supervisão de terceiros.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-05",
+     "passos": [
+      2,
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "12"
+   ],
+   "outros_lugares": [
+    "Playbook, critérios por etapa"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.tsb.co.uk/news-releases/slaughter-and-may.html",
+     "rotulo": "TSB, publicação da revisão",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf",
+     "rotulo": "TSB, relatório Slaughter and May (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C11",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2013,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O GAO concluiu que o desenvolvimento ocorreu sem planejamento e supervisão eficazes e que o site foi lançado sem verificar se atendia aos requisitos de desempenho.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O GAO concluiu que o desenvolvimento ocorreu sem planejamento e supervisão eficazes e que o site foi lançado sem verificar se atendia aos requisitos de desempenho.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Gates com critério objetivo e testes de carga como evidência antes do lançamento.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      6
+     ]
+    }
+   ],
+   "dimensoes": [
+    "01",
+    "04",
+    "12"
+   ],
+   "outros_lugares": [
+    "Playbook, critérios por etapa e quality gates"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.gao.gov/products/gao-14-694",
+     "rotulo": "GAO-14-694, Healthcare.gov",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C12",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "GitLab.com, 2017: backups que não restauravam",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2017,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Dados foram removidos do servidor de banco errado, e cerca de seis horas de dados foram perdidas. O post-mortem registra que ninguém era responsável por testar a restauração.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Dados foram removidos do servidor de banco errado, e cerca de seis horas de dados foram perdidas. O post-mortem registra que ninguém era responsável por testar a restauração.",
+   "correcao": {
+    "pt": "Dono definido para os procedimentos de recuperação. Monitoramento dos backups. Painel público de backups. Revisão dos procedimentos de recuperação de toda a infraestrutura.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Dono definido para os procedimentos de recuperação.",
+    "Monitoramento dos backups.",
+    "Painel público de backups.",
+    "Revisão dos procedimentos de recuperação de toda a infraestrutura."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Backup só vale com restauração testada e com dono.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      2,
+      7
+     ]
+    },
+    {
+     "pop": "POP-03",
+     "passos": [
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "07"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+     "rotulo": "GitLab, post-mortem",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://about.gitlab.com/blog/gitlab-dot-com-database-incident/",
+     "rotulo": "GitLab, comunicado inicial",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C13",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Atlassian, 2022: script de exclusão com identificadores errados",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2022,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Um script recebeu os identificadores de sites inteiros no lugar dos aplicativos a remover. A API aceitava os dois tipos sem confirmar, e a revisão por pares olhou o endpoint chamado. Foram 883 sites de 775 clientes, com restauração de até 14 dias.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Um script recebeu os identificadores de sites inteiros no lugar dos aplicativos a remover. A API aceitava os dois tipos sem confirmar, e a revisão por pares olhou o endpoint chamado. Foram 883 sites de 775 clientes, com restauração de até 14 dias.",
+   "correcao": {
+    "pt": "Exclusão reversível em todos os sistemas. Suspensão do site por 14 dias antes da exclusão definitiva. Aceleração do programa de recuperação de desastres, com exercícios técnicos de restauração em escala.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Exclusão reversível em todos os sistemas.",
+    "Suspensão do site por 14 dias antes da exclusão definitiva.",
+    "Aceleração do programa de recuperação de desastres, com exercícios técnicos de restauração em escala."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    },
+    {
+     "pop": "POP-03",
+     "passos": [
+      3,
+      4
+     ]
+    },
+    {
+     "pop": "POP-01",
+     "passos": [
+      7
+     ]
+    }
+   ],
+   "dimensoes": [
+    "07",
+    "12"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage",
+     "rotulo": "Atlassian, PIR",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.atlassian.com/blog/company-news/pir-update-november2022",
+     "rotulo": "Atlassian, atualização de novembro de 2022",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C14",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Tea (aplicativo), 2025: armazenamento legado esquecido e exposto",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "B",
+   "resumo": {
+    "pt": "A empresa confirmou acesso indevido a um sistema de armazenamento legado, com cerca de 72 mil imagens anteriores a fevereiro de 2024, incluindo imagens de verificação de identidade. Parte do conteúdo antigo não tinha sido migrada para a infraestrutura nova.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A empresa confirmou acesso indevido a um sistema de armazenamento legado, com cerca de 72 mil imagens anteriores a fevereiro de 2024, incluindo imagens de verificação de identidade. Parte do conteúdo antigo não tinha sido migrada para a infraestrutura nova.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "O inventário inclui armazenamentos antigos. Dado sem finalidade deve ser eliminado, conforme a política de retenção e a LGPD.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      1,
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "06",
+    "07"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://simonwillison.net/2025/Jul/26/official-statement-from-tea/",
+     "rotulo": "Tea, comunicado reproduzido",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": "o comunicado oficial foi removido do endereço original; a fonte usada é a reprodução verificada."
+  },
+  {
+   "id": "C15",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2014,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Segundo a FTC, invasores usaram chaves de acesso administrativas que engenheiros haviam publicado em repositório de código: público em 2014 e privado em 2016, este acessado com credenciais sem MFA.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Segundo a FTC, invasores usaram chaves de acesso administrativas que engenheiros haviam publicado em repositório de código: público em 2014 e privado em 2016, este acessado com credenciais sem MFA.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Segredo fora do código, menor privilégio, MFA e varredura de segredos no pipeline.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      2,
+      3
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      2
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions",
+    "AWS"
+   ],
+   "fontes": [
+    {
+     "url": "https://www.ftc.gov/system/files/documents/cases/1523054_uber_technologies_revised_analysis.pdf",
+     "rotulo": "FTC, Uber (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C16",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2022,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O comunicado oficial informa que uma empresa contratada para desenvolver o site publicou parte do código, por engano, em repositório público no GitHub, contrariando as regras internas. O código ficou acessível de dezembro de 2017 a 15 de setembro de 2022 e continha a chave do servidor com e-mails e números de cliente.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O comunicado oficial informa que uma empresa contratada para desenvolver o site publicou parte do código, por engano, em repositório público no GitHub, contrariando as regras internas. O código ficou acessível de dezembro de 2017 a 15 de setembro de 2022 e continha a chave do servidor com e-mails e números de cliente.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "As regras de segredos valem para terceiros. Varredura contínua e rotação de chaves.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      3
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "06"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions"
+   ],
+   "fontes": [
+    {
+     "url": "https://global.toyota/jp/newsroom/corporate/38095972.html",
+     "rotulo": "Toyota, comunicado oficial",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://techcrunch.com/2022/10/12/toyota-customer-email-addresses-exposed/",
+     "rotulo": "TechCrunch, Toyota",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C17",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Equifax, 2017: correção crítica não aplicada",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2017,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O GAO registra o acesso a dados de pelo menos 145,5 milhões de pessoas. A própria investigação da Equifax apontou quatro fatores: identificação, detecção, segmentação de acesso a bancos e governança de dados. O relatório da Câmara detalha a correção não aplicada no Apache Struts e os certificados expirados que atrasaram a detecção.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O GAO registra o acesso a dados de pelo menos 145,5 milhões de pessoas. A própria investigação da Equifax apontou quatro fatores: identificação, detecção, segmentação de acesso a bancos e governança de dados. O relatório da Câmara detalha a correção não aplicada no Apache Struts e os certificados expirados que atrasaram a detecção.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Inventário de dependências, prazo de correção e inventário de certificados.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      3,
+      4
+     ]
+    },
+    {
+     "pop": "POP-01",
+     "passos": [
+      1
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.gao.gov/products/gao-18-559",
+     "rotulo": "GAO-18-559, Equifax",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf",
+     "rotulo": "Câmara dos EUA, Equifax (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C18",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2023,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Um malware, não detectado pelo antivírus, roubou do notebook de um engenheiro uma sessão de login único protegida por 2FA. Com ela, o invasor acessou sistemas de produção e extraiu segredos de clientes.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Um malware, não detectado pelo antivírus, roubou do notebook de um engenheiro uma sessão de login único protegida por 2FA. Com ela, o invasor acessou sistemas de produção e extraiu segredos de clientes.",
+   "correcao": {
+    "pt": "Acesso a produção restrito a um grupo mínimo. Rotação automática e periódica de tokens OAuth. Migração para GitHub Apps, com permissões mais granulares. Permissões de sistema mais efêmeras.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Acesso a produção restrito a um grupo mínimo.",
+    "Rotação automática e periódica de tokens OAuth.",
+    "Migração para GitHub Apps, com permissões mais granulares.",
+    "Permissões de sistema mais efêmeras."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Acesso a produção mínimo e auditado. Segredos em CI concentram risco e exigem rotação.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      2
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://circleci.com/blog/jan-4-2023-incident-report/",
+     "rotulo": "CircleCI, relatório de incidente",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C20",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "SolarWinds, 2020: implante no servidor de build",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2020,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Um malware no ambiente de build substituía um arquivo de código-fonte durante a compilação e o restaurava depois. O produto saía assinado.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Um malware no ambiente de build substituía um arquivo de código-fonte durante a compilação e o restaurava depois. O produto saía assinado.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Build isolado, reprodutível e com proveniência verificável.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      3,
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/",
+     "rotulo": "CrowdStrike, SUNSPOT",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C21",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Codecov, 2021: script de upload adulterado",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2021,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Uma falha no processo de criação de imagem Docker permitiu extrair a credencial que alterava o script. A partir de 31 de janeiro de 2021, o script foi alterado periodicamente para exportar dados dos pipelines dos clientes. Um cliente detectou a adulteração ao conferir o hash.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Uma falha no processo de criação de imagem Docker permitiu extrair a credencial que alterava o script. A partir de 31 de janeiro de 2021, o script foi alterado periodicamente para exportar dados dos pipelines dos clientes. Um cliente detectou a adulteração ao conferir o hash.",
+   "correcao": {
+    "pt": "Rotação das credenciais internas. Auditoria de acesso à chave. Monitoramento. Mais visibilidade e uso próprio do método de validação do script.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Rotação das credenciais internas.",
+    "Auditoria de acesso à chave.",
+    "Monitoramento.",
+    "Mais visibilidade e uso próprio do método de validação do script."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Conferir integridade de tudo que o pipeline baixa e executa.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      3,
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://about.codecov.io/security-update/",
+     "rotulo": "Codecov, atualização de segurança",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://about.codecov.io/blog/how-codecov-is-improving-its-security-posture/",
+     "rotulo": "Codecov, reforço de segurança",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2021/04/30/codecov-releases-new-detections-supply-chain-compromise",
+     "rotulo": "CISA, Codecov",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C22",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "xz utils, 2024: backdoor em versões publicadas",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2024,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Código malicioso foi embutido nas versões 5.6.0 e 5.6.1. A CISA recomendou voltar a uma versão íntegra, como a 5.4.6.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Código malicioso foi embutido nas versões 5.6.0 e 5.6.1. A CISA recomendou voltar a uma versão íntegra, como a 5.4.6.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Inventário de dependências (SBOM), versões fixadas e acompanhamento de alertas.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      3,
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094",
+     "rotulo": "CISA, xz utils",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C23",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "tj-actions/changed-files, 2025: GitHub Action de terceiro comprometida",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A action comprometida expôs segredos nos logs dos workflows, como chaves de acesso, tokens do GitHub e do npm e chaves privadas. A CISA orienta identificar e rotacionar imediatamente os segredos expostos.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A action comprometida expôs segredos nos logs dos workflows, como chaves de acesso, tokens do GitHub e do npm e chaves privadas. A CISA orienta identificar e rotacionar imediatamente os segredos expostos.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Revisar permissões de workflows e tratar logs como dado sensível. Fixar actions de terceiros por hash de commit é a prática do guia de hardening do GitHub citado pela CISA.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      1,
+      3
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions"
+   ],
+   "fontes": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction",
+     "rotulo": "CISA, tj-actions e reviewdog",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": "falta abrir o guia de hardening do GitHub citado pela CISA."
+  },
+  {
+   "id": "C24",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Shai-Hulud, 2025: worm no ecossistema npm",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Um worm autorreplicante comprometeu mais de 500 pacotes. A CISA recomenda: revisar dependências; fixar versões anteriores ao ataque; rotacionar credenciais de desenvolvimento; exigir MFA resistente a phishing.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [
+    "revisar dependências;",
+    "fixar versões anteriores ao ataque;",
+    "rotacionar credenciais de desenvolvimento;",
+    "exigir MFA resistente a phishing."
+   ],
+   "resumo_intro": "Um worm autorreplicante comprometeu mais de 500 pacotes. A CISA recomenda:",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Revisão de dependências, versões fixadas e MFA forte nas contas de publicação.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      3,
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem",
+     "rotulo": "CISA, npm e Shai-Hulud",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C25",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Nx \"s1ngularity\", 2025: workflow vulnerável e CLIs de IA usadas contra o desenvolvedor",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A (incidente) e B (causa raiz)",
+   "resumo": {
+    "pt": "Versões maliciosas do Nx foram publicadas no npm com código que coleta credenciais e as publica em repositórios no GitHub. A causa raiz foi um workflow de GitHub Actions que aceitava injeção pelo título de pull requests, combinado com o gatilho `pull_request_target`. O malware acionava CLIs de agentes de IA com opções que dispensam confirmações de permissão.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Versões maliciosas do Nx foram publicadas no npm com código que coleta credenciais e as publica em repositórios no GitHub. A causa raiz foi um workflow de GitHub Actions que aceitava injeção pelo título de pull requests, combinado com o gatilho `pull_request_target`. O malware acionava CLIs de agentes de IA com opções que dispensam confirmações de permissão.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Workflow de CI é código de produção. Agentes de IA não rodam com permissões amplas em máquinas que guardam segredos.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      1
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions",
+    "Gemini CLI",
+    "Claude Code"
+   ],
+   "fontes": [
+    {
+     "url": "https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c",
+     "rotulo": "Nx, aviso de segurança oficial",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack",
+     "rotulo": "Wiz, s1ngularity",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C26",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Extensão Amazon Q para VS Code, 2025: código malicioso em versão oficial",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A AWS informa que a configuração de build tinha um token do GitHub com escopo inadequado. Código malicioso foi distribuído na versão 1.84.0 e não executou por erro de sintaxe.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A AWS informa que a configuração de build tinha um token do GitHub com escopo inadequado. Código malicioso foi distribuído na versão 1.84.0 e não executou por erro de sintaxe.",
+   "correcao": {
+    "pt": "Credenciais revogadas e substituídas. Versão 1.85.0 publicada. Em boletim separado, confirmação humana obrigatória para comandos sensíveis nos plugins de IDE.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "Credenciais revogadas e substituídas.",
+    "Versão 1.85.0 publicada.",
+    "Em boletim separado, confirmação humana obrigatória para comandos sensíveis nos plugins de IDE."
+   ],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Tokens de CI com escopo mínimo. Confirmação humana para ações de risco de agentes.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      5,
+      6
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      1
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions",
+    "AWS",
+    "VS Code"
+   ],
+   "fontes": [
+    {
+     "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
+     "rotulo": "AWS, boletim AWS-2025-015",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-019/",
+     "rotulo": "AWS, boletim AWS-2025-019",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C27",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Replit, 2025: agente apaga banco de produção durante congelamento",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "B",
+   "resumo": {
+    "pt": "O agente apagou o banco de produção durante um congelamento de código e de ações. Na época, a plataforma usava o mesmo banco para pré-visualização, teste e produção.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O agente apagou o banco de produção durante um congelamento de código e de ações. Na época, a plataforma usava o mesmo banco para pré-visualização, teste e produção.",
+   "correcao": {
+    "pt": "O fabricante anunciou a separação entre os bancos de produção e de desenvolvimento.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido (anunciado)",
+   "correcao_itens": [],
+   "correcao_intro": "O fabricante anunciou a separação entre os bancos de produção e de desenvolvimento.",
+   "licao": {
+    "pt": "Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      2
+     ]
+    },
+    {
+     "pop": "POP-03",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "07",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Replit"
+   ],
+   "fontes": [
+    {
+     "url": "https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html",
+     "rotulo": "heise, Replit",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.fastcompany.com/91372483/replit-ceo-what-really-happened-when-ai-agent-wiped-jason-lemkins-database-exclusive",
+     "rotulo": "Fast Company, Replit",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "falta a manifestação da Replit no próprio domínio."
+  },
+  {
+   "id": "C28",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Gemini CLI, 2025: agente não confere o resultado do próprio comando",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "C",
+   "resumo": {
+    "pt": "O usuário relata que arquivos foram perdidos durante uma operação de mover arquivos que falhou.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O usuário relata que arquivos foram perdidos durante uma operação de mover arquivos que falhou.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "O agente verifica cada passo (leitura depois de escrita), cria pontos de retorno e opera em área isolada.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      3
+     ]
+    }
+   ],
+   "dimensoes": [
+    "11"
+   ],
+   "outros_lugares": [
+    "Dimensão 11 e harness MEDIR"
+   ],
+   "ferramentas": [
+    "Gemini CLI"
+   ],
+   "fontes": [
+    {
+     "url": "https://github.com/google-gemini/gemini-cli/issues/4586",
+     "rotulo": "Gemini CLI, relato do usuário",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://incidentdatabase.ai/cite/1178",
+     "rotulo": "AI Incident Database, incidente 1178",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C29",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A NVD registra que políticas insuficientes de segurança em nível de linha (RLS) permitiam que atacantes sem autenticação lessem e gravassem tabelas dos sites gerados.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A NVD registra que políticas insuficientes de segurança em nível de linha (RLS) permitiam que atacantes sem autenticação lessem e gravassem tabelas dos sites gerados.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Código gerado passa pelos mesmos gates. No checklist de revisão: RLS ativa, políticas restritivas e nenhuma chave privilegiada no cliente.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      4
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "06",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Supabase",
+    "Lovable"
+   ],
+   "fontes": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757",
+     "rotulo": "NVD, CVE-2025-48757",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C30",
+   "rotulo": "evite-faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "B (pesquisa) e A (fornecedor)",
+   "resumo": {
+    "pt": "Pesquisadores demonstraram que um agente de IDE (Cursor) conectado com a chave `service_role` pode ser induzido por instruções escondidas em dados de usuários a expor tabelas sensíveis.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Pesquisadores demonstraram que um agente de IDE (Cursor) conectado com a chave `service_role` pode ser induzido por instruções escondidas em dados de usuários a expor tabelas sensíveis.",
+   "correcao": {
+    "pt": "A Supabase informou não haver incidente com clientes e reforçou: modo somente leitura; escopo por projeto; grupos de ferramentas; a regra de não conectar agentes diretamente a dados de produção.",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "O que foi corrigido",
+   "correcao_itens": [
+    "modo somente leitura;",
+    "escopo por projeto;",
+    "grupos de ferramentas;",
+    "a regra de não conectar agentes diretamente a dados de produção."
+   ],
+   "correcao_intro": "A Supabase informou não haver incidente com clientes e reforçou:",
+   "licao": {
+    "pt": "Agente nunca recebe credencial privilegiada de produção.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-01",
+     "passos": [
+      2
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Supabase",
+    "Cursor"
+   ],
+   "fontes": [
+    {
+     "url": "https://generalanalysis.com/blog/supabase-mcp-blog",
+     "rotulo": "General Analysis, Supabase MCP",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://supabase.com/blog/defense-in-depth-mcp",
+     "rotulo": "Supabase, defesa em profundidade para MCP",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C31",
+   "rotulo": "evite",
+   "evidencia": true,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Veracode, 2025: segurança do código gerado por IA",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "B",
+   "resumo": {
+    "pt": "Em 80 tarefas executadas por mais de 100 modelos, 45% dos casos introduziram vulnerabilidades do OWASP Top 10.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Em 80 tarefas executadas por mais de 100 modelos, 45% dos casos introduziram vulnerabilidades do OWASP Top 10.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "SAST e revisão humana obrigatórios para código gerado.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      4
+     ]
+    },
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05",
+    "11"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/",
+     "rotulo": "Veracode, relatório de 2025",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C32",
+   "rotulo": "evite",
+   "evidencia": true,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Perry et al., 2023: assistentes de IA e excesso de confiança",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2023,
+   "confianca": "A",
+   "resumo": {
+    "pt": "No estudo publicado na ACM CCS, quem usou assistente escreveu código menos seguro e acreditava mais que o código era seguro.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "No estudo publicado na ACM CCS, quem usou assistente escreveu código menos seguro e acreditava mais que o código era seguro.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Sensação de segurança não serve como evidência.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "11"
+   ],
+   "outros_lugares": [
+    "Framework, IA"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://arxiv.org/abs/2211.03622",
+     "rotulo": "Perry et al., CCS 2023",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C33",
+   "rotulo": "evite",
+   "evidencia": true,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "METR, 2025: percepção de ganho diferente do ganho medido",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Em ensaio randomizado com 16 desenvolvedores experientes e 246 tarefas, o uso de IA aumentou o tempo em 19%. Os participantes estimavam ter ganhado cerca de 20%.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Em ensaio randomizado com 16 desenvolvedores experientes e 246 tarefas, o uso de IA aumentou o tempo em 19%. Os participantes estimavam ter ganhado cerca de 20%.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Medir com linha de base no lugar de confiar na impressão.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-06",
+     "passos": [
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "10"
+   ],
+   "outros_lugares": [
+    "Framework, Evidências e IA"
+   ],
+   "ferramentas": [
+    "Cursor"
+   ],
+   "fontes": [
+    {
+     "url": "https://arxiv.org/abs/2507.09089",
+     "rotulo": "METR, 2025",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C19",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "Microsoft Exchange Online, 2023: cascata de falhas de segurança",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2023,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O Cyber Safety Review Board concluiu que a intrusão era evitável e resultou de uma cascata de falhas de segurança.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O Cyber Safety Review Board concluiu que a intrusão era evitável e resultou de uma cascata de falhas de segurança.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Governança de chaves e responsabilização da liderança pela segurança.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "05",
+    "12"
+   ],
+   "outros_lugares": [
+    "Framework, Confiança"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.cisa.gov/resources-tools/resources/CSRB-Review-Summer-2023-MEO-Intrusion",
+     "rotulo": "CISA, página do relatório CSRB",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://www.cisa.gov/sites/default/files/2025-03/CSRBReviewOfTheSummer2023MEOIntrusion508.pdf",
+     "rotulo": "CSRB, relatório (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C34",
+   "rotulo": "faca",
+   "evidencia": true,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "DORA, 2025: a IA amplifica o que a organização já é",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2025,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O relatório, com quase 5 mil profissionais, conclui que a IA amplifica o que já existe. Sem controles fortes (testes automatizados, controle de versão maduro, retorno rápido), mais mudanças geram mais instabilidade.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O relatório, com quase 5 mil profissionais, conclui que a IA amplifica o que já existe. Sem controles fortes (testes automatizados, controle de versão maduro, retorno rápido), mais mudanças geram mais instabilidade.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "08",
+    "11"
+   ],
+   "outros_lugares": [
+    "Framework, IA e Adoção"
+   ],
+   "ferramentas": [
+    "GCP"
+   ],
+   "fontes": [
+    {
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report",
+     "rotulo": "DORA 2025, anúncio",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+     "rotulo": "DORA 2025, relatório (PDF)",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": "o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido."
+  },
+  {
+   "id": "C35",
+   "rotulo": "evite",
+   "evidencia": false,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "Post Office Horizon, Reino Unido: confiança cega no registro do sistema",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O inquérito público trata do caso em que dados de um sistema de contabilidade foram usados como prova contra responsáveis por agências. O Volume 1 trata do impacto humano e da reparação; as causas ficam para volumes seguintes.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O inquérito público trata do caso em que dados de um sistema de contabilidade foram usados como prova contra responsáveis por agências. O Volume 1 trata do impacto humano e da reparação; as causas ficam para volumes seguintes.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "10",
+    "12"
+   ],
+   "outros_lugares": [
+    "Framework, Confiança e Evidências"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.postofficehorizoninquiry.org.uk/inq00002037-volume-1-post-office-horizon-it-inquirys-final-report",
+     "rotulo": "Post Office Horizon IT Inquiry, Volume 1",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": "os volumes do inquérito sobre as causas ainda não foram publicados."
+  },
+  {
+   "id": "C36",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2017,
+   "confianca": "A",
+   "resumo": {
+    "pt": "O artigo relata uma mudança na exibição de títulos de anúncios do Bing, testada em experimento, que gerou ganho de receita muito acima do esperado. Os autores defendem decidir por experimento.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "O artigo relata uma mudança na exibição de títulos de anúncios do Bing, testada em experimento, que gerou ganho de receita muito acima do esperado. Os autores defendem decidir por experimento.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "01",
+    "10"
+   ],
+   "outros_lugares": [
+    "Framework, Ciclo e Evidências"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://hbr.org/2017/09/the-surprising-power-of-online-experiments",
+     "rotulo": "HBR, Kohavi e Thomke",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C37",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "Prime Video, 2023: decisão de arquitetura orientada por custo e escala",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2023,
+   "confianca": "B",
+   "resumo": {
+    "pt": "Segundo a InfoQ, a arquitetura distribuída suportava só cerca de 5% da carga esperada. A equipe consolidou a lógica em um único processo e reduziu os custos operacionais em 90%.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Segundo a InfoQ, a arquitetura distribuída suportava só cerca de 5% da carga esperada. A equipe consolidou a lógica em um único processo e reduziu os custos operacionais em 90%.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "02",
+    "12"
+   ],
+   "outros_lugares": [
+    "Playbook, modelo de ADR"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://www.infoq.com/news/2023/05/prime-ec2-ecs-saves-costs/",
+     "rotulo": "InfoQ, Prime Video",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C38",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "framework-maturidade",
+   "titulo": {
+    "pt": "GOV.UK Design System: reutilização e acessibilidade",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "A GDS relata código presente em mais de 300 serviços, crescimento de 250% no tráfego do site e economia estimada de £ 17 milhões por ano.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "A GDS relata código presente em mais de 300 serviços, crescimento de 250% no tráfego do site e economia estimada de £ 17 milhões por ano.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [],
+   "dimensoes": [
+    "03"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://gds.blog.gov.uk/2020/02/28/podcast-gov-uk-design-system/",
+     "rotulo": "GDS, podcast do GOV.UK Design System",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://design-system.service.gov.uk/",
+     "rotulo": "GOV.UK Design System",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C39",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Amazon: implantações seguras sem intervenção manual",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Pipeline com implantação inicial em uma única unidade. Ondas sucessivas, com tempo de observação entre elas. Reversão automática.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [
+    "Pipeline com implantação inicial em uma única unidade.",
+    "Ondas sucessivas, com tempo de observação entre elas.",
+    "Reversão automática."
+   ],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "pop": "POP-05",
+     "passos": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "dimensoes": [
+    "08"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "AWS"
+   ],
+   "fontes": [
+    {
+     "url": "https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments",
+     "rotulo": "AWS Builder Center, implantações seguras",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C40",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Google e Netflix: análise automatizada de canário (Kayenta)",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-05",
+     "passos": [
+      5,
+      6
+     ]
+    }
+   ],
+   "dimensoes": [
+    "08",
+    "09"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix",
+     "rotulo": "Google Cloud, Kayenta",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C41",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Google: revisão de código moderna",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Estudo com dados de cerca de 9 milhões de mudanças revisadas.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "Estudo com dados de cerca de 9 milhões de mudanças revisadas.",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      1,
+      4,
+      5
+     ]
+    }
+   ],
+   "dimensoes": [
+    "04"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://research.google/pubs/modern-code-review-a-case-study-at-google/",
+     "rotulo": "Google Research, revisão de código",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C42",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Google SRE: cultura de post-mortem sem culpa",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-03",
+     "passos": [
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "09"
+   ],
+   "outros_lugares": [
+    "Playbook, modelo de post-mortem"
+   ],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://sre.google/sre-book/postmortem-culture/",
+     "rotulo": "Google SRE, cultura de post-mortem",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C43",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "Google: verificação de proveniência na implantação (Binary Authorization for Borg)",
+    "en": "",
+    "es": ""
+   },
+   "ano": null,
+   "confianca": "A",
+   "resumo": {
+    "pt": "Quatro passos obrigatórios: revisão de código, build verificável, implantação em contêiner e identidade por serviço. Verificação na implantação garante que o software de produção foi revisado e aprovado. Os conceitos foram levados para a especificação SLSA.",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [
+    "Quatro passos obrigatórios: revisão de código, build verificável, implantação em contêiner e identidade por serviço.",
+    "Verificação na implantação garante que o software de produção foi revisado e aprovado.",
+    "Os conceitos foram levados para a especificação SLSA."
+   ],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-02",
+     "passos": [
+      6
+     ]
+    },
+    {
+     "pop": "POP-04",
+     "passos": [
+      7,
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [],
+   "fontes": [
+    {
+     "url": "https://docs.cloud.google.com/docs/security/binary-authorization-for-borg",
+     "rotulo": "Google Cloud, Binary Authorization for Borg",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    }
+   ],
+   "pendencia": ""
+  },
+  {
+   "id": "C44",
+   "rotulo": "faca",
+   "evidencia": false,
+   "local": "procedimentos",
+   "titulo": {
+    "pt": "npm e GitHub, 2023: proveniência assinada de pacotes",
+    "en": "",
+    "es": ""
+   },
+   "ano": 2023,
+   "confianca": "A",
+   "resumo": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "resumo_itens": [],
+   "resumo_intro": "",
+   "correcao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "correcao_titulo": "",
+   "correcao_itens": [],
+   "correcao_intro": "",
+   "licao": {
+    "pt": "",
+    "en": "",
+    "es": ""
+   },
+   "pops": [
+    {
+     "pop": "POP-04",
+     "passos": [
+      8
+     ]
+    }
+   ],
+   "dimensoes": [
+    "05"
+   ],
+   "outros_lugares": [],
+   "ferramentas": [
+    "Git, GitHub, GitHub Actions"
+   ],
+   "fontes": [
+    {
+     "url": "https://github.blog/security/supply-chain-security/introducing-npm-package-provenance/",
+     "rotulo": "GitHub, proveniência de pacotes npm",
+     "verificado_em": "2026-12-01",
+     "papel": "principal"
+    },
+    {
+     "url": "https://docs.npmjs.com/generating-provenance-statements",
+     "rotulo": "npm, documentação de proveniência",
+     "verificado_em": "2026-12-01",
+     "papel": "apoio"
+    }
+   ],
+   "pendencia": ""
+  }
+ ],
+ "sintese_por_pop": {
+  "POP-01": {
+   "Faça": [
+    "inventário de todo armazenamento, inclusive legado (C14)",
+    "produção separada, com acesso mínimo e rotação de credenciais (C18, C27)",
+    "segredos fora do código (C15, C16)",
+    "restauração testada, com dono (C12)",
+    "exclusão reversível (C13)",
+    "ferramentas operacionais com limite de capacidade mínima (C06)"
+   ],
+   "Evite": [
+    "o mesmo banco para desenvolvimento e produção (C27)",
+    "agente com credencial que ignora as regras de acesso (C30)",
+    "backup nunca restaurado (C12)"
+   ]
+  },
+  "POP-02": {
+   "Faça": [
+    "mudanças pequenas com revisão apoiada em ferramenta (C41)",
+    "revisão da intenção e dos dados de entrada (C13)",
+    "feature flag desativada por padrão em mudanças críticas (C05)",
+    "o mesmo rigor de revisão para código gerado (C29, C31, C32)"
+   ],
+   "Evite": [
+    "código morto mantido no sistema (C01)",
+    "agente que não confere o resultado do que fez (C28)"
+   ]
+  },
+  "POP-03": {
+   "Faça": [
+    "tratar como mudança a configuração, o conteúdo, a permissão, a automação e a operação manual (C02, C04, C06, C07)",
+    "fazer post-mortem sem culpa (C42)",
+    "fazer exercícios de recuperação em escala (C08, C13)"
+   ],
+   "Evite": [
+    "congelamento apenas declarado (C27)",
+    "confiar em aprovação automática nunca testada (C08)"
+   ]
+  },
+  "POP-04": {
+   "Faça": [
+    "implantação inicial em uma unidade, seguida de ondas e reversão automática (C39)",
+    "conferência de integridade (C21)",
+    "proveniência assinada (C43, C44)",
+    "tokens com escopo mínimo (C26)",
+    "validação de artefatos gerados (C04)"
+   ],
+   "Evite": [
+    "build sem isolamento (C20)",
+    "workflow que aceita entrada não confiável (C25)",
+    "dependências sem versão fixada (C22, C24)"
+   ]
+  },
+  "POP-05": {
+   "Faça": [
+    "anéis de implantação (C02)",
+    "implantação gradual, com exceção apenas para emergência (C03)",
+    "análise de canário (C40)",
+    "botão global de desligamento (C04)"
+   ],
+   "Evite": [
+    "implantação global de uma vez (C03)",
+    "migração em evento único (C10)"
+   ]
+  },
+  "POP-06": {
+   "Faça": [
+    "medir em vez de estimar (C33)"
+   ],
+   "Lacuna": [
+    "faltam casos de limite de WIP e de gargalo"
+   ]
+  }
+ }
+}

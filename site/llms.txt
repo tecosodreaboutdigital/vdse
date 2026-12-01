@@ -40,6 +40,13 @@ Os seis POPs em Markdown, no formato de documento controlado (controle do docume
 - [VDSE-POP-06 · Fluxo upstream e downstream](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-06-Fluxo-upstream-e-downstream-v1.4.md): Markdown; PDF em https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-POP-06-Fluxo-upstream-e-downstream-v1.4.pdf
 - [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos](https://vdse.aboutdigital.com.br/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)
 
+## Faça e Evite: casos reais verificados (CC BY-NC 4.0)
+
+Casos públicos com fonte conferida (incidentes, correções publicadas e boas práticas), ligados aos passos dos POPs e às dimensões da escala. O VDSE não tem parceria comercial com fornecedores.
+
+- [Seção Faça e Evite](https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite): síntese por POP, cards e fontes
+- [casos.json](https://vdse.aboutdigital.com.br/procedimentos/casos.json): os 44 casos em dados estruturados (rótulo, POPs e passos, dimensões, ferramentas, fontes, grau, lição)
+
 ## Licenças
 
 - Procedimentos: a página https://vdse.aboutdigital.com.br/procedimentos.html, os POPs e os modelos, em HTML, Markdown e PDF, são licenciados sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/. Podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito a Fernando “Teco” Sodré · About Digital, link para a licença e indicação das alterações. Uso comercial depende de autorização do autor.

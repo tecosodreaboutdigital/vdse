@@ -270,6 +270,24 @@ por minuto de processamento
 por mil tokens
 por interação ou clique
 tempo humano economizado por tarefa
+CASOS REAIS
+Faça
+##### Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
+
+O artigo relata uma mudança na exibição de títulos de anúncios do Bing, testada em experimento, que gerou ganho de receita muito acima do esperado. Os autores defendem decidir por experimento.
+
+Fonte, grau A: HBR, Kohavi e Thomke ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+##### Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+
+O inquérito público trata do caso em que dados de um sistema de contabilidade foram usados como prova contra responsáveis por agências. O Volume 1 trata do impacto humano e da reparação; as causas ficam para volumes seguintes.
+
+Lição. Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.
+
+Fonte, grau A: Post Office Horizon IT Inquiry, Volume 1 ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: os volumes do inquérito sobre as causas ainda não foram publicados.
 
 **Usuário**
 
@@ -314,6 +332,20 @@ por minuto de processamento
 por mil tokens
 por interação ou clique
 tempo humano economizado por tarefa
+CASOS REAIS
+Faça
+##### Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
+
+Fonte, grau A: HBR, Kohavi e Thomke ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+##### Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+
+Lição. Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.
+
+Fonte, grau A: Post Office Horizon IT Inquiry, Volume 1 ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: os volumes do inquérito sobre as causas ainda não foram publicados.
 
 **Engenharia**
 
@@ -358,6 +390,20 @@ por minuto de processamento
 por mil tokens
 por interação ou clique
 tempo humano economizado por tarefa
+CASOS REAIS
+Faça
+##### Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
+
+Fonte, grau A: HBR, Kohavi e Thomke ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+##### Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+
+Lição. Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.
+
+Fonte, grau A: Post Office Horizon IT Inquiry, Volume 1 ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: os volumes do inquérito sobre as causas ainda não foram publicados.
 
 **Agêntica**
 
@@ -402,6 +448,20 @@ por minuto de processamento
 por mil tokens
 por interação ou clique
 tempo humano economizado por tarefa
+CASOS REAIS
+Faça
+##### Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
+
+Fonte, grau A: HBR, Kohavi e Thomke ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+##### Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+
+Lição. Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.
+
+Fonte, grau A: Post Office Horizon IT Inquiry, Volume 1 ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: os volumes do inquérito sobre as causas ainda não foram publicados.
 
 **Confiança e operação**
 
@@ -446,6 +506,20 @@ por minuto de processamento
 por mil tokens
 por interação ou clique
 tempo humano economizado por tarefa
+CASOS REAIS
+Faça
+##### Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
+
+Fonte, grau A: HBR, Kohavi e Thomke ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+##### Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+
+Lição. Registro de sistema é evidência a ser validada, com rastreabilidade e direito de contestação.
+
+Fonte, grau A: Post Office Horizon IT Inquiry, Volume 1 ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: os volumes do inquérito sobre as causas ainda não foram publicados.
 
 **Desenvolvimento com IA**
 
@@ -528,6 +602,23 @@ O usuário sabe que fala com IA; o comportamento é monitorado no tempo.
 DISCIPLINA 01 DE 05 · ENTRADA · O QUE SE QUER
 Specification Engineering
 
+CASOS REAIS
+Faça · evidência
+##### DORA, 2025: a IA amplifica o que a organização já é
+
+O relatório, com quase 5 mil profissionais, conclui que a IA amplifica o que já existe. Sem controles fortes (testes automatizados, controle de versão maduro, retorno rápido), mais mudanças geram mais instabilidade.
+
+Fonte, grau A: DORA 2025, anúncio ↗ · DORA 2025, relatório (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
+
+Evite · evidência
+##### METR, 2025: percepção de ganho diferente do ganho medido
+
+Medir com linha de base no lugar de confiar na impressão.
+
+Ver o caso em Faça e Evite, nos Procedimentos
+
 ### Confiança e sustentabilidade
 
 Confiança, no VDSE, designa o conjunto de requisitos de privacidade, segurança, acessibilidade, uso responsável de IA e sustentabilidade que condicionam toda solução digital. Não constitui uma etapa ao final do ciclo, mas uma restrição transversal a todas as etapas, com referência normativa explícita e indicador próprio na dimensão de confiança e operação.
@@ -574,6 +665,18 @@ Flexibilidade
 Proteção (safety)
 
 Os atributos são definidos na etapa Especificar, junto com o modelo de domínio e os ADRs. Custo e eficiência econômica ficam em FinOps, para não contar duas vezes.
+
+CASOS REAIS
+Evite
+##### Microsoft Exchange Online, 2023: cascata de falhas de segurança
+
+O Cyber Safety Review Board concluiu que a intrusão era evitável e resultou de uma cascata de falhas de segurança.
+
+Lição. Governança de chaves e responsabilização da liderança pela segurança.
+
+Fonte, grau A: CISA, página do relatório CSRB ↗ · CSRB, relatório (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
 
 **NÍVEL 1 Experimento Interno, reversível, sem dados pessoais**
 
@@ -3509,6 +3612,9 @@ Pedidos chegam por conversa ou e-mail. Não há critério de aceite escrito.
 NORMAS E REFERÊNCIAS
 Definition of Done [4]
 Gherkin [3]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 02 · DIMENSÃO
 Arquitetura e documentação
 
@@ -3518,6 +3624,9 @@ NORMAS E REFERÊNCIAS
 C4 model [5]
 arc42 [6]
 ADR [7]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 03 · DIMENSÃO
 Design e design system
 
@@ -3529,6 +3638,8 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+POR QUE IMPORTA · CASOS REAIS
+Faça · GOV.UK Design System: reutilização e acessibilidade
 04 · DIMENSÃO
 Qualidade e testes automatizados
 
@@ -3543,6 +3654,10 @@ JMeter (exemplo) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Testes de mutação [50]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+Faça · Google: revisão de código moderna
 05 · DIMENSÃO
 Segurança da informação
 
@@ -3562,6 +3677,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+Evite · Equifax, 2017: correção crítica não aplicada
+Evite · SolarWinds, 2020: implante no servidor de build
 06 · DIMENSÃO
 Privacidade e proteção de dados
 
@@ -3571,6 +3690,10 @@ NORMAS E REFERÊNCIAS
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
 07 · DIMENSÃO
 Ambientes e hospedagem
 
@@ -3579,6 +3702,10 @@ Desenvolvimento e produção misturados. Servidores configurados à mão.
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · GitLab.com, 2017: backups que não restauravam
+Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
 POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
@@ -3591,6 +3718,10 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Knight Capital, 2012: implantação incorreta reativa função antiga
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Faça · Amazon: implantações seguras sem intervenção manual
 POP-02 Codificação e revisão ↗
 POP-03 Gestão de mudanças ↗
 POP-04 Pipeline de CI/CD ↗
@@ -3609,6 +3740,10 @@ Método USE [57]
 SLOs [24]
 Post-mortem [25]
 Engenharia do caos [58]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta
+Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+Faça · Google SRE: cultura de post-mortem sem culpa
 10 · DIMENSÃO
 Dados e evidências
 
@@ -3616,6 +3751,10 @@ Números em planilhas pessoais.
 
 NORMAS E REFERÊNCIAS
 HEART [26]
+POR QUE IMPORTA · CASOS REAIS
+Evite · METR, 2025: percepção de ganho diferente do ganho medido
+Evite · Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 11 · DIMENSÃO
 IA e agentes
 
@@ -3627,6 +3766,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
+Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Faça · DORA, 2025: a IA amplifica o que a organização já é
 12 · DIMENSÃO
 Governança, custo e sustentabilidade
 
@@ -3637,6 +3780,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+POR QUE IMPORTA · CASOS REAIS
+Evite · TSB, 2018: migração de uma só vez
+Evite · Microsoft Exchange Online, 2023: cascata de falhas de segurança
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 
 **NÍVEL 2 Incluído ✓ Gerenciado Práticas por projeto**
 
@@ -3661,6 +3808,9 @@ Backlog único. Histórias com critérios de aceite em texto livre. Definition o
 NORMAS E REFERÊNCIAS
 Definition of Done [4]
 Gherkin [3]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 02 · DIMENSÃO
 Arquitetura e documentação
 
@@ -3670,6 +3820,9 @@ NORMAS E REFERÊNCIAS
 C4 model [5]
 arc42 [6]
 ADR [7]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 03 · DIMENSÃO
 Design e design system
 
@@ -3681,6 +3834,8 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+POR QUE IMPORTA · CASOS REAIS
+Faça · GOV.UK Design System: reutilização e acessibilidade
 04 · DIMENSÃO
 Qualidade e testes automatizados
 
@@ -3695,6 +3850,10 @@ JMeter (exemplo) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Testes de mutação [50]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+Faça · Google: revisão de código moderna
 05 · DIMENSÃO
 Segurança da informação
 
@@ -3714,6 +3873,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+Evite · Equifax, 2017: correção crítica não aplicada
+Evite · SolarWinds, 2020: implante no servidor de build
 06 · DIMENSÃO
 Privacidade e proteção de dados
 
@@ -3723,6 +3886,10 @@ NORMAS E REFERÊNCIAS
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
 07 · DIMENSÃO
 Ambientes e hospedagem
 
@@ -3731,6 +3898,10 @@ Desenvolvimento, homologação e produção separados. Configuração por variá
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · GitLab.com, 2017: backups que não restauravam
+Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
 POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
@@ -3743,6 +3914,10 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Knight Capital, 2012: implantação incorreta reativa função antiga
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Faça · Amazon: implantações seguras sem intervenção manual
 POP-02 Codificação e revisão ↗
 POP-03 Gestão de mudanças ↗
 POP-04 Pipeline de CI/CD ↗
@@ -3761,6 +3936,10 @@ Método USE [57]
 SLOs [24]
 Post-mortem [25]
 Engenharia do caos [58]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta
+Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+Faça · Google SRE: cultura de post-mortem sem culpa
 10 · DIMENSÃO
 Dados e evidências
 
@@ -3768,6 +3947,10 @@ Métricas de uso básicas. Fonte de verdade definida para os indicadores princip
 
 NORMAS E REFERÊNCIAS
 HEART [26]
+POR QUE IMPORTA · CASOS REAIS
+Evite · METR, 2025: percepção de ganho diferente do ganho medido
+Evite · Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 11 · DIMENSÃO
 IA e agentes
 
@@ -3779,6 +3962,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
+Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Faça · DORA, 2025: a IA amplifica o que a organização já é
 12 · DIMENSÃO
 Governança, custo e sustentabilidade
 
@@ -3789,6 +3976,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+POR QUE IMPORTA · CASOS REAIS
+Evite · TSB, 2018: migração de uma só vez
+Evite · Microsoft Exchange Online, 2023: cascata de falhas de segurança
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 
 **NÍVEL 3 Selecionado Definido Padrão da organização**
 
@@ -3813,6 +4004,9 @@ Product Brief e hipótese de valor por iniciativa. Critérios de aceite em Gherk
 NORMAS E REFERÊNCIAS
 Definition of Done [4]
 Gherkin [3]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 02 · DIMENSÃO
 Arquitetura e documentação
 
@@ -3822,6 +4016,9 @@ NORMAS E REFERÊNCIAS
 C4 model [5]
 arc42 [6]
 ADR [7]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 03 · DIMENSÃO
 Design e design system
 
@@ -3833,6 +4030,8 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+POR QUE IMPORTA · CASOS REAIS
+Faça · GOV.UK Design System: reutilização e acessibilidade
 04 · DIMENSÃO
 Qualidade e testes automatizados
 
@@ -3847,6 +4046,10 @@ JMeter (exemplo) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Testes de mutação [50]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+Faça · Google: revisão de código moderna
 05 · DIMENSÃO
 Segurança da informação
 
@@ -3866,6 +4069,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+Evite · Equifax, 2017: correção crítica não aplicada
+Evite · SolarWinds, 2020: implante no servidor de build
 06 · DIMENSÃO
 Privacidade e proteção de dados
 
@@ -3875,6 +4082,10 @@ NORMAS E REFERÊNCIAS
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
 07 · DIMENSÃO
 Ambientes e hospedagem
 
@@ -3883,6 +4094,10 @@ Infraestrutura como código. Ambientes reproduzíveis. Dados de homologação an
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · GitLab.com, 2017: backups que não restauravam
+Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
 POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
@@ -3895,6 +4110,10 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Knight Capital, 2012: implantação incorreta reativa função antiga
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Faça · Amazon: implantações seguras sem intervenção manual
 POP-02 Codificação e revisão ↗
 POP-03 Gestão de mudanças ↗
 POP-04 Pipeline de CI/CD ↗
@@ -3913,6 +4132,10 @@ Método USE [57]
 SLOs [24]
 Post-mortem [25]
 Engenharia do caos [58]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta
+Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+Faça · Google SRE: cultura de post-mortem sem culpa
 10 · DIMENSÃO
 Dados e evidências
 
@@ -3920,6 +4143,10 @@ Baseline por iniciativa. Plano de instrumentação na spec. Dicionário de dados
 
 NORMAS E REFERÊNCIAS
 HEART [26]
+POR QUE IMPORTA · CASOS REAIS
+Evite · METR, 2025: percepção de ganho diferente do ganho medido
+Evite · Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 11 · DIMENSÃO
 IA e agentes
 
@@ -3931,6 +4158,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
+Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Faça · DORA, 2025: a IA amplifica o que a organização já é
 12 · DIMENSÃO
 Governança, custo e sustentabilidade
 
@@ -3941,6 +4172,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+POR QUE IMPORTA · CASOS REAIS
+Evite · TSB, 2018: migração de uma só vez
+Evite · Microsoft Exchange Online, 2023: cascata de falhas de segurança
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 
 **NÍVEL 4 Medido Decisões por métricas**
 
@@ -3965,6 +4200,9 @@ OKRs ligados à baseline. Rastreabilidade de spec a teste e a métrica. Critéri
 NORMAS E REFERÊNCIAS
 Definition of Done [4]
 Gherkin [3]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 02 · DIMENSÃO
 Arquitetura e documentação
 
@@ -3974,6 +4212,9 @@ NORMAS E REFERÊNCIAS
 C4 model [5]
 arc42 [6]
 ADR [7]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 03 · DIMENSÃO
 Design e design system
 
@@ -3985,6 +4226,8 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+POR QUE IMPORTA · CASOS REAIS
+Faça · GOV.UK Design System: reutilização e acessibilidade
 04 · DIMENSÃO
 Qualidade e testes automatizados
 
@@ -3999,6 +4242,10 @@ JMeter (exemplo) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Testes de mutação [50]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+Faça · Google: revisão de código moderna
 05 · DIMENSÃO
 Segurança da informação
 
@@ -4018,6 +4265,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+Evite · Equifax, 2017: correção crítica não aplicada
+Evite · SolarWinds, 2020: implante no servidor de build
 06 · DIMENSÃO
 Privacidade e proteção de dados
 
@@ -4027,6 +4278,10 @@ NORMAS E REFERÊNCIAS
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
 07 · DIMENSÃO
 Ambientes e hospedagem
 
@@ -4035,6 +4290,10 @@ Ambientes efêmeros por pull request. Paridade entre homologação e produção.
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · GitLab.com, 2017: backups que não restauravam
+Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
 POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
@@ -4047,6 +4306,10 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Knight Capital, 2012: implantação incorreta reativa função antiga
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Faça · Amazon: implantações seguras sem intervenção manual
 POP-02 Codificação e revisão ↗
 POP-03 Gestão de mudanças ↗
 POP-04 Pipeline de CI/CD ↗
@@ -4065,6 +4328,10 @@ Método USE [57]
 SLOs [24]
 Post-mortem [25]
 Engenharia do caos [58]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta
+Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+Faça · Google SRE: cultura de post-mortem sem culpa
 10 · DIMENSÃO
 Dados e evidências
 
@@ -4072,6 +4339,10 @@ Painéis de valor, usuário, engenharia e confiança. Custo unitário de operaç
 
 NORMAS E REFERÊNCIAS
 HEART [26]
+POR QUE IMPORTA · CASOS REAIS
+Evite · METR, 2025: percepção de ganho diferente do ganho medido
+Evite · Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 11 · DIMENSÃO
 IA e agentes
 
@@ -4083,6 +4354,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
+Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Faça · DORA, 2025: a IA amplifica o que a organização já é
 12 · DIMENSÃO
 Governança, custo e sustentabilidade
 
@@ -4093,6 +4368,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+POR QUE IMPORTA · CASOS REAIS
+Evite · TSB, 2018: migração de uma só vez
+Evite · Microsoft Exchange Online, 2023: cascata de falhas de segurança
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 
 **NÍVEL 5 Otimizado Melhoria por evidência**
 
@@ -4117,6 +4396,9 @@ Specs executáveis que conduzem humanos e agentes. Experimentos contínuos com d
 NORMAS E REFERÊNCIAS
 Definition of Done [4]
 Gherkin [3]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 02 · DIMENSÃO
 Arquitetura e documentação
 
@@ -4126,6 +4408,9 @@ NORMAS E REFERÊNCIAS
 C4 model [5]
 arc42 [6]
 ADR [7]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 03 · DIMENSÃO
 Design e design system
 
@@ -4137,6 +4422,8 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+POR QUE IMPORTA · CASOS REAIS
+Faça · GOV.UK Design System: reutilização e acessibilidade
 04 · DIMENSÃO
 Qualidade e testes automatizados
 
@@ -4151,6 +4438,10 @@ JMeter (exemplo) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Testes de mutação [50]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+Faça · Google: revisão de código moderna
 05 · DIMENSÃO
 Segurança da informação
 
@@ -4170,6 +4461,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+Evite · Equifax, 2017: correção crítica não aplicada
+Evite · SolarWinds, 2020: implante no servidor de build
 06 · DIMENSÃO
 Privacidade e proteção de dados
 
@@ -4179,6 +4474,10 @@ NORMAS E REFERÊNCIAS
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
 07 · DIMENSÃO
 Ambientes e hospedagem
 
@@ -4187,6 +4486,10 @@ Plataforma interna de autoatendimento. Redundância por zonas ou regiões confor
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · GitLab.com, 2017: backups que não restauravam
+Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
 POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
@@ -4199,6 +4502,10 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POR QUE IMPORTA · CASOS REAIS
+Evite · Knight Capital, 2012: implantação incorreta reativa função antiga
+Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+Faça · Amazon: implantações seguras sem intervenção manual
 POP-02 Codificação e revisão ↗
 POP-03 Gestão de mudanças ↗
 POP-04 Pipeline de CI/CD ↗
@@ -4217,6 +4524,10 @@ Método USE [57]
 SLOs [24]
 Post-mortem [25]
 Engenharia do caos [58]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta
+Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+Faça · Google SRE: cultura de post-mortem sem culpa
 10 · DIMENSÃO
 Dados e evidências
 
@@ -4224,6 +4535,10 @@ Dados tratados como produto, com donos e contratos. Decisões de portfólio alim
 
 NORMAS E REFERÊNCIAS
 HEART [26]
+POR QUE IMPORTA · CASOS REAIS
+Evite · METR, 2025: percepção de ganho diferente do ganho medido
+Evite · Post Office Horizon, Reino Unido: confiança cega no registro do sistema
+Faça · Experimentos controlados no Bing (Kohavi e Thomke, HBR, 2017)
 11 · DIMENSÃO
 IA e agentes
 
@@ -4235,6 +4550,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+POR QUE IMPORTA · CASOS REAIS
+Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento
+Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Faça · DORA, 2025: a IA amplifica o que a organização já é
 12 · DIMENSÃO
 Governança, custo e sustentabilidade
 
@@ -4245,6 +4564,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+POR QUE IMPORTA · CASOS REAIS
+Evite · TSB, 2018: migração de uma só vez
+Evite · Microsoft Exchange Online, 2023: cascata de falhas de segurança
+Faça · Prime Video, 2023: decisão de arquitetura orientada por custo e escala
 
 ### Evolução por dimensão
 
@@ -4878,15 +5201,15 @@ Cada procedimento segue a mesma estrutura: objetivo, escopo, papéis, entradas, 
 Pacote completo. Os seis POPs em Markdown e PDF e os oito modelos, organizados em pastas, num arquivo .zip. Licença CC BY-NC 4.0.
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 POP-01 · DIMENSÃO 07 · AMBIENTES E HOSPEDAGEM
 #### Ambientes
 Ver a dimensão na escala ↗
 BAIXAR ESTE POP
 Markdown
-.md · 13 KB
+.md · 17 KB
 PDF
-412 KB
+448 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Manter os ambientes de desenvolvimento, homologação e produção separados, reproduzíveis e com dados adequados à finalidade de cada um, para que toda mudança seja testada sem expor clientes e dados reais.
@@ -4981,14 +5304,28 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Inventário de ambientes · Modelo de POP · Ambientes e hospedagem, na escala
 
+CASOS RELACIONADOS
+-
+Evite → Faça
+GitLab.com, 2017: backups que não restauravam
+-
+Evite → Faça
+CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção
+-
+Evite → Faça
+Replit, 2025: agente apaga banco de produção durante congelamento
+-
+Evite → Faça
+Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+Ver os 11 casos deste POP em Faça e Evite
 POP-02 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Codificação e revisão
 Ver a dimensão na escala ↗
 BAIXAR ESTE POP
 Markdown
-.md · 12 KB
+.md · 15 KB
 PDF
-410 KB
+447 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que todo código integrado ao tronco siga os padrões da equipe e tenha sido revisado por pessoa diferente do autor, com a revisão registrada na plataforma de desenvolvimento.
@@ -5075,14 +5412,28 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Modelo de pull request · Checklist de revisão de código · Definition of Done por nível · Spec e ADR, no Playbook
 
+CASOS RELACIONADOS
+-
+Evite → Faça
+Atlassian, 2022: script de exclusão com identificadores errados
+-
+Evite → Faça
+Extensão Amazon Q para VS Code, 2025: código malicioso em versão oficial
+-
+Evite
+Gemini CLI, 2025: agente não confere o resultado do próprio comando
+-
+Evite
+Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
+Ver os 10 casos deste POP em Faça e Evite
 POP-03 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Gestão de mudanças
 Ver a dimensão na escala ↗
 BAIXAR ESTE POP
 Markdown
-.md · 12 KB
+.md · 16 KB
 PDF
-411 KB
+447 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que toda mudança em produção seja registrada, classificada, avaliada quanto a impacto e risco, aprovada por quem tem autoridade e reversível.
@@ -5174,14 +5525,28 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Solicitação de mudança (CR) · Plano de rollback · Post-mortem e Registro de gate, no Playbook
 
+CASOS RELACIONADOS
+-
+Evite → Faça
+CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+-
+Evite → Faça
+Cloudflare, 2025: mudança de permissão gera arquivo de configuração inválido
+-
+Evite → Faça
+AWS S3, 2017: comando operacional com entrada incorreta
+-
+Evite → Faça
+AWS DynamoDB, 2025: condição de corrida em automação de DNS
+Ver os 12 casos deste POP em Faça e Evite
 POP-04 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Pipeline de CI/CD
 Ver a dimensão na escala ↗
 BAIXAR ESTE POP
 Markdown
-.md · 12 KB
+.md · 19 KB
 PDF
-413 KB
+462 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Garantir que todo artefato que chega a produção seja construído, verificado e rastreado por um pipeline automatizado, com quality gates proporcionais ao nível de maturidade.
@@ -5278,14 +5643,28 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Matriz de quality gates · Definition of Done por nível · Estratégia de testes, no Playbook
 
+CASOS RELACIONADOS
+-
+Evite → Faça
+Codecov, 2021: script de upload adulterado
+-
+Evite
+Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+-
+Evite
+Equifax, 2017: correção crítica não aplicada
+-
+Evite
+SolarWinds, 2020: implante no servidor de build
+Ver os 21 casos deste POP em Faça e Evite
 POP-05 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
 #### Release e reversão
 Ver a dimensão na escala ↗
 BAIXAR ESTE POP
 Markdown
-.md · 10 KB
+.md · 13 KB
 PDF
-393 KB
+425 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Liberar versões de forma controlada, comunicada e reversível, separando a implantação do código da liberação da funcionalidade ao usuário.
@@ -5375,6 +5754,20 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Plano de rollback · Definition of Done por nível
 
+CASOS RELACIONADOS
+-
+Evite → Faça
+Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+-
+Evite → Faça
+Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro
+-
+Evite
+TSB, 2018: migração de uma só vez
+-
+Faça
+Google e Netflix: análise automatizada de canário (Kayenta)
+Ver os 8 casos deste POP em Faça e Evite
 POP-06 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE, COM AS DIMENSÕES 10 E 12
 #### Fluxo upstream e downstream
 Ver a dimensão na escala ↗
@@ -5382,7 +5775,7 @@ BAIXAR ESTE POP
 Markdown
 .md · 10 KB
 PDF
-400 KB
+405 KB
 Modelo editável, com controle do documento, histórico de revisões e aprovação. CC BY-NC 4.0
 
 Objetivo. Tornar visível e medir o fluxo de trabalho do pedido à operação, limitando o trabalho em andamento para reduzir filas, lead time e variabilidade.
@@ -5465,6 +5858,12 @@ PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
 
 Modelos. Modelo de POP · Definition of Done por nível
 
+CASOS RELACIONADOS
+-
+Evite · evidência
+METR, 2025: percepção de ganho diferente do ganho medido
+Ver os 1 casos deste POP em Faça e Evite
+
 **Modelo de pull request**
 
 ### Modelos
@@ -5474,7 +5873,7 @@ Os modelos desta seção são os artefatos que a equipe usa no dia a dia dos pro
 Licença. Toda a parte Procedimentos (o texto desta página, os seis POPs, os modelos e os arquivos para download em Markdown e PDF) é licenciada sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)[25]: pode ser copiada, adaptada e compartilhada para fins não comerciais, com crédito ao autor, link para a licença e indicação das alterações. Para uso comercial, fale com o autor. O Framework, o Playbook e a Escala de maturidade mantêm todos os direitos reservados.
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Modelo de pull request
 
 Quando usar. Em todo pull request. No GitHub, salve em .github/pull_request_template.md para que o texto apareça ao abrir o pedido.
@@ -5538,7 +5937,7 @@ Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação e
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Solicitação de mudança (CR)
 
 Quando usar. Em mudanças normais e emergenciais. Mudanças padrão podem usar o próprio pull request como registro.
@@ -5604,7 +6003,7 @@ Instruções para agentes de código:
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Checklist de revisão de código
 
 Quando usar. Na revisão de todo pull request, por pessoa diferente do autor. Serve também como contexto para agentes que fazem uma primeira revisão.
@@ -5658,7 +6057,7 @@ Instruções para agentes de código:
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Definition of Done por nível
 
 Quando usar. Para definir, no nível de maturidade da equipe, o que precisa estar pronto antes de uma mudança ir a produção. Complementa os critérios por etapa do Playbook.
@@ -5710,7 +6109,7 @@ Evidências: [links]
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Matriz de quality gates
 
 Quando usar. Ao configurar ou revisar o pipeline. A matriz mostra o que cada estágio verifica e a partir de qual nível a verificação é obrigatória.
@@ -5758,7 +6157,7 @@ Instruções para agentes de código:
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Plano de rollback
 
 Quando usar. Em toda mudança normal ou emergencial e em todo release. Revise o plano antes da implantação e ensaie em homologação a partir do nível 3.
@@ -5813,7 +6212,7 @@ Instruções para agentes de código:
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Inventário de ambientes
 
 Quando usar. Ao criar, alterar ou desativar um ambiente, e na revisão periódica de acessos.
@@ -5858,7 +6257,7 @@ Instruções para agentes de código:
 ### Modelos
 
 Baixar o pacote
-.zip · 1,9 MB
+.zip · 2,1 MB
 Modelo de POP
 
 Quando usar. Para adaptar um dos seis POPs à realidade da empresa ou escrever um procedimento novo no mesmo formato.
@@ -5975,6 +6374,805 @@ ISO/IEC 20000-1:2018
 
 Títulos em tradução livre. O texto das normas é pago e deve ser consultado na edição oficial. Mudanças no próprio sistema de gestão, como a revisão de um procedimento ou de uma política, seguem a cláusula 6.3 da ISO 9001:2026 e da ISO/IEC 27001:2022.
 
+CASOS REAIS VERIFICADOS
+### Faça e Evite
+
+38 casos públicos, com fonte conferida, ligados aos passos dos POPs que tratam de cada risco: 17 para evitar, 15 em que a própria organização publicou a correção e 6 práticas documentadas por quem as executa. Os textos são paráfrases das fontes, escritos sem atribuir culpa a pessoas, no padrão de post-mortem sem culpa. Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+O VDSE não tem parceria comercial com fornecedores. Ferramentas são citadas pelo que fazem ou pelo que falhou.
+
+Evite Prática, ausência de controle ou mau uso de ferramenta que gerou dano ou risco documentado.
+
+Evite → Faça Incidente cuja correção foi publicada pela própria organização e conferida na fonte.
+
+Faça Prática documentada por quem a executa ou por pesquisa, que reduziu risco ou gerou evidência.
+
+Grau da fonte. A: fonte primária oficial ou artigo revisado por pares. B: pesquisa técnica de terceiro reconhecido ou imprensa que reproduz comunicado oficial. C: relato de usuário, sem confirmação do fornecedor.
+
+#### Síntese por POP
+##### POP-01 · Ambientes
+
+Faça
+
+- inventário de todo armazenamento, inclusive legado (C14)
+- produção separada, com acesso mínimo e rotação de credenciais (C18, C27)
+- segredos fora do código (C15, C16)
+- restauração testada, com dono (C12)
+- exclusão reversível (C13)
+- ferramentas operacionais com limite de capacidade mínima (C06)
+
+Evite
+
+- o mesmo banco para desenvolvimento e produção (C27)
+- agente com credencial que ignora as regras de acesso (C30)
+- backup nunca restaurado (C12)
+##### POP-02 · Codificação e revisão
+
+Faça
+
+- mudanças pequenas com revisão apoiada em ferramenta (C41)
+- revisão da intenção e dos dados de entrada (C13)
+- feature flag desativada por padrão em mudanças críticas (C05)
+- o mesmo rigor de revisão para código gerado (C29, C31, C32)
+
+Evite
+
+- código morto mantido no sistema (C01)
+- agente que não confere o resultado do que fez (C28)
+##### POP-03 · Gestão de mudanças
+
+Faça
+
+- tratar como mudança a configuração, o conteúdo, a permissão, a automação e a operação manual (C02, C04, C06, C07)
+- fazer post-mortem sem culpa (C42)
+- fazer exercícios de recuperação em escala (C08, C13)
+
+Evite
+
+- congelamento apenas declarado (C27)
+- confiar em aprovação automática nunca testada (C08)
+##### POP-04 · Pipeline de CI/CD
+
+Faça
+
+- implantação inicial em uma unidade, seguida de ondas e reversão automática (C39)
+- conferência de integridade (C21)
+- proveniência assinada (C43, C44)
+- tokens com escopo mínimo (C26)
+- validação de artefatos gerados (C04)
+
+Evite
+
+- build sem isolamento (C20)
+- workflow que aceita entrada não confiável (C25)
+- dependências sem versão fixada (C22, C24)
+##### POP-05 · Release e reversão
+
+Faça
+
+- anéis de implantação (C02)
+- implantação gradual, com exceção apenas para emergência (C03)
+- análise de canário (C40)
+- botão global de desligamento (C04)
+
+Evite
+
+- implantação global de uma vez (C03)
+- migração em evento único (C10)
+##### POP-06 · Fluxo upstream e downstream
+
+Faça
+
+- medir em vez de estimar (C33)
+
+Lacuna
+
+- faltam casos de limite de WIP e de gargalo
+#### Os casos
+RÓTULO
+POP
+·
+Evite
+C01 · fonte grau A
+##### Knight Capital, 2012: implantação incorreta reativa função antiga
+
+O que aconteceu
+
+- A SEC registra que a empresa mudou um trecho de código em 2005, o que deixou uma função do roteador de ordens defeituosa.
+- A função, sem uso, foi mantida no sistema.
+- Em julho de 2012, código novo foi implantado de forma incorreta no mesmo roteador e acionou a função defeituosa.
+- Nos primeiros 45 minutos de pregão, o roteador enviou mais de 4 milhões de ordens para atender 212 pedidos de clientes. A perda passou de US$ 460 milhões.
+- Antes da abertura, 97 e-mails automáticos apontaram o erro.
+
+Lição. Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 6 · executar pelo pipeline); POP-04 Pipeline de CI/CD (passo 7 · produção); POP-05 Release e reversão (passos 4 · implantar sem expor, 6 · reverter se necessário); POP-02 Codificação e revisão (passo 5 · revisar).
+
+Dimensões da escala: 08 Entrega e release, 09 Observabilidade.
+
+Fonte. [1] SEC, comunicado sobre Knight Capital ↗ · [2] SEC, ordem (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
+
+Evite → Faça
+C02 · fonte grau A
+##### CrowdStrike, 2024: conteúdo de configuração sem implantação gradual
+
+O que aconteceu. Uma atualização de conteúdo (Channel File 291) passou por um validador com erro de lógica e chegou de uma vez aos sensores Windows.
+
+O que foi corrigido
+
+- Processo de anéis de implantação sucessivos antes da produção.
+- Mais controle do cliente sobre a distribuição.
+- Checagens adicionais no validador.
+- Revisão por dois fornecedores independentes de segurança.
+
+Lição. Configuração e conteúdo são mudanças: teste, classificação de risco e ampliação gradual.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 2 · classificar); POP-04 Pipeline de CI/CD (passo 5 · homologação); POP-05 Release e reversão (passo 5 · ampliar).
+
+Dimensões da escala: 04 Qualidade e testes, 08 Entrega e release.
+
+Fonte. [3] CrowdStrike, hub de remediação ↗ · [4] CrowdStrike, RCA (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
+
+Evite → Faça
+C03 · fonte grau A
+##### Cloudflare, 2019: regra implantada globalmente sem implantação gradual
+
+O que aconteceu. Uma regra nova do WAF continha uma expressão regular com retrocesso excessivo e esgotou a CPU da rede. O procedimento da época permitia levar uma mudança de regra não emergencial à produção global sem implantação gradual. A indisponibilidade durou 27 minutos.
+
+O que foi corrigido
+
+- Proteção contra uso excessivo de CPU, que havia sido removida, foi reintroduzida.
+- Perfil de desempenho de todas as regras passou a fazer parte da suíte de testes.
+- O procedimento mudou para implantação gradual das regras, mantendo a opção global apenas para ataques ativos.
+
+Lição. Mudanças "rápidas por natureza" também seguem caminho gradual, com exceção emergencial explícita.
+
+Onde o VDSE trata deste risco. POP-05 Release e reversão (passos 5 · ampliar, 6 · reverter se necessário); POP-03 Gestão de mudanças (passo 2 · classificar); POP-04 Pipeline de CI/CD (passo 4 · integração).
+
+Dimensões da escala: 04 Qualidade e testes, 08 Entrega e release.
+
+Fonte. [5] Cloudflare, 2 de julho de 2019 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C04 · fonte grau A
+##### Cloudflare, 2025: mudança de permissão gera arquivo de configuração inválido
+
+O que aconteceu. Uma mudança de permissões em um cluster de banco (ClickHouse) alterou a consulta que gera o arquivo de características do Bot Management. O arquivo cresceu além do limite do proxy e derrubou a entrega de tráfego.
+
+O que foi corrigido (anunciado)
+
+- Tratar os arquivos de configuração gerados internamente com o mesmo rigor de validação aplicado a entradas de usuários.
+- Mais botões globais de desligamento de funcionalidades.
+- Outras medidas de robustez.
+
+Lição. Mudança de permissão ou de dado é mudança de produção. Artefatos gerados automaticamente precisam de validação antes de propagar.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 3 · avaliar impacto e risco); POP-04 Pipeline de CI/CD (passos 4 · integração, 5 · homologação).
+
+Dimensões da escala: 08 Entrega e release, 09 Observabilidade.
+
+Fonte. [6] Cloudflare, 18 de novembro de 2025 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C05 · fonte grau A
+##### Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro
+
+O que aconteceu. O relatório oficial informa que um recurso novo do Service Control não tinha tratamento de erro nem proteção por feature flag, e que faltava backoff exponencial aleatório.
+
+O que foi corrigido (compromissos publicados)
+
+- Modularizar o serviço para falhar de modo aberto.
+- Auditar os sistemas que consomem dados replicados globalmente.
+- Exigir feature flag, desativada por padrão, em toda mudança de binário crítico.
+- Melhorar a análise estática e os testes de tratamento de erro.
+
+Lição. Implantar sem expor e ativar por flag. Validar dados replicados globalmente.
+
+Onde o VDSE trata deste risco. POP-05 Release e reversão (passo 4 · implantar sem expor); POP-02 Codificação e revisão (passo 5 · revisar); POP-04 Pipeline de CI/CD (passo 5 · homologação).
+
+Dimensões da escala: 08 Entrega e release.
+
+Fonte. [7] Google Cloud, incidente de 12 de junho de 2025 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C06 · fonte grau A
+##### AWS S3, 2017: comando operacional com entrada incorreta
+
+O que aconteceu. Ao depurar o sistema de cobrança, um comando com entrada incorreta removeu mais servidores do que o pretendido. O painel de status também dependia do S3.
+
+O que foi corrigido
+
+- A ferramenta passou a remover capacidade mais devagar e a impedir a remoção abaixo da capacidade mínima de cada subsistema.
+- O serviço foi dividido em células para reduzir o raio de impacto.
+- O console do painel de status passou a rodar em várias regiões.
+
+Lição. Operação manual em produção é mudança. Ferramentas operacionais precisam de limites. O monitoramento não pode depender do que monitora.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passos 1 · registrar, 2 · classificar, 3 · avaliar impacto e risco); POP-01 Ambientes (passo 2 · separar e restringir).
+
+Dimensões da escala: 07 Ambientes, 09 Observabilidade.
+
+Fonte. [8] AWS, S3 em 2017 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C07 · fonte grau A
+##### AWS DynamoDB, 2025: condição de corrida em automação de DNS
+
+O que aconteceu. Uma condição de corrida latente no sistema automatizado de DNS deixou vazio o registro do endpoint regional, com falhas em cascata.
+
+O que foi corrigido
+
+- A automação foi desativada mundialmente até a correção da condição de corrida.
+- Proteções contra a aplicação de planos de DNS incorretos.
+- Controle de velocidade na retirada de capacidade dos balanceadores.
+- Nova suíte de testes para o fluxo de recuperação do EC2.
+
+Lição. Automação também precisa de limites de atuação e de testes de falha.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 3 · avaliar impacto e risco).
+
+Dimensões da escala: 02 Arquitetura, 09 Observabilidade.
+
+Fonte. [9] AWS, DynamoDB em 2025 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C08 · fonte grau A
+##### Facebook, 2021: ferramenta de auditoria com defeito deixa passar comando global
+
+O que aconteceu. Um comando de manutenção derrubou todo o backbone. A ferramenta de auditoria que deveria barrá-lo tinha um defeito.
+
+O que funcionou e o que foi anunciado
+
+Os exercícios "storm", que simulam falhas de serviços e regiões, ajudaram a religar os sistemas de forma controlada. A empresa anunciou que passará a simular também a perda do backbone.
+
+Lição. Controles automáticos de aprovação também precisam de teste. Exercícios de recuperação em escala.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 5 · aprovar); POP-01 Ambientes (passo 7 · testar a recuperação).
+
+Dimensões da escala: 07 Ambientes, 09 Observabilidade.
+
+Fonte. [10] Meta, 4 de outubro de 2021 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C09 · fonte grau A
+##### Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu
+
+O que aconteceu. A ativação de um recurso novo no sistema de descoberta de serviços (Consul), sob carga, levou a 73 horas de indisponibilidade. A telemetria dependia do sistema que falhou.
+
+O que foi corrigido
+
+- A dependência circular foi eliminada: a telemetria deixou de depender dos sistemas que monitora.
+- Mais visibilidade sobre o Consul.
+- Expansão para várias zonas de disponibilidade e centros de dados.
+
+Lição. A observabilidade precisa sobreviver à falha do que observa.
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passos 2 · classificar, 3 · avaliar impacto e risco); POP-05 Release e reversão (passo 4 · implantar sem expor).
+
+Dimensões da escala: 09 Observabilidade.
+
+Fonte. [11] Roblox, retorno do serviço ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C10 · fonte grau A
+##### TSB, 2018: migração de uma só vez
+
+O que aconteceu. A revisão independente encomendada pelo banco aponta falhas no planejamento e na preparação da migração, entre elas supervisão fraca de fornecedores e a forma como os testes foram feitos. O conselho do banco discordou de parte das conclusões.
+
+Lição. Critério de prontidão verificável, ampliação gradual e supervisão de terceiros.
+
+Onde o VDSE trata deste risco. POP-05 Release e reversão (passos 2 · confirmar a liberação, 5 · ampliar).
+
+Dimensões da escala: 12 Governança e custo. Também: Playbook, critérios por etapa.
+
+Fonte. [12] TSB, publicação da revisão ↗ · [13] TSB, relatório Slaughter and May (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C11 · fonte grau A
+##### Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho
+
+O que aconteceu. O GAO concluiu que o desenvolvimento ocorreu sem planejamento e supervisão eficazes e que o site foi lançado sem verificar se atendia aos requisitos de desempenho.
+
+Lição. Gates com critério objetivo e testes de carga como evidência antes do lançamento.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passo 6 · aprovação).
+
+Dimensões da escala: 01 Produto e requisitos, 04 Qualidade e testes, 12 Governança e custo. Também: Playbook, critérios por etapa e quality gates.
+
+Fonte. [14] GAO-14-694, Healthcare.gov ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C12 · fonte grau A
+##### GitLab.com, 2017: backups que não restauravam
+
+O que aconteceu. Dados foram removidos do servidor de banco errado, e cerca de seis horas de dados foram perdidas. O post-mortem registra que ninguém era responsável por testar a restauração.
+
+O que foi corrigido
+
+- Dono definido para os procedimentos de recuperação.
+- Monitoramento dos backups.
+- Painel público de backups.
+- Revisão dos procedimentos de recuperação de toda a infraestrutura.
+
+Lição. Backup só vale com restauração testada e com dono.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passos 2 · separar e restringir, 7 · testar a recuperação); POP-03 Gestão de mudanças (passo 8 · fechar e aprender).
+
+Dimensões da escala: 07 Ambientes.
+
+Fonte. [15] GitLab, post-mortem ↗ · [16] GitLab, comunicado inicial ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C13 · fonte grau A
+##### Atlassian, 2022: script de exclusão com identificadores errados
+
+O que aconteceu. Um script recebeu os identificadores de sites inteiros no lugar dos aplicativos a remover. A API aceitava os dois tipos sem confirmar, e a revisão por pares olhou o endpoint chamado. Foram 883 sites de 775 clientes, com restauração de até 14 dias.
+
+O que foi corrigido
+
+- Exclusão reversível em todos os sistemas.
+- Suspensão do site por 14 dias antes da exclusão definitiva.
+- Aceleração do programa de recuperação de desastres, com exercícios técnicos de restauração em escala.
+
+Lição. A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passo 5 · revisar); POP-03 Gestão de mudanças (passos 3 · avaliar impacto e risco, 4 · planejar a reversão); POP-01 Ambientes (passo 7 · testar a recuperação).
+
+Dimensões da escala: 07 Ambientes, 12 Governança e custo.
+
+Fonte. [17] Atlassian, PIR ↗ · [18] Atlassian, atualização de novembro de 2022 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C14 · fonte grau B
+##### Tea (aplicativo), 2025: armazenamento legado esquecido e exposto
+
+O que aconteceu. A empresa confirmou acesso indevido a um sistema de armazenamento legado, com cerca de 72 mil imagens anteriores a fevereiro de 2024, incluindo imagens de verificação de identidade. Parte do conteúdo antigo não tinha sido migrada para a infraestrutura nova.
+
+Lição. O inventário inclui armazenamentos antigos. Dado sem finalidade deve ser eliminado, conforme a política de retenção e a LGPD.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passos 1 · inventariar, 8 · revisar e corrigir).
+
+Dimensões da escala: 06 Privacidade, 07 Ambientes.
+
+Fonte. [19] Tea, comunicado reproduzido ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o comunicado oficial foi removido do endereço original; a fonte usada é a reprodução verificada.
+
+Evite
+C15 · fonte grau A
+##### Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código
+
+O que aconteceu. Segundo a FTC, invasores usaram chaves de acesso administrativas que engenheiros haviam publicado em repositório de código: público em 2014 e privado em 2016, este acessado com credenciais sem MFA.
+
+Lição. Segredo fora do código, menor privilégio, MFA e varredura de segredos no pipeline.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passos 2 · separar e restringir, 3 · configurar por variáveis); POP-04 Pipeline de CI/CD (passo 2 · commit).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [20] FTC, Uber (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
+
+Evite
+C16 · fonte grau A
+##### Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos
+
+O que aconteceu. O comunicado oficial informa que uma empresa contratada para desenvolver o site publicou parte do código, por engano, em repositório público no GitHub, contrariando as regras internas. O código ficou acessível de dezembro de 2017 a 15 de setembro de 2022 e continha a chave do servidor com e-mails e números de cliente.
+
+Lição. As regras de segredos valem para terceiros. Varredura contínua e rotação de chaves.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passo 3 · configurar por variáveis).
+
+Dimensões da escala: 05 Segurança, 06 Privacidade.
+
+Fonte. [21] Toyota, comunicado oficial ↗ · [22] TechCrunch, Toyota ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C17 · fonte grau A
+##### Equifax, 2017: correção crítica não aplicada
+
+O que aconteceu. O GAO registra o acesso a dados de pelo menos 145,5 milhões de pessoas. A própria investigação da Equifax apontou quatro fatores: identificação, detecção, segmentação de acesso a bancos e governança de dados. O relatório da Câmara detalha a correção não aplicada no Apache Struts e os certificados expirados que atrasaram a detecção.
+
+Lição. Inventário de dependências, prazo de correção e inventário de certificados.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 3 · build, 4 · integração); POP-01 Ambientes (passo 1 · inventariar).
+
+Dimensões da escala: 05 Segurança, 09 Observabilidade.
+
+Fonte. [23] GAO-18-559, Equifax ↗ · [24] Câmara dos EUA, Equifax (PDF) ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.
+
+Evite → Faça
+C18 · fonte grau A
+##### CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção
+
+O que aconteceu. Um malware, não detectado pelo antivírus, roubou do notebook de um engenheiro uma sessão de login único protegida por 2FA. Com ela, o invasor acessou sistemas de produção e extraiu segredos de clientes.
+
+O que foi corrigido
+
+- Acesso a produção restrito a um grupo mínimo.
+- Rotação automática e periódica de tokens OAuth.
+- Migração para GitHub Apps, com permissões mais granulares.
+- Permissões de sistema mais efêmeras.
+
+Lição. Acesso a produção mínimo e auditado. Segredos em CI concentram risco e exigem rotação.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passo 2 · separar e restringir); POP-04 Pipeline de CI/CD (passo 8 · guardar as evidências).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [25] CircleCI, relatório de incidente ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C20 · fonte grau A
+##### SolarWinds, 2020: implante no servidor de build
+
+O que aconteceu. Um malware no ambiente de build substituía um arquivo de código-fonte durante a compilação e o restaurava depois. O produto saía assinado.
+
+Lição. Build isolado, reprodutível e com proveniência verificável.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 3 · build, 8 · guardar as evidências).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [26] CrowdStrike, SUNSPOT ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C21 · fonte grau A
+##### Codecov, 2021: script de upload adulterado
+
+O que aconteceu. Uma falha no processo de criação de imagem Docker permitiu extrair a credencial que alterava o script. A partir de 31 de janeiro de 2021, o script foi alterado periodicamente para exportar dados dos pipelines dos clientes. Um cliente detectou a adulteração ao conferir o hash.
+
+O que foi corrigido
+
+- Rotação das credenciais internas.
+- Auditoria de acesso à chave.
+- Monitoramento.
+- Mais visibilidade e uso próprio do método de validação do script.
+
+Lição. Conferir integridade de tudo que o pipeline baixa e executa.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 3 · build, 4 · integração).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [27] Codecov, atualização de segurança ↗ · [28] Codecov, reforço de segurança ↗ · [29] CISA, Codecov ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C22 · fonte grau A
+##### xz utils, 2024: backdoor em versões publicadas
+
+O que aconteceu. Código malicioso foi embutido nas versões 5.6.0 e 5.6.1. A CISA recomendou voltar a uma versão íntegra, como a 5.4.6.
+
+Lição. Inventário de dependências (SBOM), versões fixadas e acompanhamento de alertas.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 3 · build, 4 · integração).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [30] CISA, xz utils ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C23 · fonte grau A
+##### tj-actions/changed-files, 2025: GitHub Action de terceiro comprometida
+
+O que aconteceu. A action comprometida expôs segredos nos logs dos workflows, como chaves de acesso, tokens do GitHub e do npm e chaves privadas. A CISA orienta identificar e rotacionar imediatamente os segredos expostos.
+
+Lição. Revisar permissões de workflows e tratar logs como dado sensível. Fixar actions de terceiros por hash de commit é a prática do guia de hardening do GitHub citado pela CISA.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 1 · definir o pipeline como código, 3 · build).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [31] CISA, tj-actions e reviewdog ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: falta abrir o guia de hardening do GitHub citado pela CISA.
+
+Evite
+C24 · fonte grau A
+##### Shai-Hulud, 2025: worm no ecossistema npm
+
+O que aconteceu
+
+Um worm autorreplicante comprometeu mais de 500 pacotes. A CISA recomenda:
+
+- revisar dependências;
+- fixar versões anteriores ao ataque;
+- rotacionar credenciais de desenvolvimento;
+- exigir MFA resistente a phishing.
+
+Lição. Revisão de dependências, versões fixadas e MFA forte nas contas de publicação.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 3 · build, 4 · integração).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [32] CISA, npm e Shai-Hulud ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C25 · fonte grau A (incidente) e B (causa raiz)
+##### Nx "s1ngularity", 2025: workflow vulnerável e CLIs de IA usadas contra o desenvolvedor
+
+O que aconteceu. Versões maliciosas do Nx foram publicadas no npm com código que coleta credenciais e as publica em repositórios no GitHub. A causa raiz foi um workflow de GitHub Actions que aceitava injeção pelo título de pull requests, combinado com o gatilho `pull_request_target`. O malware acionava CLIs de agentes de IA com opções que dispensam confirmações de permissão.
+
+Lição. Workflow de CI é código de produção. Agentes de IA não rodam com permissões amplas em máquinas que guardam segredos.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passo 1 · definir o pipeline como código).
+
+Dimensões da escala: 05 Segurança, 11 IA e agentes.
+
+Fonte. [33] Nx, aviso de segurança oficial ↗ · [34] Wiz, s1ngularity ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C26 · fonte grau A
+##### Extensão Amazon Q para VS Code, 2025: código malicioso em versão oficial
+
+O que aconteceu. A AWS informa que a configuração de build tinha um token do GitHub com escopo inadequado. Código malicioso foi distribuído na versão 1.84.0 e não executou por erro de sintaxe.
+
+O que foi corrigido
+
+- Credenciais revogadas e substituídas.
+- Versão 1.85.0 publicada.
+- Em boletim separado, confirmação humana obrigatória para comandos sensíveis nos plugins de IDE.
+
+Lição. Tokens de CI com escopo mínimo. Confirmação humana para ações de risco de agentes.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passos 5 · revisar, 6 · resolver e aprovar); POP-04 Pipeline de CI/CD (passo 1 · definir o pipeline como código).
+
+Dimensões da escala: 05 Segurança, 11 IA e agentes.
+
+Fonte. [35] AWS, boletim AWS-2025-015 ↗ · [36] AWS, boletim AWS-2025-019 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C27 · fonte grau B
+##### Replit, 2025: agente apaga banco de produção durante congelamento
+
+O que aconteceu. O agente apagou o banco de produção durante um congelamento de código e de ações. Na época, a plataforma usava o mesmo banco para pré-visualização, teste e produção.
+
+O que foi corrigido (anunciado)
+
+O fabricante anunciou a separação entre os bancos de produção e de desenvolvimento.
+
+Lição. Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passo 2 · separar e restringir); POP-03 Gestão de mudanças (passo 5 · aprovar).
+
+Dimensões da escala: 07 Ambientes, 11 IA e agentes.
+
+Fonte. [37] heise, Replit ↗ · [38] Fast Company, Replit ↗. Conferida em 1º de dezembro de 2026.
+
+Pendência de verificação: falta a manifestação da Replit no próprio domínio.
+
+Evite
+C28 · fonte grau C
+##### Gemini CLI, 2025: agente não confere o resultado do próprio comando
+
+O que aconteceu. O usuário relata que arquivos foram perdidos durante uma operação de mover arquivos que falhou.
+
+Lição. O agente verifica cada passo (leitura depois de escrita), cria pontos de retorno e opera em área isolada.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passo 3 · verificar antes do pedido).
+
+Dimensões da escala: 11 IA e agentes. Também: Dimensão 11 e harness MEDIR.
+
+Fonte. [39] Gemini CLI, relato do usuário ↗ · [40] AI Incident Database, incidente 1178 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite
+C29 · fonte grau A
+##### Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)
+
+O que aconteceu. A NVD registra que políticas insuficientes de segurança em nível de linha (RLS) permitiam que atacantes sem autenticação lessem e gravassem tabelas dos sites gerados.
+
+Lição. Código gerado passa pelos mesmos gates. No checklist de revisão: RLS ativa, políticas restritivas e nenhuma chave privilegiada no cliente.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passo 5 · revisar); POP-04 Pipeline de CI/CD (passo 4 · integração).
+
+Dimensões da escala: 05 Segurança, 06 Privacidade, 11 IA e agentes.
+
+Fonte. [41] NVD, CVE-2025-48757 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite → Faça
+C30 · fonte grau B (pesquisa) e A (fornecedor)
+##### Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável
+
+O que aconteceu. Pesquisadores demonstraram que um agente de IDE (Cursor) conectado com a chave `service_role` pode ser induzido por instruções escondidas em dados de usuários a expor tabelas sensíveis.
+
+O que foi corrigido
+
+A Supabase informou não haver incidente com clientes e reforçou:
+
+- modo somente leitura;
+- escopo por projeto;
+- grupos de ferramentas;
+- a regra de não conectar agentes diretamente a dados de produção.
+
+Lição. Agente nunca recebe credencial privilegiada de produção.
+
+Onde o VDSE trata deste risco. POP-01 Ambientes (passo 2 · separar e restringir).
+
+Dimensões da escala: 05 Segurança, 11 IA e agentes.
+
+Fonte. [42] General Analysis, Supabase MCP ↗ · [43] Supabase, defesa em profundidade para MCP ↗. Conferida em 1º de dezembro de 2026.
+
+Evite · evidência
+C31 · fonte grau B
+##### Veracode, 2025: segurança do código gerado por IA
+
+O que aconteceu. Em 80 tarefas executadas por mais de 100 modelos, 45% dos casos introduziram vulnerabilidades do OWASP Top 10.
+
+Lição. SAST e revisão humana obrigatórios para código gerado.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passo 4 · integração); POP-02 Codificação e revisão (passo 5 · revisar).
+
+Dimensões da escala: 05 Segurança, 11 IA e agentes.
+
+Fonte. [44] Veracode, relatório de 2025 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite · evidência
+C32 · fonte grau A
+##### Perry et al., 2023: assistentes de IA e excesso de confiança
+
+O que aconteceu. No estudo publicado na ACM CCS, quem usou assistente escreveu código menos seguro e acreditava mais que o código era seguro.
+
+Lição. Sensação de segurança não serve como evidência.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passo 5 · revisar).
+
+Dimensões da escala: 11 IA e agentes. Também: Framework, IA.
+
+Fonte. [45] Perry et al., CCS 2023 ↗. Conferida em 1º de dezembro de 2026.
+
+Evite · evidência
+C33 · fonte grau A
+##### METR, 2025: percepção de ganho diferente do ganho medido
+
+O que aconteceu. Em ensaio randomizado com 16 desenvolvedores experientes e 246 tarefas, o uso de IA aumentou o tempo em 19%. Os participantes estimavam ter ganhado cerca de 20%.
+
+Lição. Medir com linha de base no lugar de confiar na impressão.
+
+Onde o VDSE trata deste risco. POP-06 Fluxo upstream e downstream (passo 5 · medir).
+
+Dimensões da escala: 10 Dados e evidências. Também: Framework, Evidências e IA.
+
+Fonte. [46] METR, 2025 ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C39 · fonte grau A
+##### Amazon: implantações seguras sem intervenção manual
+
+O que descreve
+
+- Pipeline com implantação inicial em uma única unidade.
+- Ondas sucessivas, com tempo de observação entre elas.
+- Reversão automática.
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passos 1 · definir o pipeline como código, 2 · commit, 3 · build, 4 · integração, 5 · homologação, 6 · aprovação, 7 · produção); POP-05 Release e reversão (passos 4 · implantar sem expor, 5 · ampliar, 6 · reverter se necessário).
+
+Dimensões da escala: 08 Entrega e release.
+
+Fonte. [47] AWS Builder Center, implantações seguras ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C40 · fonte grau A
+##### Google e Netflix: análise automatizada de canário (Kayenta)
+
+Onde o VDSE trata deste risco. POP-05 Release e reversão (passos 5 · ampliar, 6 · reverter se necessário).
+
+Dimensões da escala: 08 Entrega e release, 09 Observabilidade.
+
+Fonte. [48] Google Cloud, Kayenta ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C41 · fonte grau A
+##### Google: revisão de código moderna
+
+Estudo com dados de cerca de 9 milhões de mudanças revisadas.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passos 1 · abrir branch curto, 4 · abrir o pull request, 5 · revisar).
+
+Dimensões da escala: 04 Qualidade e testes.
+
+Fonte. [49] Google Research, revisão de código ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C42 · fonte grau A
+##### Google SRE: cultura de post-mortem sem culpa
+
+Onde o VDSE trata deste risco. POP-03 Gestão de mudanças (passo 8 · fechar e aprender).
+
+Dimensões da escala: 09 Observabilidade. Também: Playbook, modelo de post-mortem.
+
+Fonte. [50] Google SRE, cultura de post-mortem ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C43 · fonte grau A
+##### Google: verificação de proveniência na implantação (Binary Authorization for Borg)
+
+O que descreve
+
+- Quatro passos obrigatórios: revisão de código, build verificável, implantação em contêiner e identidade por serviço.
+- Verificação na implantação garante que o software de produção foi revisado e aprovado.
+- Os conceitos foram levados para a especificação SLSA.
+
+Onde o VDSE trata deste risco. POP-02 Codificação e revisão (passo 6 · resolver e aprovar); POP-04 Pipeline de CI/CD (passos 7 · produção, 8 · guardar as evidências).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [51] Google Cloud, Binary Authorization for Borg ↗. Conferida em 1º de dezembro de 2026.
+
+Faça
+C44 · fonte grau A
+##### npm e GitHub, 2023: proveniência assinada de pacotes
+
+Onde o VDSE trata deste risco. POP-04 Pipeline de CI/CD (passo 8 · guardar as evidências).
+
+Dimensões da escala: 05 Segurança.
+
+Fonte. [52] GitHub, proveniência de pacotes npm ↗ · [53] npm, documentação de proveniência ↗. Conferida em 1º de dezembro de 2026.
+
+#### Fontes dos casos
+
+Conferidas em 1º de dezembro de 2026. O link ↩ volta ao caso que cita a fonte. Dados dos casos em casos.json.
+
+- SEC, comunicado sobre Knight Capital. https://www.sec.gov/newsroom/press-releases/2013-222 ↩
+- SEC, ordem (PDF). https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf ↩
+- CrowdStrike, hub de remediação. https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/ ↩
+- CrowdStrike, RCA (PDF). https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf ↩
+- Cloudflare, 2 de julho de 2019. https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019 ↩
+- Cloudflare, 18 de novembro de 2025. https://blog.cloudflare.com/18-november-2025-outage/ ↩
+- Google Cloud, incidente de 12 de junho de 2025. https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW ↩
+- AWS, S3 em 2017. https://aws.amazon.com/message/41926/ ↩
+- AWS, DynamoDB em 2025. https://aws.amazon.com/message/101925/ ↩
+- Meta, 4 de outubro de 2021. https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ↩
+- Roblox, retorno do serviço. https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021 ↩
+- TSB, publicação da revisão. https://www.tsb.co.uk/news-releases/slaughter-and-may.html ↩
+- TSB, relatório Slaughter and May (PDF). https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf ↩
+- GAO-14-694, Healthcare.gov. https://www.gao.gov/products/gao-14-694 ↩
+- GitLab, post-mortem. https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/ ↩
+- GitLab, comunicado inicial. https://about.gitlab.com/blog/gitlab-dot-com-database-incident/ ↩
+- Atlassian, PIR. https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage ↩
+- Atlassian, atualização de novembro de 2022. https://www.atlassian.com/blog/company-news/pir-update-november2022 ↩
+- Tea, comunicado reproduzido. https://simonwillison.net/2025/Jul/26/official-statement-from-tea/ ↩
+- FTC, Uber (PDF). https://www.ftc.gov/system/files/documents/cases/1523054_uber_technologies_revised_analysis.pdf ↩
+- Toyota, comunicado oficial. https://global.toyota/jp/newsroom/corporate/38095972.html ↩
+- TechCrunch, Toyota. https://techcrunch.com/2022/10/12/toyota-customer-email-addresses-exposed/ ↩
+- GAO-18-559, Equifax. https://www.gao.gov/products/gao-18-559 ↩
+- Câmara dos EUA, Equifax (PDF). https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf ↩
+- CircleCI, relatório de incidente. https://circleci.com/blog/jan-4-2023-incident-report/ ↩
+- CrowdStrike, SUNSPOT. https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/ ↩
+- Codecov, atualização de segurança. https://about.codecov.io/security-update/ ↩
+- Codecov, reforço de segurança. https://about.codecov.io/blog/how-codecov-is-improving-its-security-posture/ ↩
+- CISA, Codecov. https://www.cisa.gov/news-events/alerts/2021/04/30/codecov-releases-new-detections-supply-chain-compromise ↩
+- CISA, xz utils. https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094 ↩
+- CISA, tj-actions e reviewdog. https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction ↩
+- CISA, npm e Shai-Hulud. https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem ↩
+- Nx, aviso de segurança oficial. https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c ↩
+- Wiz, s1ngularity. https://www.wiz.io/blog/s1ngularity-supply-chain-attack ↩
+- AWS, boletim AWS-2025-015. https://aws.amazon.com/security/security-bulletins/AWS-2025-015/ ↩
+- AWS, boletim AWS-2025-019. https://aws.amazon.com/security/security-bulletins/AWS-2025-019/ ↩
+- heise, Replit. https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html ↩
+- Fast Company, Replit. https://www.fastcompany.com/91372483/replit-ceo-what-really-happened-when-ai-agent-wiped-jason-lemkins-database-exclusive ↩
+- Gemini CLI, relato do usuário. https://github.com/google-gemini/gemini-cli/issues/4586 ↩
+- AI Incident Database, incidente 1178. https://incidentdatabase.ai/cite/1178 ↩
+- NVD, CVE-2025-48757. https://nvd.nist.gov/vuln/detail/CVE-2025-48757 ↩
+- General Analysis, Supabase MCP. https://generalanalysis.com/blog/supabase-mcp-blog ↩
+- Supabase, defesa em profundidade para MCP. https://supabase.com/blog/defense-in-depth-mcp ↩
+- Veracode, relatório de 2025. https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/ ↩
+- Perry et al., CCS 2023. https://arxiv.org/abs/2211.03622 ↩
+- METR, 2025. https://arxiv.org/abs/2507.09089 ↩
+- AWS Builder Center, implantações seguras. https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments ↩
+- Google Cloud, Kayenta. https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix ↩
+- Google Research, revisão de código. https://research.google/pubs/modern-code-review-a-case-study-at-google/ ↩
+- Google SRE, cultura de post-mortem. https://sre.google/sre-book/postmortem-culture/ ↩
+- Google Cloud, Binary Authorization for Borg. https://docs.cloud.google.com/docs/security/binary-authorization-for-borg ↩
+- GitHub, proveniência de pacotes npm. https://github.blog/security/supply-chain-security/introducing-npm-package-provenance/ ↩
+- npm, documentação de proveniência. https://docs.npmjs.com/generating-provenance-statements ↩
 ### Glossário
 
 O glossário reúne os termos das quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.

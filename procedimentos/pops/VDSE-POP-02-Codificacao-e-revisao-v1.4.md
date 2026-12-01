@@ -168,11 +168,26 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Definition of Done por nível · arquivo `procedimentos/templates/definition_of_done_por_nivel.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Spec e ADR, no Playbook
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite · Knight Capital, 2012: implantação incorreta reativa função antiga** (C01, passo 5). Lição: Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas. Fonte: SEC, comunicado sobre Knight Capital https://www.sec.gov/newsroom/press-releases/2013-222
+- **Evite → Faça · Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro** (C05, passo 5). Lição: Implantar sem expor e ativar por flag. Validar dados replicados globalmente. Fonte: Google Cloud, incidente de 12 de junho de 2025 https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW
+- **Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados** (C13, passo 5). Lição: A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação. Fonte: Atlassian, PIR https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage
+- **Evite → Faça · Extensão Amazon Q para VS Code, 2025: código malicioso em versão oficial** (C26, passos 5, 6). Lição: Tokens de CI com escopo mínimo. Confirmação humana para ações de risco de agentes. Fonte: AWS, boletim AWS-2025-015 https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
+- **Evite · Gemini CLI, 2025: agente não confere o resultado do próprio comando** (C28, passo 3). Lição: O agente verifica cada passo (leitura depois de escrita), cria pontos de retorno e opera em área isolada. Fonte: Gemini CLI, relato do usuário https://github.com/google-gemini/gemini-cli/issues/4586
+- **Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)** (C29, passo 5). Lição: Código gerado passa pelos mesmos gates. No checklist de revisão: RLS ativa, políticas restritivas e nenhuma chave privilegiada no cliente. Fonte: NVD, CVE-2025-48757 https://nvd.nist.gov/vuln/detail/CVE-2025-48757
+- **Evite · Veracode, 2025: segurança do código gerado por IA** (C31, passo 5). Lição: SAST e revisão humana obrigatórios para código gerado. Fonte: Veracode, relatório de 2025 https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/
+- **Evite · Perry et al., 2023: assistentes de IA e excesso de confiança** (C32, passo 5). Lição: Sensação de segurança não serve como evidência. Fonte: Perry et al., CCS 2023 https://arxiv.org/abs/2211.03622
+- **Faça · Google: revisão de código moderna** (C41, passos 1, 4, 5). Fonte: Google Research, revisão de código https://research.google/pubs/modern-code-review-a-case-study-at-google/
+- **Faça · Google: verificação de proveniência na implantação (Binary Authorization for Borg)** (C43, passo 6). Fonte: Google Cloud, Binary Authorization for Borg https://docs.cloud.google.com/docs/security/binary-authorization-for-borg
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[8]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[9], o CMMI[10] e o MPS.BR[11], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO/IEC 27002:2022, controles 5.3, 8.4 e 8.28[4]; ISO 9001:2026, cláusula 8.3.4[5]; ISO/IEC/IEEE 12207:2026, processos 6.4.7 e 6.4.9[6]; CWE Top 25[7].
 
@@ -188,14 +203,14 @@ ISO/IEC 27002:2022, controles 5.3, 8.4 e 8.28[4]; ISO 9001:2026, cláusula 8.3.4
 10. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 11. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|

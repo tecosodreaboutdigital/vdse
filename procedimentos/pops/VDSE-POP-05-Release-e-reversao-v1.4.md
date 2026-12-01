@@ -162,11 +162,24 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Plano de rollback · arquivo `procedimentos/templates/plano_rollback.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Definition of Done por nível · arquivo `procedimentos/templates/definition_of_done_por_nivel.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite · Knight Capital, 2012: implantação incorreta reativa função antiga** (C01, passos 4, 6). Lição: Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas. Fonte: SEC, comunicado sobre Knight Capital https://www.sec.gov/newsroom/press-releases/2013-222
+- **Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual** (C02, passo 5). Lição: Configuração e conteúdo são mudanças: teste, classificação de risco e ampliação gradual. Fonte: CrowdStrike, hub de remediação https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/
+- **Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual** (C03, passos 5, 6). Lição: Mudanças "rápidas por natureza" também seguem caminho gradual, com exceção emergencial explícita. Fonte: Cloudflare, 2 de julho de 2019 https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019
+- **Evite → Faça · Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro** (C05, passo 4). Lição: Implantar sem expor e ativar por flag. Validar dados replicados globalmente. Fonte: Google Cloud, incidente de 12 de junho de 2025 https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW
+- **Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu** (C09, passo 4). Lição: A observabilidade precisa sobreviver à falha do que observa. Fonte: Roblox, retorno do serviço https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021
+- **Evite · TSB, 2018: migração de uma só vez** (C10, passos 2, 5). Lição: Critério de prontidão verificável, ampliação gradual e supervisão de terceiros. Fonte: TSB, publicação da revisão https://www.tsb.co.uk/news-releases/slaughter-and-may.html
+- **Faça · Amazon: implantações seguras sem intervenção manual** (C39, passos 4, 5, 6). Fonte: AWS Builder Center, implantações seguras https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments
+- **Faça · Google e Netflix: análise automatizada de canário (Kayenta)** (C40, passos 5, 6). Fonte: Google Cloud, Kayenta https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[7]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[8], o CMMI[9] e o MPS.BR[10], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO 9001:2026, cláusula 8.6[3]; ISO/IEC 20000-1:2018, cláusula 8.5.3[4]; ISO/IEC 27002:2022, controle 8.32[5]; ISO/IEC/IEEE 12207:2026, processo 6.4.10[6].
 
@@ -181,14 +194,14 @@ ISO 9001:2026, cláusula 8.6[3]; ISO/IEC 20000-1:2018, cláusula 8.5.3[4]; ISO/I
 9. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 10. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|

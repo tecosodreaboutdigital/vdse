@@ -171,11 +171,28 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Plano de rollback · arquivo `procedimentos/templates/plano_rollback.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Post-mortem e Registro de gate, no Playbook
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite · Knight Capital, 2012: implantação incorreta reativa função antiga** (C01, passo 6). Lição: Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas. Fonte: SEC, comunicado sobre Knight Capital https://www.sec.gov/newsroom/press-releases/2013-222
+- **Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual** (C02, passo 2). Lição: Configuração e conteúdo são mudanças: teste, classificação de risco e ampliação gradual. Fonte: CrowdStrike, hub de remediação https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/
+- **Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual** (C03, passo 2). Lição: Mudanças "rápidas por natureza" também seguem caminho gradual, com exceção emergencial explícita. Fonte: Cloudflare, 2 de julho de 2019 https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019
+- **Evite → Faça · Cloudflare, 2025: mudança de permissão gera arquivo de configuração inválido** (C04, passo 3). Lição: Mudança de permissão ou de dado é mudança de produção. Artefatos gerados automaticamente precisam de validação antes de propagar. Fonte: Cloudflare, 18 de novembro de 2025 https://blog.cloudflare.com/18-november-2025-outage/
+- **Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta** (C06, passos 1, 2, 3). Lição: Operação manual em produção é mudança. Ferramentas operacionais precisam de limites. O monitoramento não pode depender do que monitora. Fonte: AWS, S3 em 2017 https://aws.amazon.com/message/41926/
+- **Evite → Faça · AWS DynamoDB, 2025: condição de corrida em automação de DNS** (C07, passo 3). Lição: Automação também precisa de limites de atuação e de testes de falha. Fonte: AWS, DynamoDB em 2025 https://aws.amazon.com/message/101925/
+- **Evite → Faça · Facebook, 2021: ferramenta de auditoria com defeito deixa passar comando global** (C08, passo 5). Lição: Controles automáticos de aprovação também precisam de teste. Exercícios de recuperação em escala. Fonte: Meta, 4 de outubro de 2021 https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+- **Evite → Faça · Roblox, 2021: 73 horas fora do ar e telemetria dependente do sistema que caiu** (C09, passos 2, 3). Lição: A observabilidade precisa sobreviver à falha do que observa. Fonte: Roblox, retorno do serviço https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021
+- **Evite → Faça · GitLab.com, 2017: backups que não restauravam** (C12, passo 8). Lição: Backup só vale com restauração testada e com dono. Fonte: GitLab, post-mortem https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/
+- **Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados** (C13, passos 3, 4). Lição: A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação. Fonte: Atlassian, PIR https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage
+- **Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento** (C27, passo 5). Lição: Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção. Fonte: heise, Replit https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html
+- **Faça · Google SRE: cultura de post-mortem sem culpa** (C42, passo 8). Fonte: Google SRE, cultura de post-mortem https://sre.google/sre-book/postmortem-culture/
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[7]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[8], o CMMI[9] e o MPS.BR[10], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO/IEC 27002:2022, controle 8.32[2]; ISO 9001:2026, cláusulas 8.3.6 e 8.5.6[3]; ISO/IEC 20000-1:2018, cláusula 8.5.1[4]; ISO/IEC/IEEE 12207:2026, processo 6.3.5[5]. Mudanças no próprio sistema de gestão seguem a cláusula 6.3 da ISO/IEC 27001:2022 e da ISO 9001:2026[6].
 
@@ -190,14 +207,14 @@ ISO/IEC 27002:2022, controle 8.32[2]; ISO 9001:2026, cláusulas 8.3.6 e 8.5.6[3]
 9. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 10. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|

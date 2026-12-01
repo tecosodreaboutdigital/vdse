@@ -71,6 +71,21 @@ def indicador_meta(t):
     m = re.search(r'\(meta ([^)]*)\)', t)
     return (t[:m.start()].strip(), m.group(1)) if m else (t, '[definir]')
 
+def casos_do_pop(pop):
+    """Casos da seção Faça e Evite ligados a este POP (site/procedimentos/casos.json, gerado por tools/faca_evite.py)."""
+    p = os.path.join(SITE, 'procedimentos', 'casos.json')
+    if not os.path.exists(p):
+        return []
+    rot = {'evite': 'Evite', 'faca': 'Faça', 'evite-faca': 'Evite → Faça'}
+    out = []
+    for c in json.load(open(p, encoding='utf-8'))['casos']:
+        for q in c['pops']:
+            if q['pop'] == pop and c['local'] == 'procedimentos':
+                f = c['fontes'][0]
+                out.append({'id': c['id'], 'rot': rot[c['rotulo']], 'titulo': c['titulo']['pt'], 'passos': q['passos'],
+                            'licao': c['licao']['pt'], 'fonte': f['rotulo'], 'url': f['url']})
+    return out
+
 def documento(P, n, refs, aviso):
     sub, lista = renumerar(P, refs, aviso)
     codigo = f'VDSE-POP-{n:02d}'
@@ -111,6 +126,11 @@ def documento(P, n, refs, aviso):
         arq = MODELOS.get(m)
         mods.append((m, f'{BASE}/procedimentos.html#modelos' if arq else '', arq or ''))
     S(('Modelos relacionados', [('modelos', mods)]))
+    casos = casos_do_pop(P['sobre'][:6])
+    if casos:
+        S(('Casos reais relacionados', [('p', f'Casos públicos com fonte conferida, da seção Faça e Evite ({BASE}/procedimentos.html#faca-evite). '
+                                              'Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.'),
+                                         ('casos', casos)]))
     S(('Aviso sobre certificação', [('p', sub(aviso))]))
     S(('Normas e referências', [('p', sub(P['normas'])), ('refs', lista)]))
     S(('Histórico de revisões', [('table', ['Versão', 'Data', 'Descrição da mudança', 'Responsável'],
@@ -158,6 +178,11 @@ def para_md(D):
                     L += [f'### {nome}', ''] + [f'- [ ] {t}' + (' *(recomendado)*' if r else '') for t, r in itens] + ['']
             elif tipo == 'modelos':
                 L += [f'- {m}' + (f' · arquivo `{a}`, em {BASE}/procedimentos.html#modelos' if a else '') for m, u, a in dados[0]] + ['']
+            elif tipo == 'casos':
+                for c in dados[0]:
+                    L.append(f'- **{c["rot"]} · {c["titulo"]}** ({c["id"]}, passo{"s" if len(c["passos"]) > 1 else ""} {", ".join(map(str, c["passos"]))}). '
+                             + (f'Lição: {c["licao"]} ' if c['licao'] else '') + f'Fonte: {c["fonte"]} {c["url"]}')
+                L.append('')
             elif tipo == 'refs':
                 L += [f'{n}. {r["texto"]} {r["url"]}'.strip() for n, r in dados[0]] + ['']
     L += ['---', '', f'{D["codigo"]} · {D["titulo"]} · modelo VDSE {VERSAO}, dezembro de 2026. © 2026 {AUTOR}.',
@@ -214,6 +239,9 @@ def para_html(D, logo):
                 H.append('<div class="niv">' + ''.join(f'<div><h3>{e(nome)}</h3><ul>' + ''.join(f'<li>☐ {e(t)}' + (' <span class="rec">recomendado</span>' if r else '') + '</li>' for t, r in itens) + '</ul></div>' for nome, itens in dados[0]) + '</div>')
             elif tipo == 'modelos':
                 H.append('<ul>' + ''.join(f'<li>{e(m)}' + (f' · <code>{e(a)}</code>' if a else '') + '</li>' for m, u, a in dados[0]) + '</ul>')
+            elif tipo == 'casos':
+                H.append('<ul>' + ''.join(f'<li><b>{e(c["rot"])} · {e(c["titulo"])}</b> ({e(c["id"])}, passo{"s" if len(c["passos"]) > 1 else ""} {", ".join(map(str, c["passos"]))}). '
+                                          + (f'Lição: {e(c["licao"])} ' if c['licao'] else '') + f'Fonte: <a href="{e(c["url"])}">{e(c["fonte"])}</a></li>' for c in dados[0]) + '</ul>')
             elif tipo == 'refs':
                 H.append('<ol>' + ''.join(f'<li value="{n}">{e(r["texto"])} <a href="{e(r["url"])}">{e(r["url"])}</a></li>' for n, r in dados[0]) + '</ol>')
     H.append(f'<div class="lic">{e(D["codigo"])} · {e(D["titulo"])} · modelo VDSE {VERSAO}, dezembro de 2026. © 2026 {e(AUTOR)}.<br>'

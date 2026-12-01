@@ -179,11 +179,27 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Modelo de POP · arquivo `procedimentos/templates/modelo_pop.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Ambientes e hospedagem, na escala
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite → Faça · AWS S3, 2017: comando operacional com entrada incorreta** (C06, passo 2). Lição: Operação manual em produção é mudança. Ferramentas operacionais precisam de limites. O monitoramento não pode depender do que monitora. Fonte: AWS, S3 em 2017 https://aws.amazon.com/message/41926/
+- **Evite → Faça · Facebook, 2021: ferramenta de auditoria com defeito deixa passar comando global** (C08, passo 7). Lição: Controles automáticos de aprovação também precisam de teste. Exercícios de recuperação em escala. Fonte: Meta, 4 de outubro de 2021 https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+- **Evite → Faça · GitLab.com, 2017: backups que não restauravam** (C12, passos 2, 7). Lição: Backup só vale com restauração testada e com dono. Fonte: GitLab, post-mortem https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/
+- **Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados** (C13, passo 7). Lição: A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação. Fonte: Atlassian, PIR https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage
+- **Evite · Tea (aplicativo), 2025: armazenamento legado esquecido e exposto** (C14, passos 1, 8). Lição: O inventário inclui armazenamentos antigos. Dado sem finalidade deve ser eliminado, conforme a política de retenção e a LGPD. Fonte: Tea, comunicado reproduzido https://simonwillison.net/2025/Jul/26/official-statement-from-tea/
+- **Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código** (C15, passos 2, 3). Lição: Segredo fora do código, menor privilégio, MFA e varredura de segredos no pipeline. Fonte: FTC, Uber (PDF) https://www.ftc.gov/system/files/documents/cases/1523054_uber_technologies_revised_analysis.pdf
+- **Evite · Toyota T-Connect, 2022: chave de acesso em repositório público por quase cinco anos** (C16, passo 3). Lição: As regras de segredos valem para terceiros. Varredura contínua e rotação de chaves. Fonte: Toyota, comunicado oficial https://global.toyota/jp/newsroom/corporate/38095972.html
+- **Evite · Equifax, 2017: correção crítica não aplicada** (C17, passo 1). Lição: Inventário de dependências, prazo de correção e inventário de certificados. Fonte: GAO-18-559, Equifax https://www.gao.gov/products/gao-18-559
+- **Evite → Faça · CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção** (C18, passo 2). Lição: Acesso a produção mínimo e auditado. Segredos em CI concentram risco e exigem rotação. Fonte: CircleCI, relatório de incidente https://circleci.com/blog/jan-4-2023-incident-report/
+- **Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento** (C27, passo 2). Lição: Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção. Fonte: heise, Replit https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html
+- **Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável** (C30, passo 2). Lição: Agente nunca recebe credencial privilegiada de produção. Fonte: General Analysis, Supabase MCP https://generalanalysis.com/blog/supabase-mcp-blog
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[6]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[7], o CMMI[8] e o MPS.BR[9], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO/IEC 27002:2022, controles 5.3, 8.9, 8.13, 8.31 e 8.33[2]; ISO/IEC 27001:2022, anexo A[3]; ISO 22301:2019, nos serviços críticos[4]; ISO/IEC 20000-1:2018, cláusula 8.7.2[5].
 
@@ -197,14 +213,14 @@ ISO/IEC 27002:2022, controles 5.3, 8.9, 8.13, 8.31 e 8.33[2]; ISO/IEC 27001:2022
 8. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 9. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|

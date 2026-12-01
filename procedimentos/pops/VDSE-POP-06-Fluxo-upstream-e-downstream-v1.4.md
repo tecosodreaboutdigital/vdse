@@ -156,11 +156,17 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Modelo de POP · arquivo `procedimentos/templates/modelo_pop.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Definition of Done por nível · arquivo `procedimentos/templates/definition_of_done_por_nivel.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite · METR, 2025: percepção de ganho diferente do ganho medido** (C33, passo 5). Lição: Medir com linha de base no lugar de confiar na impressão. Fonte: METR, 2025 https://arxiv.org/abs/2507.09089
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[5]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[6], o CMMI[7] e o MPS.BR[8], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO 9001:2026, cláusula 9.1[3]; ISO/IEC/IEEE 12207:2026, processos 6.3.2 e 6.3.7[4]; DORA[2].
 
@@ -173,14 +179,14 @@ ISO 9001:2026, cláusula 9.1[3]; ISO/IEC/IEEE 12207:2026, processos 6.3.2 e 6.3.
 7. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 8. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|

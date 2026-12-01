@@ -28,6 +28,7 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 │   ├── maturidade.html        Escala de maturidade
 │   ├── procedimentos.html     Procedimentos (POPs), só em português por enquanto (CC BY-NC 4.0)
 │   ├── procedimentos/downloads/  os seis POPs em Markdown e PDF e o pacote .zip (CC BY-NC 4.0)
+│   ├── procedimentos/casos.json  os casos reais da seção Faça e Evite, em dados estruturados (CC BY-NC 4.0)
 │   ├── en/                    as mesmas três páginas em inglês (EUA)
 │   ├── es/                    as mesmas três páginas em espanhol neutro da América Latina
 │   ├── 404.html               página de erro nos três idiomas
@@ -68,6 +69,7 @@ O site é público e aberto a buscadores e a modelos de linguagem.
 - **Imagem de compartilhamento:** `site/og-vdse.jpg` (1200x630, JPEG progressivo), com texto que vale nos três idiomas. A fonte é `tools/og/og-vdse.html`: abra no navegador em 1200x630, capture a tela e salve como JPEG progressivo com o mesmo nome.
 
 - **POPs para download:** `tools/gerar_pops.py` lê os seis POPs da página e gera, em `site/procedimentos/downloads/`, um Markdown e um PDF por POP (formato de documento controlado: controle do documento, corpo, histórico de revisões e aprovação) e o pacote `.zip` com os modelos. `tools/procedimentos_pagina.py` põe a licença e os botões de download na página.
+- **Faça e Evite:** `tools/faca_evite.py --md <arquivo de pesquisa>` lê o catálogo de casos reais verificados e grava `site/procedimentos/casos.json`; sem `--md`, o script usa o `casos.json` para montar a seção `#faca-evite` dos Procedimentos (síntese por POP, filtros, cards e fontes), o bloco "Casos relacionados" de cada POP, a linha "Por que importa" das dimensões da Maturidade, os casos amplos do Framework e as entradas "Caso" da busca, só em português por enquanto. Os filtros guardam o estado num `<style>` do `<head>`, porque o motor das páginas redesenha o conteúdo e apaga o que um script muda dentro dele.
 - **Botões e filtros:** `tools/ux_foco.py` leva a tela até o conteúdo que um botão mudou quando a mudança acontece fora da área visível (por exemplo, o seletor de nível dos Procedimentos e as listas de normas do Playbook).
 
 **Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
@@ -77,6 +79,7 @@ python tools/menu_referencias.py site         # idempotente: Glossário e Fontes
 python tools/enderecos_completos.py site      # idempotente: links de idioma e metas do <head>
 python tools/gerar_llms_full.py site          # texto integral dos três idiomas
 python tools/ux_foco.py site                  # idempotente: botões levam a tela até o que mudaram
+python tools/faca_evite.py                    # idempotente: Faça e Evite a partir de site/procedimentos/casos.json
 python tools/gerar_pops.py                    # POPs em Markdown e PDF e pacote .zip
 python tools/procedimentos_pagina.py          # idempotente: licença e botões de download dos Procedimentos
 python tools/gerar_descoberta.py              # llms.txt e sitemap.xml

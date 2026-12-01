@@ -40,6 +40,10 @@ L += ['## Procedimentos para download (CC BY-NC 4.0)', '',
       'Os seis POPs em Markdown, no formato de documento controlado (controle do documento, procedimento, exigências por nível, registros, matriz de rastreabilidade, histórico de revisões e aprovação). Há também versão em PDF com o mesmo nome e o pacote completo.', '']
 L += [f'- [VDSE-POP-{n} · {nome}]({BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.md): Markdown; PDF em {BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.pdf' for n, t, nome in POPS_DL]
 L += [f'- [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos]({BASE}/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)', '']
+L += ['## Faça e Evite: casos reais verificados (CC BY-NC 4.0)', '',
+      'Casos públicos com fonte conferida (incidentes, correções publicadas e boas práticas), ligados aos passos dos POPs e às dimensões da escala. O VDSE não tem parceria comercial com fornecedores.', '',
+      f'- [Seção Faça e Evite]({BASE}/procedimentos.html#faca-evite): síntese por POP, cards e fontes',
+      f'- [casos.json]({BASE}/procedimentos/casos.json): os 44 casos em dados estruturados (rótulo, POPs e passos, dimensões, ferramentas, fontes, grau, lição)', '']
 L += ['## Licenças', '',
       '- Procedimentos: a página https://vdse.aboutdigital.com.br/procedimentos.html, os POPs e os modelos, em HTML, Markdown e PDF, são licenciados sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/. Podem ser copiados, adaptados e compartilhados para fins não comerciais, com crédito a Fernando “Teco” Sodré · About Digital, link para a licença e indicação das alterações. Uso comercial depende de autorização do autor.',
       '- Framework, Playbook e Escala de maturidade: © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, todos os direitos reservados. Podem ser lidos, resumidos e citados com atribuição e link.', '']

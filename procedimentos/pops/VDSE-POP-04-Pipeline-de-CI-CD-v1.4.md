@@ -177,11 +177,37 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 - Definition of Done por nível · arquivo `procedimentos/templates/definition_of_done_por_nivel.md`, em https://vdse.aboutdigital.com.br/procedimentos.html#modelos
 - Estratégia de testes, no Playbook
 
-## 13. Aviso sobre certificação
+## 13. Casos reais relacionados
+
+Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
+
+- **Evite · Knight Capital, 2012: implantação incorreta reativa função antiga** (C01, passo 7). Lição: Implantar sempre pelo pipeline e verificar o resultado. Remover código morto. Dar dono aos alertas. Fonte: SEC, comunicado sobre Knight Capital https://www.sec.gov/newsroom/press-releases/2013-222
+- **Evite → Faça · CrowdStrike, 2024: conteúdo de configuração sem implantação gradual** (C02, passo 5). Lição: Configuração e conteúdo são mudanças: teste, classificação de risco e ampliação gradual. Fonte: CrowdStrike, hub de remediação https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/
+- **Evite → Faça · Cloudflare, 2019: regra implantada globalmente sem implantação gradual** (C03, passo 4). Lição: Mudanças "rápidas por natureza" também seguem caminho gradual, com exceção emergencial explícita. Fonte: Cloudflare, 2 de julho de 2019 https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019
+- **Evite → Faça · Cloudflare, 2025: mudança de permissão gera arquivo de configuração inválido** (C04, passos 4, 5). Lição: Mudança de permissão ou de dado é mudança de produção. Artefatos gerados automaticamente precisam de validação antes de propagar. Fonte: Cloudflare, 18 de novembro de 2025 https://blog.cloudflare.com/18-november-2025-outage/
+- **Evite → Faça · Google Cloud, 2025: código novo sem feature flag e sem tratamento de erro** (C05, passo 5). Lição: Implantar sem expor e ativar por flag. Validar dados replicados globalmente. Fonte: Google Cloud, incidente de 12 de junho de 2025 https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW
+- **Evite · Healthcare.gov, 2013: lançamento sem verificar requisitos de desempenho** (C11, passo 6). Lição: Gates com critério objetivo e testes de carga como evidência antes do lançamento. Fonte: GAO-14-694, Healthcare.gov https://www.gao.gov/products/gao-14-694
+- **Evite · Uber, 2014 e 2016: chave de nuvem com privilégio total em repositório de código** (C15, passo 2). Lição: Segredo fora do código, menor privilégio, MFA e varredura de segredos no pipeline. Fonte: FTC, Uber (PDF) https://www.ftc.gov/system/files/documents/cases/1523054_uber_technologies_revised_analysis.pdf
+- **Evite · Equifax, 2017: correção crítica não aplicada** (C17, passos 3, 4). Lição: Inventário de dependências, prazo de correção e inventário de certificados. Fonte: GAO-18-559, Equifax https://www.gao.gov/products/gao-18-559
+- **Evite → Faça · CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção** (C18, passo 8). Lição: Acesso a produção mínimo e auditado. Segredos em CI concentram risco e exigem rotação. Fonte: CircleCI, relatório de incidente https://circleci.com/blog/jan-4-2023-incident-report/
+- **Evite · SolarWinds, 2020: implante no servidor de build** (C20, passos 3, 8). Lição: Build isolado, reprodutível e com proveniência verificável. Fonte: CrowdStrike, SUNSPOT https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/
+- **Evite → Faça · Codecov, 2021: script de upload adulterado** (C21, passos 3, 4). Lição: Conferir integridade de tudo que o pipeline baixa e executa. Fonte: Codecov, atualização de segurança https://about.codecov.io/security-update/
+- **Evite · xz utils, 2024: backdoor em versões publicadas** (C22, passos 3, 4). Lição: Inventário de dependências (SBOM), versões fixadas e acompanhamento de alertas. Fonte: CISA, xz utils https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094
+- **Evite · tj-actions/changed-files, 2025: GitHub Action de terceiro comprometida** (C23, passos 1, 3). Lição: Revisar permissões de workflows e tratar logs como dado sensível. Fixar actions de terceiros por hash de commit é a prática do guia de hardening do GitHub citado pela CISA. Fonte: CISA, tj-actions e reviewdog https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction
+- **Evite · Shai-Hulud, 2025: worm no ecossistema npm** (C24, passos 3, 4). Lição: Revisão de dependências, versões fixadas e MFA forte nas contas de publicação. Fonte: CISA, npm e Shai-Hulud https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem
+- **Evite · Nx "s1ngularity", 2025: workflow vulnerável e CLIs de IA usadas contra o desenvolvedor** (C25, passo 1). Lição: Workflow de CI é código de produção. Agentes de IA não rodam com permissões amplas em máquinas que guardam segredos. Fonte: Nx, aviso de segurança oficial https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c
+- **Evite → Faça · Extensão Amazon Q para VS Code, 2025: código malicioso em versão oficial** (C26, passo 1). Lição: Tokens de CI com escopo mínimo. Confirmação humana para ações de risco de agentes. Fonte: AWS, boletim AWS-2025-015 https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
+- **Evite · Lovable, 2025: RLS insuficiente em aplicações geradas (CVE-2025-48757)** (C29, passo 4). Lição: Código gerado passa pelos mesmos gates. No checklist de revisão: RLS ativa, políticas restritivas e nenhuma chave privilegiada no cliente. Fonte: NVD, CVE-2025-48757 https://nvd.nist.gov/vuln/detail/CVE-2025-48757
+- **Evite · Veracode, 2025: segurança do código gerado por IA** (C31, passo 4). Lição: SAST e revisão humana obrigatórios para código gerado. Fonte: Veracode, relatório de 2025 https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/
+- **Faça · Amazon: implantações seguras sem intervenção manual** (C39, passos 1, 2, 3, 4, 5, 6, 7). Fonte: AWS Builder Center, implantações seguras https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments
+- **Faça · Google: verificação de proveniência na implantação (Binary Authorization for Borg)** (C43, passos 7, 8). Fonte: Google Cloud, Binary Authorization for Borg https://docs.cloud.google.com/docs/security/binary-authorization-for-borg
+- **Faça · npm e GitHub, 2023: proveniência assinada de pacotes** (C44, passo 8). Fonte: GitHub, proveniência de pacotes npm https://github.blog/security/supply-chain-security/introducing-npm-package-provenance/
+
+## 14. Aviso sobre certificação
 
 Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[9]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[10], o CMMI[11] e o MPS.BR[12], cada um com regras próprias de avaliação.
 
-## 14. Normas e referências
+## 15. Normas e referências
 
 ISO/IEC 27002:2022, controles 8.8, 8.25, 8.28 e 8.29[6]; ISO 9001:2026, cláusula 8.6[7]; ISO/IEC/IEEE 12207:2026, processos 6.4.8 e 6.4.9[8]; SLSA v1.2[4].
 
@@ -198,14 +224,14 @@ ISO/IEC 27002:2022, controles 8.8, 8.25, 8.28 e 8.29[6]; ISO 9001:2026, cláusul
 11. CMMI Institute (ISACA). CMMI. https://cmmiinstitute.com/cmmi
 12. Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. https://mpsbr.softex.br/
 
-## 15. Histórico de revisões
+## 16. Histórico de revisões
 
 | Versão | Data | Descrição da mudança | Responsável |
 |---|---|---|---|
 | VDSE 1.4 | 2026-12-01 | Modelo publicado pelo VDSE. | Fernando “Teco” Sodré · About Digital Inovação em Negócios |
 | [1.0] | [AAAA-MM-DD] | [Adaptação para a organização] | [nome] |
 
-## 16. Aprovação
+## 17. Aprovação
 
 | Papel | Nome | Assinatura | Data |
 |---|---|---|---|
