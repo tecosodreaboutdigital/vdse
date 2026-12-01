@@ -274,14 +274,9 @@ human time saved per task
 
 ### Metrics and evidence
 
-This section defines how value is measured in VDSE. Without metrics, the Value by Design principle remains an intention; with metrics, it becomes an instrument of management and learning. Each dimension separates leading indicators, which allow course correction during execution, from lagging indicators, which confirm the outcome after it happens. ROI is a lagging, late indicator, and therefore should not be the only criterion for judging whether an initiative is on the right path.
-
 POSITION IN VDSE
-Corresponds to the evidence layer. It feeds every gate, especially Define, where targets are set, and Learn, where they are verified.
 WHERE IT APPLIES
-In each initiative, starting from the baseline recorded in Discover, and at portfolio level, when indicators are consolidated for investment decisions.
 WHY IT MATTERS
-It replaces perception with measurement, makes different initiatives comparable and gives leadership an objective basis to continue, adjust or stop investments.
 #### User value
 
 Measures whether the solution solves the problem of the people who use it and addresses value and usability risks. The structure adopts the HEART framework, proposed by Google researchers,[19] and guides both discovery and post-delivery evaluation.
@@ -296,11 +291,7 @@ Adoption · Retention · NPS / CSAT
 
 Baseline requirement
 
-The baseline is recorded at moment zero, and no initiative passes the Discover gate without it. Without a measured starting point, Learn has nothing to compare against, and any result becomes a narrative.
-
 #### Continuous measurement from moment zero
-
-The continuous learning cycles extend the Learn stage across the entire journey. Measurement starts at moment zero, when the demand arrives and no solution exists yet, and continues through operation at scale. Each indicator is classified on two axes: quantitative or qualitative, according to the nature of the data; observed or inferred, according to whether it comes from direct measurement or from estimation, a model or interpretation. Inferred indicators are valid as long as they declare their method and are checked against observations as these emerge.
 
 OBSERVED
 INFERRED
@@ -316,8 +307,6 @@ QUALITATIVE · INFERRED
 Research syntheses, sentiment themes, causal hypotheses and LLM-as-a-judge evaluations with human sampling.
 Unit operating cost
 
-Once the solution is in operation, value is read alongside the cost of producing it with each use. In AI products, this cost varies with volume and with the chosen model, and needs a target set from Define onward.
-
 per transaction
 per active user
 per processing minute
@@ -329,14 +318,9 @@ human time saved per task
 
 ### Metrics and evidence
 
-This section defines how value is measured in VDSE. Without metrics, the Value by Design principle remains an intention; with metrics, it becomes an instrument of management and learning. Each dimension separates leading indicators, which allow course correction during execution, from lagging indicators, which confirm the outcome after it happens. ROI is a lagging, late indicator, and therefore should not be the only criterion for judging whether an initiative is on the right path.
-
 POSITION IN VDSE
-Corresponds to the evidence layer. It feeds every gate, especially Define, where targets are set, and Learn, where they are verified.
 WHERE IT APPLIES
-In each initiative, starting from the baseline recorded in Discover, and at portfolio level, when indicators are consolidated for investment decisions.
 WHY IT MATTERS
-It replaces perception with measurement, makes different initiatives comparable and gives leadership an objective basis to continue, adjust or stop investments.
 #### Engineering performance
 
 Measures the team's ability to deliver changes quickly and stably. It adopts the DORA metrics, now five, grouped into throughput and instability. Rework rate is the newest and the most sensitive to the increase in AI-generated code, which is why it requires specific tracking.[18]
@@ -351,11 +335,7 @@ Change fail rate · Deployment rework rate
 
 Baseline requirement
 
-The baseline is recorded at moment zero, and no initiative passes the Discover gate without it. Without a measured starting point, Learn has nothing to compare against, and any result becomes a narrative.
-
 #### Continuous measurement from moment zero
-
-The continuous learning cycles extend the Learn stage across the entire journey. Measurement starts at moment zero, when the demand arrives and no solution exists yet, and continues through operation at scale. Each indicator is classified on two axes: quantitative or qualitative, according to the nature of the data; observed or inferred, according to whether it comes from direct measurement or from estimation, a model or interpretation. Inferred indicators are valid as long as they declare their method and are checked against observations as these emerge.
 
 OBSERVED
 INFERRED
@@ -371,8 +351,6 @@ QUALITATIVE · INFERRED
 Research syntheses, sentiment themes, causal hypotheses and LLM-as-a-judge evaluations with human sampling.
 Unit operating cost
 
-Once the solution is in operation, value is read alongside the cost of producing it with each use. In AI products, this cost varies with volume and with the chosen model, and needs a target set from Define onward.
-
 per transaction
 per active user
 per processing minute
@@ -384,14 +362,9 @@ human time saved per task
 
 ### Metrics and evidence
 
-This section defines how value is measured in VDSE. Without metrics, the Value by Design principle remains an intention; with metrics, it becomes an instrument of management and learning. Each dimension separates leading indicators, which allow course correction during execution, from lagging indicators, which confirm the outcome after it happens. ROI is a lagging, late indicator, and therefore should not be the only criterion for judging whether an initiative is on the right path.
-
 POSITION IN VDSE
-Corresponds to the evidence layer. It feeds every gate, especially Define, where targets are set, and Learn, where they are verified.
 WHERE IT APPLIES
-In each initiative, starting from the baseline recorded in Discover, and at portfolio level, when indicators are consolidated for investment decisions.
 WHY IT MATTERS
-It replaces perception with measurement, makes different initiatives comparable and gives leadership an objective basis to continue, adjust or stop investments.
 #### Agentic performance
 
 Measures the quality, cost and reliability of AI agents, both those that build the product and those that operate within it. Without systematic evals, every change of model or configuration becomes a bet with no basis for comparison.[21]
@@ -406,11 +379,7 @@ Factual error rate · Guardrail violations · Latency
 
 Baseline requirement
 
-The baseline is recorded at moment zero, and no initiative passes the Discover gate without it. Without a measured starting point, Learn has nothing to compare against, and any result becomes a narrative.
-
 #### Continuous measurement from moment zero
-
-The continuous learning cycles extend the Learn stage across the entire journey. Measurement starts at moment zero, when the demand arrives and no solution exists yet, and continues through operation at scale. Each indicator is classified on two axes: quantitative or qualitative, according to the nature of the data; observed or inferred, according to whether it comes from direct measurement or from estimation, a model or interpretation. Inferred indicators are valid as long as they declare their method and are checked against observations as these emerge.
 
 OBSERVED
 INFERRED
@@ -426,8 +395,6 @@ QUALITATIVE · INFERRED
 Research syntheses, sentiment themes, causal hypotheses and LLM-as-a-judge evaluations with human sampling.
 Unit operating cost
 
-Once the solution is in operation, value is read alongside the cost of producing it with each use. In AI products, this cost varies with volume and with the chosen model, and needs a target set from Define onward.
-
 per transaction
 per active user
 per processing minute
@@ -439,14 +406,9 @@ human time saved per task
 
 ### Metrics and evidence
 
-This section defines how value is measured in VDSE. Without metrics, the Value by Design principle remains an intention; with metrics, it becomes an instrument of management and learning. Each dimension separates leading indicators, which allow course correction during execution, from lagging indicators, which confirm the outcome after it happens. ROI is a lagging, late indicator, and therefore should not be the only criterion for judging whether an initiative is on the right path.
-
 POSITION IN VDSE
-Corresponds to the evidence layer. It feeds every gate, especially Define, where targets are set, and Learn, where they are verified.
 WHERE IT APPLIES
-In each initiative, starting from the baseline recorded in Discover, and at portfolio level, when indicators are consolidated for investment decisions.
 WHY IT MATTERS
-It replaces perception with measurement, makes different initiatives comparable and gives leadership an objective basis to continue, adjust or stop investments.
 #### Trust and operations
 
 Measures the foundations that sustain the trust of users, regulators and the organization itself: privacy, security, accessibility, reliability and sustainability. Without indicators in this dimension, these commitments remain statements of intent, with no verification.
@@ -461,11 +423,7 @@ SLO attainment · Unit cost (FinOps) · Software carbon intensity
 
 Baseline requirement
 
-The baseline is recorded at moment zero, and no initiative passes the Discover gate without it. Without a measured starting point, Learn has nothing to compare against, and any result becomes a narrative.
-
 #### Continuous measurement from moment zero
-
-The continuous learning cycles extend the Learn stage across the entire journey. Measurement starts at moment zero, when the demand arrives and no solution exists yet, and continues through operation at scale. Each indicator is classified on two axes: quantitative or qualitative, according to the nature of the data; observed or inferred, according to whether it comes from direct measurement or from estimation, a model or interpretation. Inferred indicators are valid as long as they declare their method and are checked against observations as these emerge.
 
 OBSERVED
 INFERRED
@@ -480,8 +438,6 @@ Interviews, usability tests, session recordings, support tickets and agent trace
 QUALITATIVE · INFERRED
 Research syntheses, sentiment themes, causal hypotheses and LLM-as-a-judge evaluations with human sampling.
 Unit operating cost
-
-Once the solution is in operation, value is read alongside the cost of producing it with each use. In AI products, this cost varies with volume and with the chosen model, and needs a target set from Define onward.
 
 per transaction
 per active user
@@ -539,14 +495,9 @@ What must be built, why and under which constraints, including acceptance criter
 
 ### Human and agentic engineering
 
-This section covers how artificial intelligence is incorporated into the engineering process. In VDSE, AI takes part in two ways: as a workforce that builds the product, through coding agents, and as a component of the product used by the customer. Both require the same discipline of specification, verification and governance, applied to different risks. Select the scenario to view the corresponding practices.
-
 POSITION IN VDSE
-Cuts across the practices and evidence layers and concentrates on Specify, Build and Learn, where context, harness and evals are defined.
 WHERE IT APPLIES
-In teams that use coding agents in development and in products that incorporate language models, recommendation or automated decision-making.
 WHY IT MATTERS
-The productivity gained with agents only turns into value when accompanied by proportional verification; without it, the gain in speed turns into rework, failures and regulatory risk.
 Customer-facing agents
 
 Probabilistic behavior exposed to real people.
@@ -573,12 +524,8 @@ Users know they are talking to AI; behavior is monitored over time.
 
 #### Agentic engineering disciplines
 
-The agentic engineering disciplines describe work with agents in operational sequence: the verification criterion is born in the specification, execution takes place within the harness, and verification returns learning to the specification and to the context. This order makes it possible to audit every contribution by an agent and to keep human accountability for the outcome. Select a discipline to view its description.
-
 DISCIPLINE 01 OF 05 · INPUT · WHAT IS WANTED
 Specification Engineering
-
-What must be built, why and under which constraints, including acceptance criteria and eval thresholds. In spec-driven development, the spec stops being a disposable document and starts driving implementation, checklists and task breakdown.[12]
 
 ### Trust and sustainability
 
@@ -679,14 +626,9 @@ Run a retrospective on the method itself and adjust it before taking it to anoth
 
 ### Proportionality and adoption
 
-Proportionality adjusts the method's rigor to the initiative's risk. VDSE defines three rigor levels; the level is decided at the Define gate and may be raised during the cycle, but never lowered without a formal record. Each level requires a minimum team maturity, described in the maturity scale. Select a level to view the required minimum.
-
 POSITION IN VDSE
-A configuration parameter of the method: it determines which practices, documents and evidence are required at each stage and at each gate.
 WHERE IT APPLIES
-In classifying every new initiative and in reassessing it whenever the scope, the data processed or the audience served changes.
 WHY IT MATTERS
-It avoids two opposite errors: excessive bureaucracy in low-risk experiments and insufficient control in systems that affect people, finances or critical operations.
 MINIMUM REQUIRED
 
 Everything from level 1 · Specs with acceptance criteria · Automated tests and CI/CD · SLOs and telemetry · Threat model · RIPD when the processing requires it · Evals, if AI is involved · WCAG 2.2 AA
@@ -696,8 +638,6 @@ MAY BE WAIVED
 Full audit trail · Legal review at every gate
 
 #### Roles and responsibilities
-
-This subsection assigns responsibility for each risk to a defined role. The product, design and engineering trio follows SVPG practice[4]; organizing teams around the value stream follows Team Topologies.[33] Explicit assignment avoids accountability gaps in gate decisions and in operation after delivery.
 
 ROLE	ACCOUNTABLE FOR	RISK
 Product	Value hypothesis, targets, gate decisions	Value · Viability
@@ -727,14 +667,9 @@ Run a retrospective on the method itself and adjust it before taking it to anoth
 
 ### Proportionality and adoption
 
-Proportionality adjusts the method's rigor to the initiative's risk. VDSE defines three rigor levels; the level is decided at the Define gate and may be raised during the cycle, but never lowered without a formal record. Each level requires a minimum team maturity, described in the maturity scale. Select a level to view the required minimum.
-
 POSITION IN VDSE
-A configuration parameter of the method: it determines which practices, documents and evidence are required at each stage and at each gate.
 WHERE IT APPLIES
-In classifying every new initiative and in reassessing it whenever the scope, the data processed or the audience served changes.
 WHY IT MATTERS
-It avoids two opposite errors: excessive bureaucracy in low-risk experiments and insufficient control in systems that affect people, finances or critical operations.
 MINIMUM REQUIRED
 
 Everything from level 2 · AI risk assessment · Formal evals with release thresholds · Defined human oversight · Audit trail · Mandatory ADRs · Legal and compliance review at the gates · Incident response plan
@@ -744,8 +679,6 @@ MAY BE WAIVED
 None. Any exception is recorded and approved at the gate.
 
 #### Roles and responsibilities
-
-This subsection assigns responsibility for each risk to a defined role. The product, design and engineering trio follows SVPG practice[4]; organizing teams around the value stream follows Team Topologies.[33] Explicit assignment avoids accountability gaps in gate decisions and in operation after delivery.
 
 ROLE	ACCOUNTABLE FOR	RISK
 Product	Value hypothesis, targets, gate decisions	Value · Viability
@@ -985,20 +918,15 @@ In VDSE. This version.
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 Before 1968
 CONTINUOUS IMPROVEMENT · ROOTS
 Continuous improvement and lean production
 Walter Shewhart, W. Edwards Deming and Toyota
-
-The plan, do, study, act cycle, carried by Shewhart to Deming at Bell Laboratories, and the jidoka and just-in-time pillars of the Toyota Production System, rooted in the automatic looms of 1924 and the Koromo line of 1938, teach teams to stop when a problem is detected and to learn with every cycle.[49][48]
 
 In VDSE. Basis of the continuous learning cycles and of the lineage of the MEDIR harness.
 
@@ -1006,20 +934,15 @@ In VDSE. Basis of the continuous learning cycles and of the lineage of the MEDIR
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 1968
 THE DISCIPLINE IS BORN · 1968 TO 1988
 Software engineering is born
 NATO conference in Garmisch, report edited by Peter Naur and Brian Randell
-
-More than fifty experts from eleven countries discuss schedules, specifications and the reliability of large systems, and treat software development as an engineering discipline.[37]
 
 In VDSE. Origin of the question VDSE takes up again: how to produce reliable software on time and on budget.
 
@@ -1027,8 +950,6 @@ In VDSE. Origin of the question VDSE takes up again: how to produce reliable sof
 THE DISCIPLINE IS BORN · 1968 TO 1988
 The staged process
 Winston W. Royce
-
-The paper that gave rise to the waterfall model already warned of the risk of a single pass and recommended iterating, documenting and testing.[38]
 
 In VDSE. Stages with entry and exit criteria, without the illusion of a one-way sequence.
 
@@ -1045,14 +966,11 @@ In VDSE. Decision gates and rigor proportional to risk.
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 1993
 PROCESS AND AGILITY · 1993 TO 2003
 Maturity as a scale
@@ -1066,8 +984,6 @@ In VDSE. Structure of the five-level maturity scale.
 PROCESS AND AGILITY · 1993 TO 2003
 Tests before code
 Kent Beck
-
-Extreme Programming shortens cycles, brings the customer closer and writes unit tests before coding, to reduce the cost of change.[41][14]
 
 In VDSE. TDD, frequent integration and short feedback in the Build stage.
 
@@ -1093,14 +1009,11 @@ In VDSE. DDD feeding the specification.
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 2006
 VALUE AND CONTINUOUS DELIVERY · 2006 TO 2011
 Value as an engineering criterion
@@ -1150,20 +1063,15 @@ In VDSE. Value hypothesis and the pivot-or-persevere decision at the gate.
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 2014
 MEASUREMENT AND TRUST · 2014 TO 2018
 Delivery performance, measured
 DORA
-
-The annual research links delivery practices to organizational performance and consolidates the throughput and stability metrics.[45][18]
 
 In VDSE. Engineering performance dimension.
 
@@ -1181,22 +1089,17 @@ MEASUREMENT AND TRUST · 2014 TO 2018
 Data protection in Brazil
 Law No. 13,709/2018
 
-Brazil's LGPD, comparable to the EU GDPR, defines legal bases, data subject rights and impact reports for the processing of personal data.[23]
-
 In VDSE. Privacy by Design and RIPD by rigor level.
 
 **AI and agents 2021 to 2026**
 
 ### VDSE genealogy
 
-The genealogy records the contributions VDSE incorporates, from the origin of software engineering as a discipline, in 1968, to this version. Each milestone shows what it brought to the field and where it appears in the method. VDSE does not replace these practices: it organizes them around a common question, how to prove the value of what is built. Select a period to filter the timeline.
-
 POSITION IN VDSE
 Historical and conceptual basis of the method. It complements the Foundations and the References list.
 WHERE IT APPLIES
 When presenting VDSE to clients and teams and when training those who adopt it.
 WHY IT MATTERS
-It shows that every practice in the method has a verifiable origin and positions VDSE as the continuation of a tradition, not an isolated invention.
 2021
 AI AND AGENTS · 2021 TO 2026
 AI enters the editor
@@ -1238,16 +1141,12 @@ AI AND AGENTS · 2021 TO 2026
 Harness MEDIR
 Fernando “Teco” Sodré
 
-Published in August 2026, it organizes harness construction in the Map, Equip, Delegate, Inspect and Reinforce cycle, in the lineage of Shewhart, Deming and Toyota.[22]
-
 In VDSE. Reference cycle for agentic engineering and the document templates.
 
 Nov 2026
 AI AND AGENTS · 2021 TO 2026
 VDSE, version 1.3
 Fernando “Teco” Sodré · About Digital
-
-It integrates these legacies into a value-driven method: six stages with gates, continuous learning cycles, human and agentic engineering, proportionality to risk and the Abundance Paradox.
 
 In VDSE. This version.
 
@@ -1503,20 +1402,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
-
 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
 
 ### Application
 
-This Playbook turns VDSE into routines for development and quality teams. It starts from a common observation: in many organizations, the quality function only steps in once the code is ready, receives a package and looks for defects, at a point when what matters most can no longer be changed. In VDSE, quality takes part in every stage, in a movement known as shift-left: it helps measure the baseline in Discover, writes acceptance criteria with product in Specify and turns every escaped defect into an automated test in Learn.
-
 POSITION IN VDSE
-The operational document of VDSE. It unfolds the framework's process and practice layers into rituals, criteria, templates and references.
 WHERE IT APPLIES
 In product, development, quality, security and operations teams, in-house or outsourced, at any rigor level.
 WHY IT MATTERS
-It standardizes execution across teams, reduces dependence on tacit knowledge and makes the link between daily work and gate decisions auditable.
 WHO IT IS FOR
 
 Developers, quality analysts and engineers, tech leads, product managers and designers working on the same product.
@@ -1527,37 +1420,24 @@ In every initiative that goes through the VDSE cycle. Intensity follows the rigo
 
 HOW TO READ
 
-Start with the rituals and the stages. Use the catalog as a reference: each method has a description, when to use it and a link to the original source.
-
 ### Rituals and cadence
-
-Rituals are the recurring meetings that sustain the value creation cycle, each with a defined purpose, participants and output. The suggested frequencies are a starting point and should be adjusted to team size and rigor level. The gate review, however, must not be dropped: it is what distinguishes VDSE from an operation focused only on the volume of features delivered.
 
 POSITION IN VDSE
 The governance mechanism of the cycle. Each ritual prepares or executes a gate decision.
 WHERE IT APPLIES
 In the product team and among the leaders who sponsor the initiative, with a cadence proportional to the rigor level.
 WHY IT MATTERS
-It ensures that decisions happen at the right time and with the necessary evidence, instead of being postponed until the cost of change becomes high.
 RITUAL	SUGGESTED FREQUENCY	WHO TAKES PART	OUTPUT
-Customer conversations	Weekly	Product, design, one engineering representative	Interview synthesis and updated opportunity tree
 Spec refinement	Weekly	Product, engineering, quality	Specs with acceptance criteria ready for construction
 Planning	Every work cycle	Whole team	Commitment to outcomes, not just tasks
-Gate review	At the end of each stage	Product owner, tech lead, quality, sponsor	Gate record with decision: proceed, pivot or stop
-Quality and evals review	Weekly and before each release	Quality, engineering, data	Status of quality gates, open defects, eval results
-Indicator reading	Weekly, from moment zero	Product, data, engineering, quality	Indicators updated against the baseline, unit cost and revised hypotheses
 Retrospective	Every two weeks	Whole team	Up to three actions with an owner and a deadline
-Post-mortem	After every significant incident	Incident responders and the service owner	Blameless document with preventive actions[45]
 ### Criteria by stage
-
-This section defines the formal entry and exit criteria for each stage of the cycle. Each stage has a Definition of Ready, which sets the conditions to start the work, and a Definition of Done, which sets the conditions to submit it to the gate.[55] The flow shows the preparation, the development and quality responsibilities, the completion and the possible decisions at the gate. Select the stage.
 
 POSITION IN VDSE
 Operational detail of the value creation cycle described in the framework.
 WHERE IT APPLIES
 At each transition between stages, for product, engineering and quality, and in preparing gate reviews.
 WHY IT MATTERS
-It removes ambiguity about when to start and when to finish, reduces rework and makes gate decisions comparable across teams and initiatives.
 Navigate the cycle
 ENTRY · DoR
 - Problem validated
@@ -1589,20 +1469,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
-
 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
 
 ### Application
 
-This Playbook turns VDSE into routines for development and quality teams. It starts from a common observation: in many organizations, the quality function only steps in once the code is ready, receives a package and looks for defects, at a point when what matters most can no longer be changed. In VDSE, quality takes part in every stage, in a movement known as shift-left: it helps measure the baseline in Discover, writes acceptance criteria with product in Specify and turns every escaped defect into an automated test in Learn.
-
 POSITION IN VDSE
-The operational document of VDSE. It unfolds the framework's process and practice layers into rituals, criteria, templates and references.
 WHERE IT APPLIES
 In product, development, quality, security and operations teams, in-house or outsourced, at any rigor level.
 WHY IT MATTERS
-It standardizes execution across teams, reduces dependence on tacit knowledge and makes the link between daily work and gate decisions auditable.
 WHO IT IS FOR
 
 Developers, quality analysts and engineers, tech leads, product managers and designers working on the same product.
@@ -1613,37 +1487,24 @@ In every initiative that goes through the VDSE cycle. Intensity follows the rigo
 
 HOW TO READ
 
-Start with the rituals and the stages. Use the catalog as a reference: each method has a description, when to use it and a link to the original source.
-
 ### Rituals and cadence
-
-Rituals are the recurring meetings that sustain the value creation cycle, each with a defined purpose, participants and output. The suggested frequencies are a starting point and should be adjusted to team size and rigor level. The gate review, however, must not be dropped: it is what distinguishes VDSE from an operation focused only on the volume of features delivered.
 
 POSITION IN VDSE
 The governance mechanism of the cycle. Each ritual prepares or executes a gate decision.
 WHERE IT APPLIES
 In the product team and among the leaders who sponsor the initiative, with a cadence proportional to the rigor level.
 WHY IT MATTERS
-It ensures that decisions happen at the right time and with the necessary evidence, instead of being postponed until the cost of change becomes high.
 RITUAL	SUGGESTED FREQUENCY	WHO TAKES PART	OUTPUT
-Customer conversations	Weekly	Product, design, one engineering representative	Interview synthesis and updated opportunity tree
 Spec refinement	Weekly	Product, engineering, quality	Specs with acceptance criteria ready for construction
 Planning	Every work cycle	Whole team	Commitment to outcomes, not just tasks
-Gate review	At the end of each stage	Product owner, tech lead, quality, sponsor	Gate record with decision: proceed, pivot or stop
-Quality and evals review	Weekly and before each release	Quality, engineering, data	Status of quality gates, open defects, eval results
-Indicator reading	Weekly, from moment zero	Product, data, engineering, quality	Indicators updated against the baseline, unit cost and revised hypotheses
 Retrospective	Every two weeks	Whole team	Up to three actions with an owner and a deadline
-Post-mortem	After every significant incident	Incident responders and the service owner	Blameless document with preventive actions[45]
 ### Criteria by stage
-
-This section defines the formal entry and exit criteria for each stage of the cycle. Each stage has a Definition of Ready, which sets the conditions to start the work, and a Definition of Done, which sets the conditions to submit it to the gate.[55] The flow shows the preparation, the development and quality responsibilities, the completion and the possible decisions at the gate. Select the stage.
 
 POSITION IN VDSE
 Operational detail of the value creation cycle described in the framework.
 WHERE IT APPLIES
 At each transition between stages, for product, engineering and quality, and in preparing gate reviews.
 WHY IT MATTERS
-It removes ambiguity about when to start and when to finish, reduces rework and makes gate decisions comparable across teams and initiatives.
 Navigate the cycle
 ENTRY · DoR
 - Opportunity funded
@@ -1677,20 +1538,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
-
 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
 
 ### Application
 
-This Playbook turns VDSE into routines for development and quality teams. It starts from a common observation: in many organizations, the quality function only steps in once the code is ready, receives a package and looks for defects, at a point when what matters most can no longer be changed. In VDSE, quality takes part in every stage, in a movement known as shift-left: it helps measure the baseline in Discover, writes acceptance criteria with product in Specify and turns every escaped defect into an automated test in Learn.
-
 POSITION IN VDSE
-The operational document of VDSE. It unfolds the framework's process and practice layers into rituals, criteria, templates and references.
 WHERE IT APPLIES
 In product, development, quality, security and operations teams, in-house or outsourced, at any rigor level.
 WHY IT MATTERS
-It standardizes execution across teams, reduces dependence on tacit knowledge and makes the link between daily work and gate decisions auditable.
 WHO IT IS FOR
 
 Developers, quality analysts and engineers, tech leads, product managers and designers working on the same product.
@@ -1701,37 +1556,24 @@ In every initiative that goes through the VDSE cycle. Intensity follows the rigo
 
 HOW TO READ
 
-Start with the rituals and the stages. Use the catalog as a reference: each method has a description, when to use it and a link to the original source.
-
 ### Rituals and cadence
-
-Rituals are the recurring meetings that sustain the value creation cycle, each with a defined purpose, participants and output. The suggested frequencies are a starting point and should be adjusted to team size and rigor level. The gate review, however, must not be dropped: it is what distinguishes VDSE from an operation focused only on the volume of features delivered.
 
 POSITION IN VDSE
 The governance mechanism of the cycle. Each ritual prepares or executes a gate decision.
 WHERE IT APPLIES
 In the product team and among the leaders who sponsor the initiative, with a cadence proportional to the rigor level.
 WHY IT MATTERS
-It ensures that decisions happen at the right time and with the necessary evidence, instead of being postponed until the cost of change becomes high.
 RITUAL	SUGGESTED FREQUENCY	WHO TAKES PART	OUTPUT
-Customer conversations	Weekly	Product, design, one engineering representative	Interview synthesis and updated opportunity tree
 Spec refinement	Weekly	Product, engineering, quality	Specs with acceptance criteria ready for construction
 Planning	Every work cycle	Whole team	Commitment to outcomes, not just tasks
-Gate review	At the end of each stage	Product owner, tech lead, quality, sponsor	Gate record with decision: proceed, pivot or stop
-Quality and evals review	Weekly and before each release	Quality, engineering, data	Status of quality gates, open defects, eval results
-Indicator reading	Weekly, from moment zero	Product, data, engineering, quality	Indicators updated against the baseline, unit cost and revised hypotheses
 Retrospective	Every two weeks	Whole team	Up to three actions with an owner and a deadline
-Post-mortem	After every significant incident	Incident responders and the service owner	Blameless document with preventive actions[45]
 ### Criteria by stage
-
-This section defines the formal entry and exit criteria for each stage of the cycle. Each stage has a Definition of Ready, which sets the conditions to start the work, and a Definition of Done, which sets the conditions to submit it to the gate.[55] The flow shows the preparation, the development and quality responsibilities, the completion and the possible decisions at the gate. Select the stage.
 
 POSITION IN VDSE
 Operational detail of the value creation cycle described in the framework.
 WHERE IT APPLIES
 At each transition between stages, for product, engineering and quality, and in preparing gate reviews.
 WHY IT MATTERS
-It removes ambiguity about when to start and when to finish, reduces rework and makes gate decisions comparable across teams and initiatives.
 Navigate the cycle
 ENTRY · DoR
 - Spec approved
@@ -1765,20 +1607,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
-
 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
 
 ### Application
 
-This Playbook turns VDSE into routines for development and quality teams. It starts from a common observation: in many organizations, the quality function only steps in once the code is ready, receives a package and looks for defects, at a point when what matters most can no longer be changed. In VDSE, quality takes part in every stage, in a movement known as shift-left: it helps measure the baseline in Discover, writes acceptance criteria with product in Specify and turns every escaped defect into an automated test in Learn.
-
 POSITION IN VDSE
-The operational document of VDSE. It unfolds the framework's process and practice layers into rituals, criteria, templates and references.
 WHERE IT APPLIES
 In product, development, quality, security and operations teams, in-house or outsourced, at any rigor level.
 WHY IT MATTERS
-It standardizes execution across teams, reduces dependence on tacit knowledge and makes the link between daily work and gate decisions auditable.
 WHO IT IS FOR
 
 Developers, quality analysts and engineers, tech leads, product managers and designers working on the same product.
@@ -1789,37 +1625,24 @@ In every initiative that goes through the VDSE cycle. Intensity follows the rigo
 
 HOW TO READ
 
-Start with the rituals and the stages. Use the catalog as a reference: each method has a description, when to use it and a link to the original source.
-
 ### Rituals and cadence
-
-Rituals are the recurring meetings that sustain the value creation cycle, each with a defined purpose, participants and output. The suggested frequencies are a starting point and should be adjusted to team size and rigor level. The gate review, however, must not be dropped: it is what distinguishes VDSE from an operation focused only on the volume of features delivered.
 
 POSITION IN VDSE
 The governance mechanism of the cycle. Each ritual prepares or executes a gate decision.
 WHERE IT APPLIES
 In the product team and among the leaders who sponsor the initiative, with a cadence proportional to the rigor level.
 WHY IT MATTERS
-It ensures that decisions happen at the right time and with the necessary evidence, instead of being postponed until the cost of change becomes high.
 RITUAL	SUGGESTED FREQUENCY	WHO TAKES PART	OUTPUT
-Customer conversations	Weekly	Product, design, one engineering representative	Interview synthesis and updated opportunity tree
 Spec refinement	Weekly	Product, engineering, quality	Specs with acceptance criteria ready for construction
 Planning	Every work cycle	Whole team	Commitment to outcomes, not just tasks
-Gate review	At the end of each stage	Product owner, tech lead, quality, sponsor	Gate record with decision: proceed, pivot or stop
-Quality and evals review	Weekly and before each release	Quality, engineering, data	Status of quality gates, open defects, eval results
-Indicator reading	Weekly, from moment zero	Product, data, engineering, quality	Indicators updated against the baseline, unit cost and revised hypotheses
 Retrospective	Every two weeks	Whole team	Up to three actions with an owner and a deadline
-Post-mortem	After every significant incident	Incident responders and the service owner	Blameless document with preventive actions[45]
 ### Criteria by stage
-
-This section defines the formal entry and exit criteria for each stage of the cycle. Each stage has a Definition of Ready, which sets the conditions to start the work, and a Definition of Done, which sets the conditions to submit it to the gate.[55] The flow shows the preparation, the development and quality responsibilities, the completion and the possible decisions at the gate. Select the stage.
 
 POSITION IN VDSE
 Operational detail of the value creation cycle described in the framework.
 WHERE IT APPLIES
 At each transition between stages, for product, engineering and quality, and in preparing gate reviews.
 WHY IT MATTERS
-It removes ambiguity about when to start and when to finish, reduces rework and makes gate decisions comparable across teams and initiatives.
 Navigate the cycle
 ENTRY · DoR
 - Build approved in staging
@@ -1853,20 +1676,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
-
 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
 
 ### Application
 
-This Playbook turns VDSE into routines for development and quality teams. It starts from a common observation: in many organizations, the quality function only steps in once the code is ready, receives a package and looks for defects, at a point when what matters most can no longer be changed. In VDSE, quality takes part in every stage, in a movement known as shift-left: it helps measure the baseline in Discover, writes acceptance criteria with product in Specify and turns every escaped defect into an automated test in Learn.
-
 POSITION IN VDSE
-The operational document of VDSE. It unfolds the framework's process and practice layers into rituals, criteria, templates and references.
 WHERE IT APPLIES
 In product, development, quality, security and operations teams, in-house or outsourced, at any rigor level.
 WHY IT MATTERS
-It standardizes execution across teams, reduces dependence on tacit knowledge and makes the link between daily work and gate decisions auditable.
 WHO IT IS FOR
 
 Developers, quality analysts and engineers, tech leads, product managers and designers working on the same product.
@@ -1877,37 +1694,24 @@ In every initiative that goes through the VDSE cycle. Intensity follows the rigo
 
 HOW TO READ
 
-Start with the rituals and the stages. Use the catalog as a reference: each method has a description, when to use it and a link to the original source.
-
 ### Rituals and cadence
-
-Rituals are the recurring meetings that sustain the value creation cycle, each with a defined purpose, participants and output. The suggested frequencies are a starting point and should be adjusted to team size and rigor level. The gate review, however, must not be dropped: it is what distinguishes VDSE from an operation focused only on the volume of features delivered.
 
 POSITION IN VDSE
 The governance mechanism of the cycle. Each ritual prepares or executes a gate decision.
 WHERE IT APPLIES
 In the product team and among the leaders who sponsor the initiative, with a cadence proportional to the rigor level.
 WHY IT MATTERS
-It ensures that decisions happen at the right time and with the necessary evidence, instead of being postponed until the cost of change becomes high.
 RITUAL	SUGGESTED FREQUENCY	WHO TAKES PART	OUTPUT
-Customer conversations	Weekly	Product, design, one engineering representative	Interview synthesis and updated opportunity tree
 Spec refinement	Weekly	Product, engineering, quality	Specs with acceptance criteria ready for construction
 Planning	Every work cycle	Whole team	Commitment to outcomes, not just tasks
-Gate review	At the end of each stage	Product owner, tech lead, quality, sponsor	Gate record with decision: proceed, pivot or stop
-Quality and evals review	Weekly and before each release	Quality, engineering, data	Status of quality gates, open defects, eval results
-Indicator reading	Weekly, from moment zero	Product, data, engineering, quality	Indicators updated against the baseline, unit cost and revised hypotheses
 Retrospective	Every two weeks	Whole team	Up to three actions with an owner and a deadline
-Post-mortem	After every significant incident	Incident responders and the service owner	Blameless document with preventive actions[45]
 ### Criteria by stage
-
-This section defines the formal entry and exit criteria for each stage of the cycle. Each stage has a Definition of Ready, which sets the conditions to start the work, and a Definition of Done, which sets the conditions to submit it to the gate.[55] The flow shows the preparation, the development and quality responsibilities, the completion and the possible decisions at the gate. Select the stage.
 
 POSITION IN VDSE
 Operational detail of the value creation cycle described in the framework.
 WHERE IT APPLIES
 At each transition between stages, for product, engineering and quality, and in preparing gate reviews.
 WHY IT MATTERS
-It removes ambiguity about when to start and when to finish, reduces rework and makes gate decisions comparable across teams and initiatives.
 Navigate the cycle
 ENTRY · DoR
 - Observation period set in Define already completed
@@ -2123,14 +1927,10 @@ View in the catalog
 
 ### Document templates
 
-This section brings together the templates for the documents that record the decisions and evidence of each stage. They are deliberately concise, because a document nobody reads produces no evidence. Fields in square brackets must be filled in by the responsible team. For each template, the section indicates when to use it, who fills it in, real application examples, a prompt for drafting it with AI support, the VDSE skill and the MEDIR harness for use with agents.
-
 POSITION IN VDSE
 Artifacts required by each stage's Definitions of Ready and of Done and consulted in gate reviews.
 WHERE IT APPLIES
-In every initiative, with a level of detail proportional to the rigor level; they can be copied and adapted to the team's repository.
 WHY IT MATTERS
-They standardize how decisions are recorded, preserve the product's memory and give consistent context to new team members and to AI agents.
 Gate record
 
 Formalizes the decision made at the end of a stage: the evidence presented, the open risks and the choice between proceeding, pivoting or stopping. It is the main governance instrument of VDSE and the memory that makes it possible to audit why an initiative continued or stopped.
@@ -2187,8 +1987,6 @@ Next review: Dec 2, 2026
 
 HOW TO APPLY IT IN A PROMPT
 
-Paste the prompt into Claude or another assistant, attach the inputs indicated in square brackets and paste the template at the end. The prompt enforces the VDSE rules: do not invent data, mark gaps as [to be measured] and classify each indicator as quantitative or qualitative, observed or inferred. Always review the result: the agent drafts, the decision remains human.
-
 ```
 You are the VDSE governance secretary. From the minutes or transcript of the gate review [file] and the artifacts cited [links], fill in the Gate record below.
 
@@ -2205,11 +2003,7 @@ Template:
 VDSE SKILL
 vdse-document-templates
 
-A Claude skill that applies the VDSE rules when filling in the six templates in this section. Save the SKILL.md file in the Claude or Claude Code skills folder and ask, for example: fill in the value hypothesis using these interviews and this spreadsheet.
-
 MEDIR HARNESS
-
-To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
 
 Open the repository ↗
 View in the catalog
@@ -2218,14 +2012,10 @@ View in the catalog
 
 ### Document templates
 
-This section brings together the templates for the documents that record the decisions and evidence of each stage. They are deliberately concise, because a document nobody reads produces no evidence. Fields in square brackets must be filled in by the responsible team. For each template, the section indicates when to use it, who fills it in, real application examples, a prompt for drafting it with AI support, the VDSE skill and the MEDIR harness for use with agents.
-
 POSITION IN VDSE
 Artifacts required by each stage's Definitions of Ready and of Done and consulted in gate reviews.
 WHERE IT APPLIES
-In every initiative, with a level of detail proportional to the rigor level; they can be copied and adapted to the team's repository.
 WHY IT MATTERS
-They standardize how decisions are recorded, preserve the product's memory and give consistent context to new team members and to AI agents.
 Spec
 
 Describes the expected behavior of a feature with executable acceptance criteria in Gherkin, the quality attributes, the handling of personal data and, when AI is involved, the evals with a release threshold. In VDSE, the spec drives implementation and is the main context given to coding agents.
@@ -2298,8 +2088,6 @@ ADRs and dependencies: ADR-014 (message queue); WhatsApp Business provider
 
 HOW TO APPLY IT IN A PROMPT
 
-Paste the prompt into Claude or another assistant, attach the inputs indicated in square brackets and paste the template at the end. The prompt enforces the VDSE rules: do not invent data, mark gaps as [to be measured] and classify each indicator as quantitative or qualitative, observed or inferred. Always review the result: the agent drafts, the decision remains human.
-
 ```
 You are a specification engineer in VDSE. From the value hypothesis [paste], the Define gate record [paste] and the refinement session notes [file], write the Spec below.
 
@@ -2317,11 +2105,7 @@ Template:
 VDSE SKILL
 vdse-document-templates
 
-A Claude skill that applies the VDSE rules when filling in the six templates in this section. Save the SKILL.md file in the Claude or Claude Code skills folder and ask, for example: fill in the value hypothesis using these interviews and this spreadsheet.
-
 MEDIR HARNESS
-
-To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
 
 Open the repository ↗
 View in the catalog
@@ -2330,14 +2114,10 @@ View in the catalog
 
 ### Document templates
 
-This section brings together the templates for the documents that record the decisions and evidence of each stage. They are deliberately concise, because a document nobody reads produces no evidence. Fields in square brackets must be filled in by the responsible team. For each template, the section indicates when to use it, who fills it in, real application examples, a prompt for drafting it with AI support, the VDSE skill and the MEDIR harness for use with agents.
-
 POSITION IN VDSE
 Artifacts required by each stage's Definitions of Ready and of Done and consulted in gate reviews.
 WHERE IT APPLIES
-In every initiative, with a level of detail proportional to the rigor level; they can be copied and adapted to the team's repository.
 WHY IT MATTERS
-They standardize how decisions are recorded, preserve the product's memory and give consistent context to new team members and to AI agents.
 ADR
 
 Records a significant architecture decision, the context that motivated it, the alternatives considered and the consequences accepted. The set of ADRs forms the product's technical memory and is valuable context for new team members and for agents that change the code.
@@ -2394,8 +2174,6 @@ Alternatives considered:
 
 HOW TO APPLY IT IN A PROMPT
 
-Paste the prompt into Claude or another assistant, attach the inputs indicated in square brackets and paste the template at the end. The prompt enforces the VDSE rules: do not invent data, mark gaps as [to be measured] and classify each indicator as quantitative or qualitative, observed or inferred. Always review the result: the agent drafts, the decision remains human.
-
 ```
 You are a software architect in VDSE. Based on the technical discussion [thread or minutes], the non-functional requirements in the spec [paste] and the existing ADRs [list], write an ADR using the template below.
 
@@ -2413,11 +2191,7 @@ Template:
 VDSE SKILL
 vdse-document-templates
 
-A Claude skill that applies the VDSE rules when filling in the six templates in this section. Save the SKILL.md file in the Claude or Claude Code skills folder and ask, for example: fill in the value hypothesis using these interviews and this spreadsheet.
-
 MEDIR HARNESS
-
-To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
 
 Open the repository ↗
 View in the catalog
@@ -2426,14 +2200,10 @@ View in the catalog
 
 ### Document templates
 
-This section brings together the templates for the documents that record the decisions and evidence of each stage. They are deliberately concise, because a document nobody reads produces no evidence. Fields in square brackets must be filled in by the responsible team. For each template, the section indicates when to use it, who fills it in, real application examples, a prompt for drafting it with AI support, the VDSE skill and the MEDIR harness for use with agents.
-
 POSITION IN VDSE
 Artifacts required by each stage's Definitions of Ready and of Done and consulted in gate reviews.
 WHERE IT APPLIES
-In every initiative, with a level of detail proportional to the rigor level; they can be copied and adapted to the team's repository.
 WHY IT MATTERS
-They standardize how decisions are recorded, preserve the product's memory and give consistent context to new team members and to AI agents.
 Eval case
 
 Defines a repeatable test for AI behavior: the input, the expected result, who evaluates it and the objective success criterion. The set of cases forms the feature's eval, and its release threshold decides whether a version, or a model change, can go to production.
@@ -2476,8 +2246,6 @@ Origin: real failure (incident INC-2291, classified as P3 by the agent)
 
 HOW TO APPLY IT IN A PROMPT
 
-Paste the prompt into Claude or another assistant, attach the inputs indicated in square brackets and paste the template at the end. The prompt enforces the VDSE rules: do not invent data, mark gaps as [to be measured] and classify each indicator as quantitative or qualitative, observed or inferred. Always review the result: the agent drafts, the decision remains human.
-
 ```
 You are an evaluation engineer in VDSE. From the spec [paste], the failing traces [attachments] and the risk list [paste], propose eval cases using the template below.
 
@@ -2495,11 +2263,7 @@ Template:
 VDSE SKILL
 vdse-document-templates
 
-A Claude skill that applies the VDSE rules when filling in the six templates in this section. Save the SKILL.md file in the Claude or Claude Code skills folder and ask, for example: fill in the value hypothesis using these interviews and this spreadsheet.
-
 MEDIR HARNESS
-
-To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
 
 Open the repository ↗
 View in the catalog
@@ -2508,14 +2272,10 @@ View in the catalog
 
 ### Document templates
 
-This section brings together the templates for the documents that record the decisions and evidence of each stage. They are deliberately concise, because a document nobody reads produces no evidence. Fields in square brackets must be filled in by the responsible team. For each template, the section indicates when to use it, who fills it in, real application examples, a prompt for drafting it with AI support, the VDSE skill and the MEDIR harness for use with agents.
-
 POSITION IN VDSE
 Artifacts required by each stage's Definitions of Ready and of Done and consulted in gate reviews.
 WHERE IT APPLIES
-In every initiative, with a level of detail proportional to the rigor level; they can be copied and adapted to the team's repository.
 WHY IT MATTERS
-They standardize how decisions are recorded, preserve the product's memory and give consistent context to new team members and to AI agents.
 Post-mortem
 
 Analyzes an incident without blaming people: what happened, what the impact was, why the system allowed the failure and which actions prevent it from happening again. In VDSE, each post-mortem feeds the continuous learning cycles and generates new regression tests and eval cases.
@@ -2571,8 +2331,6 @@ Action review on: Dec 10, 2026
 
 HOW TO APPLY IT IN A PROMPT
 
-Paste the prompt into Claude or another assistant, attach the inputs indicated in square brackets and paste the template at the end. The prompt enforces the VDSE rules: do not invent data, mark gaps as [to be measured] and classify each indicator as quantitative or qualitative, observed or inferred. Always review the result: the agent drafts, the decision remains human.
-
 ```
 You are the VDSE post-mortem facilitator. From the logs and traces [attachments], the incident channel timeline [export] and the impact metrics [dashboard], write the Post-mortem below.
 
@@ -2590,11 +2348,7 @@ Template:
 VDSE SKILL
 vdse-document-templates
 
-A Claude skill that applies the VDSE rules when filling in the six templates in this section. Save the SKILL.md file in the Claude or Claude Code skills folder and ask, for example: fill in the value hypothesis using these interviews and this spreadsheet.
-
 MEDIR HARNESS
-
-To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
 
 Open the repository ↗
 View in the catalog
@@ -3894,8 +3648,6 @@ Green Software [29]
 
 ### Maturity levels
 
-This section describes what each level requires in each of the twelve dimensions. Each card presents the documents and practices required at that step and the standards and references that come into force. References in a dark tone are already required at the selected level; light ones apply at higher levels. Full descriptions are in the Playbook references. Each level assumes full compliance with the previous ones. Select a level.
-
 POSITION IN VDSE
 Horizontal reading of the scale: all dimensions at the same level.
 WHERE IT APPLIES
@@ -4041,8 +3793,6 @@ Green Software [29]
 **LEVEL 3 Selected Defined Organizational standard**
 
 ### Maturity levels
-
-This section describes what each level requires in each of the twelve dimensions. Each card presents the documents and practices required at that step and the standards and references that come into force. References in a dark tone are already required at the selected level; light ones apply at higher levels. Full descriptions are in the Playbook references. Each level assumes full compliance with the previous ones. Select a level.
 
 POSITION IN VDSE
 Horizontal reading of the scale: all dimensions at the same level.
@@ -4190,8 +3940,6 @@ Green Software [29]
 
 ### Maturity levels
 
-This section describes what each level requires in each of the twelve dimensions. Each card presents the documents and practices required at that step and the standards and references that come into force. References in a dark tone are already required at the selected level; light ones apply at higher levels. Full descriptions are in the Playbook references. Each level assumes full compliance with the previous ones. Select a level.
-
 POSITION IN VDSE
 Horizontal reading of the scale: all dimensions at the same level.
 WHERE IT APPLIES
@@ -4337,8 +4085,6 @@ Green Software [29]
 **LEVEL 5 Optimized Improvement by evidence**
 
 ### Maturity levels
-
-This section describes what each level requires in each of the twelve dimensions. Each card presents the documents and practices required at that step and the standards and references that come into force. References in a dark tone are already required at the selected level; light ones apply at higher levels. Full descriptions are in the Playbook references. Each level assumes full compliance with the previous ones. Select a level.
 
 POSITION IN VDSE
 Horizontal reading of the scale: all dimensions at the same level.
@@ -4508,7 +4254,6 @@ New at this level:
 Definition of Done [4]
 3
 LEVEL 3 · DEFINED
-Product Brief and value hypothesis per initiative. Acceptance criteria in Gherkin. Standardized DoR and DoD. Gate records.
 New at this level:
 Gherkin [3]
 4
@@ -4516,7 +4261,6 @@ LEVEL 4 · MEASURED
 OKRs tied to the baseline. Traceability from spec to test and to metric. Acceptance criteria executed in the pipeline.
 5
 LEVEL 5 · OPTIMIZED
-Executable specs that guide humans and agents. Continuous experiments with recorded decisions. Portfolio managed by evidence.
 
 **02 · DIMENSION Architecture and documentation How structural decisions are made, recorded and kept readable for people and agents.**
 
@@ -4569,7 +4313,6 @@ LEVEL 4 · MEASURED
 Tokens shared between design and code. Visual regression tests. HEART metrics per journey.
 5
 LEVEL 5 · OPTIMIZED
-A design system managed as a product, with versioning, contribution and measured adoption. Components ready for use by agents.
 
 **04 · DIMENSION Quality and automated testing How software behavior is verified, from manual checking to the automated suite and evals.**
 
@@ -4586,7 +4329,6 @@ New at this level:
 Code review guide [49]
 3
 LEVEL 3 · DEFINED
-Test pyramid. Automated acceptance, integration and contract tests. Static code analysis in the pipeline. Load tests before critical releases. Automated accessibility checks. Quality gates in the pipeline.
 New at this level:
 Test pyramid [11]
 ISO/IEC/IEEE 29119 [51]
@@ -4595,13 +4337,11 @@ JMeter (example) [53]
 axe-core [54]
 4
 LEVEL 4 · MEASURED
-Stress, spike and soak tests with defined targets. Mutation testing in critical modules. Code quality measures according to ISO/IEC 5055. Flaky test control. Rework rate tracked.
 New at this level:
 ISO/IEC 5055 [48]
 Mutation testing [50]
 5
 LEVEL 5 · OPTIMIZED
-Tests and evals maintained with agent support, under review. Testing in production with feature flags. Every escaped defect becomes a test.
 
 **05 · DIMENSION Information security How threats are identified, prevented and tested throughout the cycle and the supply chain.**
 
@@ -4618,7 +4358,6 @@ New at this level:
 CIS Controls [42]
 3
 LEVEL 3 · DEFINED
-Threat model in rigor 2 and 3 initiatives. SAST with rules covering the CWE Top 25. Automated DAST in staging. OWASP ASVS level 1 requirements. Selected ISO/IEC 27002 controls. Deadlines for fixing vulnerabilities.
 New at this level:
 ISO/IEC 27002 [41]
 CWE Top 25 [43]
@@ -4626,7 +4365,6 @@ OWASP ASVS [12]
 ZAP (DAST) [46]
 4
 LEVEL 4 · MEASURED
-Periodic pentest, preferably by third parties, following the OWASP WSTG or NIST SP 800-115. OWASP ASVS level 2 in critical systems. SBOM per release and Scorecard on dependencies. Security risks managed under ISO/IEC 27005. OWASP SAMM self-assessment.
 New at this level:
 OWASP WSTG [44]
 NIST SP 800-115 [45]
@@ -4661,12 +4399,10 @@ New at this level:
 RIPD [18]
 4
 LEVEL 4 · MEASURED
-Automated minimization and retention. Consent records. Tested incident response. Privacy management structured under ISO/IEC 27701.
 New at this level:
 ISO/IEC 27701 [40]
 5
 LEVEL 5 · OPTIMIZED
-Privacy verified in the pipeline: data classification and blocking of personal data in logs and in agent context. Continuous auditing.
 
 **07 · DIMENSION Environments and hosting How development, staging and production environments are created, separated and maintained.**
 
@@ -4686,12 +4422,10 @@ New at this level:
 Twelve-Factor [19]
 4
 LEVEL 4 · MEASURED
-Ephemeral environments per pull request. Parity between staging and production. Tested backups with defined RPO and RTO. Continuity plan aligned with ISO 22301 for critical services.
 New at this level:
 ISO 22301 [38]
 5
 LEVEL 5 · OPTIMIZED
-Internal self-service platform. Redundancy across zones or regions according to criticality. Isolated sandbox for agents.
 
 **08 · DIMENSION Integration, delivery and release How code moves from integration to production safely, frequently and reversibly.**
 
@@ -4714,7 +4448,6 @@ Trunk-based [20]
 Continuous Delivery [21]
 4
 LEVEL 4 · MEASURED
-Frequent deployments with feature flags and canary releases. DORA metrics tracked. Deployment without maintenance windows.
 New at this level:
 Feature flags [31]
 DORA [22]
@@ -4735,7 +4468,6 @@ LEVEL 2 · MANAGED
 Centralized logs. Uptime monitoring. On-call contact defined.
 3
 LEVEL 3 · DEFINED
-Metrics, logs and traces with OpenTelemetry. Four golden signals on services and the RED and USE methods. Runbooks. SLOs on critical services. Incident management.
 New at this level:
 OpenTelemetry [23]
 Golden signals [55]
@@ -4749,7 +4481,6 @@ New at this level:
 Post-mortem [25]
 5
 LEVEL 5 · OPTIMIZED
-Assisted detection and remediation. Chaos engineering experiments. Agent observability: decisions, tools and cost traced.
 New at this level:
 Chaos engineering [58]
 
@@ -4769,7 +4500,6 @@ LEVEL 3 · DEFINED
 Baseline per initiative. Instrumentation plan in the spec. Data dictionary.
 4
 LEVEL 4 · MEASURED
-Value, user, engineering and trust dashboards. Unit operating cost per transaction, time or tokens. Data quality monitored. Experiments with statistical rigor.
 New at this level:
 HEART [26]
 5
@@ -4789,19 +4519,16 @@ LEVEL 2 · MANAGED
 AI usage policy. Approved tools. No sensitive data in external tools.
 3
 LEVEL 3 · DEFINED
-Repository context for agents. Defined permissions. Mandatory human review. Evals in AI products, with an open framework such as Inspect. OWASP Top 10 for LLM risks addressed. Harness chosen using the Playbook criteria.
 New at this level:
 OWASP Top 10 for LLM [16]
 Inspect (evals) [59]
 4
 LEVEL 4 · MEASURED
-Harness with sensors and limits. Agentic metrics: success, cost, interventions. AI risks assessed using the NIST AI RMF and ISO/IEC 23894.
 New at this level:
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 5
 LEVEL 5 · OPTIMIZED
-A governed portfolio of agents. Regression evals at every model change. Auditing of automated decisions. AI management system aligned with ISO/IEC 42001.
 New at this level:
 ISO/IEC 42001 [37]
 
@@ -4823,7 +4550,6 @@ New at this level:
 ISO 31000 [34]
 4
 LEVEL 4 · MEASURED
-FinOps with targets per product. Cybersecurity program mapped to NIST CSF 2.0. Carbon intensity measured. Periodic portfolio review.
 New at this level:
 NIST CSF 2.0 [39]
 FinOps [28]

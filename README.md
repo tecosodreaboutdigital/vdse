@@ -4,19 +4,20 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 
 **No ar:** [vdse.aboutdigital.com.br](https://vdse.aboutdigital.com.br) · em português, [English](https://vdse.aboutdigital.com.br/en/) e [español](https://vdse.aboutdigital.com.br/es/).
 
-© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026. Mais textos do autor no [Substack](https://tecofernandosodre.substack.com).
+© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026 (português; inglês e espanhol na 1.3). Mais textos do autor no [Substack](https://tecofernandosodre.substack.com).
 
 > **EN.** VDSE is a method to conceive, develop and prove the value of software-based digital products and services. This repository holds the published site in Portuguese, English and Spanish. Read it at [vdse.aboutdigital.com.br/en/](https://vdse.aboutdigital.com.br/en/).
 >
 > **ES.** VDSE es un método para concebir, desarrollar y comprobar el valor de productos y servicios digitales basados en software. Este repositorio contiene el sitio publicado en portugués, inglés y español. Léalo en [vdse.aboutdigital.com.br/es/](https://vdse.aboutdigital.com.br/es/).
 
-## As três partes
+## As quatro partes
 
 | Página | Português | English | Español |
 |---|---|---|---|
 | Framework (página principal) | [/](https://vdse.aboutdigital.com.br/) | [/en/](https://vdse.aboutdigital.com.br/en/) | [/es/](https://vdse.aboutdigital.com.br/es/) |
 | Playbook para equipes de desenvolvimento e qualidade | [playbook](https://vdse.aboutdigital.com.br/playbook.html) | [playbook](https://vdse.aboutdigital.com.br/en/playbook.html) | [playbook](https://vdse.aboutdigital.com.br/es/playbook.html) |
 | Escala de maturidade em engenharia de software | [maturidade](https://vdse.aboutdigital.com.br/maturidade.html) | [maturity](https://vdse.aboutdigital.com.br/en/maturidade.html) | [madurez](https://vdse.aboutdigital.com.br/es/maturidade.html) |
+| Procedimentos (POPs) e modelos para auditoria, desde a versão 1.4 | [procedimentos](https://vdse.aboutdigital.com.br/procedimentos.html) | em tradução | en traducción |
 
 ## Estrutura do repositório
 
@@ -25,15 +26,18 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 │   ├── index.html             Framework, em português
 │   ├── playbook.html          Playbook para equipes
 │   ├── maturidade.html        Escala de maturidade
+│   ├── procedimentos.html     Procedimentos (POPs), só em português por enquanto
 │   ├── en/                    as mesmas três páginas em inglês (EUA)
 │   ├── es/                    as mesmas três páginas em espanhol neutro da América Latina
 │   ├── 404.html               página de erro nos três idiomas
 │   ├── og-vdse.jpg            imagem de compartilhamento, a mesma para todas as páginas
 │   ├── robots.txt             libera buscadores e robôs de IA e aponta o sitemap
-│   ├── sitemap.xml            as nove páginas, com as alternativas de idioma
+│   ├── sitemap.xml            as dez páginas, com as alternativas de idioma
 │   ├── llms.txt               resumo e índice para modelos de linguagem (llmstxt.org)
 │   └── llms-full.txt          texto integral renderizado (também em en/ e es/)
 ├── fonte-claude-design/       fontes editáveis no Claude Design, em português (não publicadas)
+├── procedimentos/templates/   modelos dos Procedimentos em Markdown (CC BY 4.0)
+├── .github/                   modelo de pull request dos Procedimentos (CC BY 4.0)
 ├── tools/                     scripts que geram os metadados e os arquivos de descoberta
 │   └── og/                    fonte da imagem de compartilhamento
 ├── netlify.toml               configuração do Netlify (publica a pasta site/, sem build)
@@ -45,7 +49,7 @@ Engenharia de produtos e serviços digitais orientada a valor: um método para c
 - Cada página HTML é autocontida: estilos, scripts, logotipos e o índice de busca estão embutidos no próprio arquivo. O JavaScript monta parte do conteúdo no navegador.
 - A única dependência externa é o Google Fonts (Inter e Source Serif 4). Sem conexão, o navegador usa Arial e Georgia.
 - Não há etapa de build, framework, banco de dados nem coleta de dados. A autoavaliação da maturidade roda apenas no navegador e nada é enviado.
-- Os links entre as três partes são relativos (`index.html`, `playbook.html`, `maturidade.html`). Os links de idioma (o seletor PT · EN · ES e as tags `hreflang`) usam endereço completo, como pedem os buscadores, e preservam a seção aberta.
+- Os links entre as partes são relativos (`index.html`, `playbook.html`, `maturidade.html`, `procedimentos.html`). Os links de idioma (o seletor PT · EN · ES e as tags `hreflang`) usam endereço completo, como pedem os buscadores, e preservam a seção aberta.
 - Cada página declara `lang` e `hreflang` próprios, e o glossário, as dicas de leitura e a busca são próprios de cada idioma.
 - Menu superior: Glossário e Fontes ficam num submenu, no botão com ícone de livro ao lado do seletor de idioma. Ele abre ao passar o mouse no computador e ao tocar no celular. O submenu é aplicado por `tools/menu_referencias.py` depois da exportação do Claude Design.
 - Recursos interativos: busca global (botão Buscar, tecla `/` ou `Ctrl+K`), glossário com definição ao passar o mouse e link de volta, jornada animada da demanda com reprodução automática, ampulheta das disciplinas agênticas, filtros de normas e referências, degraus e linha do tempo da maturidade.
@@ -58,6 +62,7 @@ O site é público e aberto a buscadores e a modelos de linguagem.
 - **`<head>` de cada página:** `canonical`, `hreflang`, `og:url`, `og:locale:alternate`, `og:image` com texto alternativo por idioma, `twitter:card` de imagem grande e dados estruturados (JSON-LD `WebPage` com autor e editora).
 - **`robots.txt`:** libera todos os robôs, inclusive os de busca e de IA (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended e outros).
 - **`llms.txt` e `llms-full.txt`:** como parte do conteúdo é montada no navegador e a maioria dos robôs de IA não executa JavaScript, o `llms-full.txt` de cada idioma traz o texto integral já renderizado, com todas as abas expandidas.
+- **Partes só em português:** os Procedimentos ainda não têm tradução. Nos scripts, a lista `SO_PT` traz essas páginas, que recebem só `hreflang` `pt-BR` e `x-default`; a versão em vigor por idioma fica em `VERSAO`, em `tools/enderecos_completos.py`.
 - **Imagem de compartilhamento:** `site/og-vdse.jpg` (1200x630, JPEG progressivo), com texto que vale nos três idiomas. A fonte é `tools/og/og-vdse.html`: abra no navegador em 1200x630, capture a tela e salve como JPEG progressivo com o mesmo nome.
 
 **Ao mudar o conteúdo das páginas**, regenere os arquivos derivados (exige Python e Playwright):
@@ -84,6 +89,10 @@ npx netlify-cli deploy --dir=site --prod     # produção
 
 Os arquivos `.dc.html` são as fontes editáveis do projeto no Claude Design, na versão em português, que é a matriz das versões em inglês e espanhol. Eles dependem do ambiente do Claude Design (por exemplo, os logotipos referenciados em `/_blob/`) e não funcionam publicados diretamente. Servem como cópia de segurança e para futuras edições; o site publicado é sempre o conteúdo de `site/`.
 
+Os ajustes da revisão da versão 1.4 (os itens ◇ como recomendação, a versão 1.4 em português e duas frases reescritas) foram aplicados ao site e a estas fontes por `tools/ajustes_1_4.py`. Ao levar as fontes de volta ao Claude Design, use as desta pasta. Se uma exportação antiga voltar a trazer o texto anterior, rode o script de novo.
+
 ## Direitos autorais
 
-O código está aberto para leitura e referência, mas o repositório não tem licença de uso livre. Textos, método, imagens e código são © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, com todos os direitos reservados, como dizem as próprias páginas. Para citar o VDSE, use o nome e o link de [vdse.aboutdigital.com.br](https://vdse.aboutdigital.com.br). Para outros usos, fale com o autor pelo contato indicado nas páginas.
+**Modelos dos Procedimentos:** os arquivos de `procedimentos/templates/` e `.github/pull_request_template.md`, que também aparecem na seção Modelos da página dos Procedimentos, são licenciados sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Podem ser copiados e adaptados, inclusive para uso comercial, com crédito ao autor, link para a licença e indicação das alterações.
+
+**Todo o resto:** o código está aberto para leitura e referência, sem licença de uso livre. Textos, método, imagens e código são © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios, com todos os direitos reservados, como dizem as próprias páginas. Para citar o VDSE, use o nome e o link de [vdse.aboutdigital.com.br](https://vdse.aboutdigital.com.br). Para outros usos, fale com o autor pelo contato indicado nas páginas.

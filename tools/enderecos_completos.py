@@ -5,6 +5,8 @@ import sys, os, re, json, posixpath, html
 BASE = 'https://vdse.aboutdigital.com.br'
 root = sys.argv[1]
 PAGES = ['index.html','playbook.html','maturidade.html']
+SO_PT = ['procedimentos.html']  # partes que ainda existem só em português
+VERSAO = {'': '1.4', 'en/': '1.3', 'es/': '1.3'}
 ALT = {'': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: duas curvas que se cruzam sobre fundo escuro.',
        'en/': 'VDSE · Value-Driven Software Engineering, by Fernando “Teco” Sodré · About Digital: two crossing curves on a dark background.',
        'es/': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: dos curvas que se cruzan sobre fondo oscuro.'}
@@ -14,7 +16,7 @@ def url(rel):  # rel: caminho a partir da raiz do site
     if rel.endswith('index.html'): rel = rel[:-len('index.html')]
     return BASE + '/' + rel
 for d,(lang,loc) in DIRS.items():
-    for p in PAGES:
+    for p in PAGES + (SO_PT if d == '' else []):
         path = os.path.join(root, d, p)
         s = open(path, encoding='utf-8', newline='').read()
         def absol(m):
@@ -24,7 +26,7 @@ for d,(lang,loc) in DIRS.items():
         n0 = s
         s = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)(")', absol, s)
         s = re.sub(r'(<a class="lswl" href=")([^"#]+)(")', absol, s)
-        assert s.count(BASE) - n0.count(BASE) in (0, 7), (path, s.count(BASE) - n0.count(BASE))
+        assert not re.search(r'(hreflang="[^"]+" href="(?!http)|class="lswl" href="(?!http))', s), path
         me = url(d + p)
         title = html.unescape(re.search(r'<title>([^<]*)</title>', s).group(1))
         desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', s).group(1))
@@ -35,9 +37,9 @@ for d,(lang,loc) in DIRS.items():
                         "sameAs":["https://tecofernandosodre.substack.com"]},
               "publisher":{"@type":"Organization","name":"About Digital Inovação em Negócios"},
               "copyrightYear":2026,"copyrightHolder":{"@type":"Person","name":"Fernando “Teco” Sodré"},
-              "version":"1.3"}
+              "version":VERSAO[d]}
         
-        others = [l for dd,(_,l) in DIRS.items() if dd != d]
+        others = [] if p in SO_PT else [l for dd,(_,l) in DIRS.items() if dd != d]
         bloco = ('<!-- endereco canonico e dados estruturados (publicacao em vdse.aboutdigital.com.br) -->\n'
                  f'<link rel="canonical" href="{me}">\n<meta property="og:url" content="{me}">\n'
                  + ''.join(f'<meta property="og:locale:alternate" content="{l}">\n' for l in others)
@@ -46,6 +48,7 @@ for d,(lang,loc) in DIRS.items():
         if 'rel="canonical"' not in s:
             ultimo = [m.end() for m in re.finditer(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n', s)][-1]
             s = s[:ultimo] + bloco + s[ultimo:]
+        s = re.sub(r'("version": ")[0-9.]+(")', lambda m: m.group(1) + VERSAO[d] + m.group(2), s)  # versão em vigor
         if 'property="og:image"' not in s:
             img = ('<meta name="twitter:card" content="summary_large_image">\n'
                    f'<meta property="og:image" content="{BASE}/og-vdse.jpg">\n'

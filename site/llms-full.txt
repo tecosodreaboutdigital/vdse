@@ -1,6 +1,6 @@
 # VDSE · Value-Driven Software Engineering: texto integral em português
 
-> Versão em texto das três páginas do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.3, novembro de 2026. Fonte oficial: https://vdse.aboutdigital.com.br/
+> Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0. Fonte oficial: https://vdse.aboutdigital.com.br/
 
 
 ---
@@ -17,11 +17,12 @@ Engenharia de produtos e serviços digitais orientada a valor
 
 Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 Estrutura do método
 Playbook para equipes
 Escala de maturidade
+Procedimentos
 
 A jornada de uma demanda. Acompanhe como um pedido vago se transforma, etapa por etapa, em valor comprovado.
 
@@ -274,14 +275,9 @@ tempo humano economizado por tarefa
 
 ### Métricas e evidências
 
-Esta seção define como o valor é medido no VDSE. Sem métricas, o princípio de Value by Design permanece como intenção; com métricas, converte-se em instrumento de gestão e aprendizado. Cada dimensão distingue os indicadores antecedentes, que permitem corrigir a rota durante a execução, dos consequentes, que confirmam o resultado depois que ele ocorre. O ROI é um indicador consequente e tardio, e por isso não deve ser o único critério para avaliar se uma iniciativa está no caminho correto.
-
 POSIÇÃO NO VDSE
-Corresponde à camada de evidências. Alimenta todos os gates, em especial Definir, onde as metas são fixadas, e Aprender, onde são verificadas.
 ONDE SE APLICA
-Em cada iniciativa, a partir da baseline registrada em Descobrir, e no portfólio, quando os indicadores são consolidados para decisões de investimento.
 POR QUE IMPORTA
-Substitui a percepção pela medição, torna comparáveis iniciativas distintas e oferece à direção base objetiva para continuar, ajustar ou encerrar investimentos.
 #### Valor para o usuário
 
 Mede se a solução resolve o problema de quem a utiliza e responde aos riscos de valor e de usabilidade. A estrutura adota o modelo HEART, proposto por pesquisadores do Google,[19] e orienta tanto a descoberta quanto a avaliação após a entrega.
@@ -296,11 +292,7 @@ Adoção · Retenção · NPS / CSAT
 
 Requisito de baseline
 
-A baseline é registrada no momento zero, e nenhuma iniciativa passa do gate de Descobrir sem ela. Sem o ponto de partida medido, o Aprender não tem contra o que comparar, e qualquer resultado vira narrativa.
-
 #### Medição contínua desde o momento zero
-
-Os ciclos de aprendizado contínuo estendem a etapa Aprender por toda a jornada. A medição começa no momento zero, quando a demanda chega e ainda não existe solução, e segue até a operação em escala. Cada indicador é classificado em dois eixos: quantitativo ou qualitativo, conforme a natureza do dado; observado ou inferido, conforme venha de medição direta ou de estimativa, modelo ou interpretação. Indicadores inferidos são válidos desde que declarem o método e sejam confrontados com observações à medida que surgem.
 
 OBSERVADO
 INFERIDO
@@ -316,8 +308,6 @@ QUALITATIVO · INFERIDO
 Sínteses de pesquisa, temas de sentimento, hipóteses de causa e avaliações por LLM como juiz com amostragem humana.
 Custo unitário de operação
 
-Quando a solução entra em operação, o valor passa a ser lido junto com o custo de produzi-lo a cada uso. Em produtos com IA, esse custo varia com o volume e com o modelo escolhido, e precisa de meta definida desde o Definir.
-
 por transação
 por usuário ativo
 por minuto de processamento
@@ -329,14 +319,9 @@ tempo humano economizado por tarefa
 
 ### Métricas e evidências
 
-Esta seção define como o valor é medido no VDSE. Sem métricas, o princípio de Value by Design permanece como intenção; com métricas, converte-se em instrumento de gestão e aprendizado. Cada dimensão distingue os indicadores antecedentes, que permitem corrigir a rota durante a execução, dos consequentes, que confirmam o resultado depois que ele ocorre. O ROI é um indicador consequente e tardio, e por isso não deve ser o único critério para avaliar se uma iniciativa está no caminho correto.
-
 POSIÇÃO NO VDSE
-Corresponde à camada de evidências. Alimenta todos os gates, em especial Definir, onde as metas são fixadas, e Aprender, onde são verificadas.
 ONDE SE APLICA
-Em cada iniciativa, a partir da baseline registrada em Descobrir, e no portfólio, quando os indicadores são consolidados para decisões de investimento.
 POR QUE IMPORTA
-Substitui a percepção pela medição, torna comparáveis iniciativas distintas e oferece à direção base objetiva para continuar, ajustar ou encerrar investimentos.
 #### Performance de engenharia
 
 Mede a capacidade da equipe de entregar mudanças com rapidez e estabilidade. Adota as métricas do DORA, hoje cinco, agrupadas em vazão e instabilidade. A taxa de retrabalho é a mais recente e a mais sensível ao aumento de código gerado por IA, razão pela qual exige acompanhamento específico.[18]
@@ -351,11 +336,7 @@ Taxa de falha de mudança · Taxa de retrabalho de deploy
 
 Requisito de baseline
 
-A baseline é registrada no momento zero, e nenhuma iniciativa passa do gate de Descobrir sem ela. Sem o ponto de partida medido, o Aprender não tem contra o que comparar, e qualquer resultado vira narrativa.
-
 #### Medição contínua desde o momento zero
-
-Os ciclos de aprendizado contínuo estendem a etapa Aprender por toda a jornada. A medição começa no momento zero, quando a demanda chega e ainda não existe solução, e segue até a operação em escala. Cada indicador é classificado em dois eixos: quantitativo ou qualitativo, conforme a natureza do dado; observado ou inferido, conforme venha de medição direta ou de estimativa, modelo ou interpretação. Indicadores inferidos são válidos desde que declarem o método e sejam confrontados com observações à medida que surgem.
 
 OBSERVADO
 INFERIDO
@@ -371,8 +352,6 @@ QUALITATIVO · INFERIDO
 Sínteses de pesquisa, temas de sentimento, hipóteses de causa e avaliações por LLM como juiz com amostragem humana.
 Custo unitário de operação
 
-Quando a solução entra em operação, o valor passa a ser lido junto com o custo de produzi-lo a cada uso. Em produtos com IA, esse custo varia com o volume e com o modelo escolhido, e precisa de meta definida desde o Definir.
-
 por transação
 por usuário ativo
 por minuto de processamento
@@ -384,14 +363,9 @@ tempo humano economizado por tarefa
 
 ### Métricas e evidências
 
-Esta seção define como o valor é medido no VDSE. Sem métricas, o princípio de Value by Design permanece como intenção; com métricas, converte-se em instrumento de gestão e aprendizado. Cada dimensão distingue os indicadores antecedentes, que permitem corrigir a rota durante a execução, dos consequentes, que confirmam o resultado depois que ele ocorre. O ROI é um indicador consequente e tardio, e por isso não deve ser o único critério para avaliar se uma iniciativa está no caminho correto.
-
 POSIÇÃO NO VDSE
-Corresponde à camada de evidências. Alimenta todos os gates, em especial Definir, onde as metas são fixadas, e Aprender, onde são verificadas.
 ONDE SE APLICA
-Em cada iniciativa, a partir da baseline registrada em Descobrir, e no portfólio, quando os indicadores são consolidados para decisões de investimento.
 POR QUE IMPORTA
-Substitui a percepção pela medição, torna comparáveis iniciativas distintas e oferece à direção base objetiva para continuar, ajustar ou encerrar investimentos.
 #### Performance agêntica
 
 Mede a qualidade, o custo e a confiabilidade dos agentes de IA, tanto os que constroem o produto quanto os que operam dentro dele. Sem evals sistemáticos, cada troca de modelo ou de configuração torna-se uma aposta sem base de comparação.[21]
@@ -406,11 +380,7 @@ Taxa de erro factual · Violações de guardrail · Latência
 
 Requisito de baseline
 
-A baseline é registrada no momento zero, e nenhuma iniciativa passa do gate de Descobrir sem ela. Sem o ponto de partida medido, o Aprender não tem contra o que comparar, e qualquer resultado vira narrativa.
-
 #### Medição contínua desde o momento zero
-
-Os ciclos de aprendizado contínuo estendem a etapa Aprender por toda a jornada. A medição começa no momento zero, quando a demanda chega e ainda não existe solução, e segue até a operação em escala. Cada indicador é classificado em dois eixos: quantitativo ou qualitativo, conforme a natureza do dado; observado ou inferido, conforme venha de medição direta ou de estimativa, modelo ou interpretação. Indicadores inferidos são válidos desde que declarem o método e sejam confrontados com observações à medida que surgem.
 
 OBSERVADO
 INFERIDO
@@ -426,8 +396,6 @@ QUALITATIVO · INFERIDO
 Sínteses de pesquisa, temas de sentimento, hipóteses de causa e avaliações por LLM como juiz com amostragem humana.
 Custo unitário de operação
 
-Quando a solução entra em operação, o valor passa a ser lido junto com o custo de produzi-lo a cada uso. Em produtos com IA, esse custo varia com o volume e com o modelo escolhido, e precisa de meta definida desde o Definir.
-
 por transação
 por usuário ativo
 por minuto de processamento
@@ -439,14 +407,9 @@ tempo humano economizado por tarefa
 
 ### Métricas e evidências
 
-Esta seção define como o valor é medido no VDSE. Sem métricas, o princípio de Value by Design permanece como intenção; com métricas, converte-se em instrumento de gestão e aprendizado. Cada dimensão distingue os indicadores antecedentes, que permitem corrigir a rota durante a execução, dos consequentes, que confirmam o resultado depois que ele ocorre. O ROI é um indicador consequente e tardio, e por isso não deve ser o único critério para avaliar se uma iniciativa está no caminho correto.
-
 POSIÇÃO NO VDSE
-Corresponde à camada de evidências. Alimenta todos os gates, em especial Definir, onde as metas são fixadas, e Aprender, onde são verificadas.
 ONDE SE APLICA
-Em cada iniciativa, a partir da baseline registrada em Descobrir, e no portfólio, quando os indicadores são consolidados para decisões de investimento.
 POR QUE IMPORTA
-Substitui a percepção pela medição, torna comparáveis iniciativas distintas e oferece à direção base objetiva para continuar, ajustar ou encerrar investimentos.
 #### Confiança e operação
 
 Mede as fundações que sustentam a confiança de usuários, reguladores e da própria organização: privacidade, segurança, acessibilidade, confiabilidade e sustentabilidade. Sem indicadores nesta dimensão, esses compromissos permanecem como declarações de intenção, sem verificação.
@@ -461,11 +424,7 @@ Cumprimento de SLO · Custo unitário (FinOps) · Intensidade de carbono do soft
 
 Requisito de baseline
 
-A baseline é registrada no momento zero, e nenhuma iniciativa passa do gate de Descobrir sem ela. Sem o ponto de partida medido, o Aprender não tem contra o que comparar, e qualquer resultado vira narrativa.
-
 #### Medição contínua desde o momento zero
-
-Os ciclos de aprendizado contínuo estendem a etapa Aprender por toda a jornada. A medição começa no momento zero, quando a demanda chega e ainda não existe solução, e segue até a operação em escala. Cada indicador é classificado em dois eixos: quantitativo ou qualitativo, conforme a natureza do dado; observado ou inferido, conforme venha de medição direta ou de estimativa, modelo ou interpretação. Indicadores inferidos são válidos desde que declarem o método e sejam confrontados com observações à medida que surgem.
 
 OBSERVADO
 INFERIDO
@@ -480,8 +439,6 @@ Entrevistas, testes de usabilidade, gravações de sessão, chamados de suporte 
 QUALITATIVO · INFERIDO
 Sínteses de pesquisa, temas de sentimento, hipóteses de causa e avaliações por LLM como juiz com amostragem humana.
 Custo unitário de operação
-
-Quando a solução entra em operação, o valor passa a ser lido junto com o custo de produzi-lo a cada uso. Em produtos com IA, esse custo varia com o volume e com o modelo escolhido, e precisa de meta definida desde o Definir.
 
 por transação
 por usuário ativo
@@ -539,14 +496,9 @@ O que deve ser construído, por quê e sob quais restrições, incluindo os crit
 
 ### Engenharia humana e agêntica
 
-Esta seção trata da incorporação da inteligência artificial ao processo de engenharia. No VDSE, a IA participa de duas formas: como força de trabalho que constrói o produto, por meio de agentes de código, e como componente do produto utilizado pelo cliente. Ambas exigem a mesma disciplina de especificação, verificação e governança, aplicada a riscos distintos. Selecione o cenário para consultar as práticas correspondentes.
-
 POSIÇÃO NO VDSE
-Atravessa as camadas de práticas e de evidências e concentra-se em Especificar, Construir e Aprender, onde contexto, harness e evals são definidos.
 ONDE SE APLICA
-Em equipes que utilizam agentes de código no desenvolvimento e em produtos que incorporam modelos de linguagem, recomendação ou decisão automatizada.
 POR QUE IMPORTA
-A produtividade obtida com agentes só se converte em valor quando acompanhada de verificação proporcional; sem ela, o ganho de velocidade se transforma em retrabalho, falhas e risco regulatório.
 Agentes usados pelo cliente
 
 Comportamento probabilístico exposto a pessoas reais.
@@ -573,12 +525,8 @@ O usuário sabe que fala com IA; o comportamento é monitorado no tempo.
 
 #### Disciplinas da engenharia agêntica
 
-As disciplinas da engenharia agêntica descrevem o trabalho com agentes em sequência operacional: o critério de verificação nasce na especificação, a execução ocorre dentro do harness e a verificação devolve o aprendizado para a especificação e para o contexto. Essa ordem permite auditar cada contribuição de um agente e manter a responsabilidade humana sobre o resultado. Selecione uma disciplina para consultar sua descrição.
-
 DISCIPLINA 01 DE 05 · ENTRADA · O QUE SE QUER
 Specification Engineering
-
-O que deve ser construído, por quê e sob quais restrições, incluindo os critérios de aceitação e os limiares de evals. No desenvolvimento orientado a especificação, a spec deixa de ser documento descartável e passa a conduzir a implementação, as checklists e a quebra de tarefas.[12]
 
 ### Confiança e sustentabilidade
 
@@ -679,14 +627,9 @@ Faça a retrospectiva do próprio método e ajuste antes de levar a outro time.
 
 ### Proporcionalidade e adoção
 
-A proporcionalidade ajusta o rigor do método ao risco da iniciativa. O VDSE define três níveis de rigor; o nível é decidido no gate de Definir e pode ser elevado ao longo do ciclo, mas nunca reduzido sem registro formal. Cada nível exige da equipe uma maturidade mínima, descrita na escala de maturidade. Selecione um nível para consultar o mínimo exigido.
-
 POSIÇÃO NO VDSE
-Parâmetro de configuração do método: determina quais práticas, documentos e evidências são exigidos em cada etapa e em cada gate.
 ONDE SE APLICA
-Na classificação de toda nova iniciativa e na reavaliação sempre que mudarem o escopo, os dados tratados ou o público atendido.
 POR QUE IMPORTA
-Evita dois erros opostos: burocracia excessiva em experimentos de baixo risco e controle insuficiente em sistemas que afetam pessoas, finanças ou operações críticas.
 MÍNIMO EXIGIDO
 
 Tudo do nível 1 · Specs com critérios de aceitação · Testes automatizados e CI/CD · SLOs e telemetria · Threat model · RIPD quando o tratamento exigir · Evals, se houver IA · WCAG 2.2 AA
@@ -696,8 +639,6 @@ PODE SER DISPENSADO
 Trilha de auditoria completa · Revisão jurídica em todo gate
 
 #### Papéis e responsabilidades
-
-Esta subseção atribui a responsabilidade por cada risco a um papel definido. O trio de produto, design e engenharia segue a prática da SVPG[4]; a organização dos times em torno do fluxo de valor segue o Team Topologies.[33] A atribuição explícita evita lacunas de responsabilidade nas decisões de gate e na operação após a entrega.
 
 PAPEL	RESPONDE POR	RISCO
 Produto	Hipótese de valor, metas, decisão nos gates	Valor · Viabilidade
@@ -727,14 +668,9 @@ Faça a retrospectiva do próprio método e ajuste antes de levar a outro time.
 
 ### Proporcionalidade e adoção
 
-A proporcionalidade ajusta o rigor do método ao risco da iniciativa. O VDSE define três níveis de rigor; o nível é decidido no gate de Definir e pode ser elevado ao longo do ciclo, mas nunca reduzido sem registro formal. Cada nível exige da equipe uma maturidade mínima, descrita na escala de maturidade. Selecione um nível para consultar o mínimo exigido.
-
 POSIÇÃO NO VDSE
-Parâmetro de configuração do método: determina quais práticas, documentos e evidências são exigidos em cada etapa e em cada gate.
 ONDE SE APLICA
-Na classificação de toda nova iniciativa e na reavaliação sempre que mudarem o escopo, os dados tratados ou o público atendido.
 POR QUE IMPORTA
-Evita dois erros opostos: burocracia excessiva em experimentos de baixo risco e controle insuficiente em sistemas que afetam pessoas, finanças ou operações críticas.
 MÍNIMO EXIGIDO
 
 Tudo do nível 2 · Avaliação de risco de IA · Evals formais com limiares de liberação · Supervisão humana definida · Trilha de auditoria · ADRs obrigatórios · Revisão jurídica e de compliance nos gates · Plano de resposta a incidentes
@@ -744,8 +680,6 @@ PODE SER DISPENSADO
 Nada. Qualquer exceção é registrada e aprovada no gate.
 
 #### Papéis e responsabilidades
-
-Esta subseção atribui a responsabilidade por cada risco a um papel definido. O trio de produto, design e engenharia segue a prática da SVPG[4]; a organização dos times em torno do fluxo de valor segue o Team Topologies.[33] A atribuição explícita evita lacunas de responsabilidade nas decisões de gate e na operação após a entrega.
 
 PAPEL	RESPONDE POR	RISCO
 Produto	Hipótese de valor, metas, decisão nos gates	Valor · Viabilidade
@@ -985,20 +919,15 @@ No VDSE. Esta versão.
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 Antes de 1968
 MELHORIA CONTÍNUA · RAÍZES
 Melhoria contínua e produção enxuta
 Walter Shewhart, W. Edwards Deming e Toyota
-
-O ciclo planejar, executar, estudar e agir, levado por Shewhart a Deming na Bell Laboratories, e os pilares jidoka e just-in-time do Sistema Toyota de Produção, com raízes nos teares automáticos de 1924 e na linha de Koromo de 1938, ensinam a parar ao detectar o problema e a aprender a cada ciclo.[49][48]
 
 No VDSE. Base dos ciclos de aprendizado contínuo e da linhagem do harness MEDIR.
 
@@ -1006,20 +935,15 @@ No VDSE. Base dos ciclos de aprendizado contínuo e da linhagem do harness MEDIR
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 1968
 A DISCIPLINA NASCE · 1968 A 1988
 Nasce a engenharia de software
 Conferência da OTAN em Garmisch, relatório editado por Peter Naur e Brian Randell
-
-Mais de cinquenta especialistas de onze países discutem prazos, especificações e confiabilidade de grandes sistemas e tratam o desenvolvimento de software como disciplina de engenharia.[37]
 
 No VDSE. Origem da pergunta que o VDSE retoma: como produzir software confiável dentro de prazo e custo.
 
@@ -1028,8 +952,6 @@ A DISCIPLINA NASCE · 1968 A 1988
 O processo em etapas
 Winston W. Royce
 
-O artigo que deu origem ao modelo em cascata já alertava para o risco de uma passagem única e recomendava iterar, documentar e testar.[38]
-
 No VDSE. Etapas com critérios de entrada e de saída, sem a ilusão de uma sequência sem retorno.
 
 1988
@@ -1037,22 +959,17 @@ A DISCIPLINA NASCE · 1968 A 1988
 O risco orienta o processo
 Barry W. Boehm
 
-O modelo espiral propõe ciclos sucessivos guiados pelo risco, com protótipos e revisões antes de cada novo investimento.[39]
-
 No VDSE. Gates de decisão e proporcionalidade do rigor ao risco.
 
 **Processo e agilidade 1993 a 2003**
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 1993
 PROCESSO E AGILIDADE · 1993 A 2003
 Maturidade como escala
@@ -1066,8 +983,6 @@ No VDSE. Estrutura da escala de maturidade em cinco níveis.
 PROCESSO E AGILIDADE · 1993 A 2003
 Testes antes do código
 Kent Beck
-
-A Extreme Programming encurta os ciclos, aproxima o cliente e escreve testes de unidade antes da programação, para reduzir o custo de mudar.[41][14]
 
 No VDSE. TDD, integração frequente e feedback curto na etapa Construir.
 
@@ -1093,14 +1008,11 @@ No VDSE. DDD alimentando a especificação.
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 2006
 VALOR E ENTREGA CONTÍNUA · 2006 A 2011
 Valor como critério de engenharia
@@ -1150,20 +1062,15 @@ No VDSE. Hipótese de valor e decisão de pivotar ou perseverar no gate.
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 2014
 MEDIÇÃO E CONFIANÇA · 2014 A 2018
 Desempenho de entrega medido
 DORA
-
-A pesquisa anual relaciona práticas de entrega ao desempenho das organizações e consolida as métricas de vazão e estabilidade.[45][18]
 
 No VDSE. Dimensão de performance de engenharia.
 
@@ -1189,14 +1096,11 @@ No VDSE. Privacy by Design e RIPD por nível de rigor.
 
 ### Genealogia do VDSE
 
-A genealogia registra as contribuições que o VDSE incorpora, desde a origem da engenharia de software como disciplina, em 1968, até esta versão. Cada marco indica o que trouxe ao campo e onde aparece no método. O VDSE não substitui essas práticas: organiza-as em torno de uma pergunta comum, a de como comprovar o valor do que se constrói. Selecione um período para filtrar a linha do tempo.
-
 POSIÇÃO NO VDSE
 Base histórica e conceitual do método. Complementa a Fundamentação e a lista de Referências.
 ONDE SE APLICA
 Na apresentação do VDSE a clientes e equipes e na formação de quem passa a adotá-lo.
 POR QUE IMPORTA
-Mostra que cada prática do método tem origem verificável e situa o VDSE como continuidade de uma tradição, não como invenção isolada.
 2021
 IA E AGENTES · 2021 A 2026
 A IA entra no editor
@@ -1238,8 +1142,6 @@ IA E AGENTES · 2021 A 2026
 Harness MEDIR
 Fernando “Teco” Sodré
 
-Publicado em agosto de 2026, organiza a construção de harnesses no ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar, na linhagem de Shewhart, Deming e Toyota.[22]
-
 No VDSE. Ciclo de referência para a engenharia agêntica e os modelos de documento.
 
 Nov. 2026
@@ -1247,13 +1149,11 @@ IA E AGENTES · 2021 A 2026
 VDSE, versão 1.3
 Fernando “Teco” Sodré · About Digital
 
-Integra essas heranças em um método orientado a valor: seis etapas com gates, ciclos de aprendizado contínuo, engenharia humana e agêntica, proporcionalidade ao risco e o Paradoxo da Abundância.
-
 No VDSE. Esta versão.
 
 ### Glossário
 
-O glossário é comum às três partes do VDSE: framework, playbook e escala de maturidade. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
+O glossário é comum às quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
 
 ADR · Architecture Decision Record. Registro curto de uma decisão de arquitetura, seu contexto e suas consequências. ↩ voltar
 Agente de IA · Sistema baseado em modelo de linguagem que planeja e executa ações com ferramentas para atingir um objetivo, sob limites definidos. ↩ voltar
@@ -1394,7 +1294,7 @@ Links verificados em 30 de novembro de 2026. O link ↩ volta à primeira citaç
 - The W. Edwards Deming Institute. PDSA Cycle. ↩
 - Eric Evans. Domain-Driven Design: Tackling Complexity in the Heart of Software. Addison-Wesley, ago. 2003. ↩
 
-VDSE · Value-Driven Software Engineering. Versão 1.3, novembro de 2026. Documento em evolução, acompanhado do Playbook para equipes e da Escala de maturidade.
+VDSE · Value-Driven Software Engineering. Versão 1.4, dezembro de 2026. Documento em evolução, acompanhado do Playbook para equipes, da Escala de maturidade e dos Procedimentos.
 
 Fernando “Teco” Sodré | Opinião
 tecofernandosodre.substack.com
@@ -1417,7 +1317,7 @@ Value-Driven Software Engineering · Playbook
 
 Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
@@ -1503,23 +1403,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Playbook de desenvolvimento e qualidade
 
-Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
-
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
-Este Playbook traduz o VDSE em rotinas para equipes de desenvolvimento e de qualidade. Parte de uma constatação frequente: em muitas organizações, a área de qualidade só atua quando o código está pronto, recebe um pacote e procura defeitos, momento em que já não é possível alterar o que mais importa. No VDSE, qualidade participa de todas as etapas, em um movimento conhecido como shift-left: contribui para medir a baseline em Descobrir, redige critérios de aceite com produto em Especificar e converte cada defeito escapado em teste automatizado em Aprender.
-
 POSIÇÃO NO VDSE
-Documento operacional do VDSE. Desdobra as camadas de processos e de práticas do framework em rituais, critérios, modelos e referências.
 ONDE SE APLICA
-Em times de produto, desenvolvimento, qualidade, segurança e operações, internos ou terceirizados, em qualquer nível de rigor.
 POR QUE IMPORTA
-Uniformiza a execução entre equipes, reduz a dependência de conhecimento tácito e torna auditável a relação entre o trabalho diário e as decisões de gate.
 PARA QUEM
-
-Desenvolvedores, analistas e engenheiros de qualidade, tech leads, product managers e designers que trabalham no mesmo produto.
 
 QUANDO USAR
 
@@ -1527,37 +1418,24 @@ Em toda iniciativa que passe pelo ciclo VDSE. A intensidade segue o nível de ri
 
 COMO LER
 
-Comece pelos rituais e pelas etapas. Use o catálogo como consulta: cada método tem descrição, quando usar e link para a referência original.
-
 ### Rituais e cadência
-
-Os rituais são os encontros recorrentes que sustentam o ciclo de criação de valor, cada um com finalidade, participantes e saída definidos. As frequências indicadas são um ponto de partida e devem ser ajustadas ao tamanho do time e ao nível de rigor. A revisão de gate, contudo, não deve ser suprimida: é ela que distingue o VDSE de uma operação orientada apenas ao volume de funcionalidades entregues.
 
 POSIÇÃO NO VDSE
 Mecanismo de governança do ciclo. Cada ritual prepara ou executa uma decisão de gate.
 ONDE SE APLICA
 No time de produto e nas lideranças que patrocinam a iniciativa, com cadência proporcional ao nível de rigor.
 POR QUE IMPORTA
-Garante que as decisões ocorram no momento certo e com a evidência necessária, em vez de serem adiadas até que o custo de mudar se torne alto.
 RITUAL	FREQUÊNCIA SUGERIDA	QUEM PARTICIPA	SAÍDA
-Conversas com clientes	Semanal	Produto, design, um representante de engenharia	Síntese de entrevista e árvore de oportunidades atualizada
 Refinamento de specs	Semanal	Produto, engenharia, qualidade	Specs com critérios de aceite prontas para construção
 Planejamento	A cada ciclo de trabalho	Time completo	Compromisso com resultados, não só com tarefas
-Revisão de gate	Ao fim de cada etapa	Dono do produto, tech lead, qualidade, patrocinador	Registro de gate com decisão: seguir, pivotar ou encerrar
-Revisão de qualidade e evals	Semanal e antes de cada release	Qualidade, engenharia, dados	Estado dos quality gates, defeitos abertos, resultado dos evals
-Leitura de indicadores	Semanal, desde o momento zero	Produto, dados, engenharia, qualidade	Indicadores atualizados contra a baseline, custo unitário e hipóteses revistas
 Retrospectiva	Quinzenal	Time completo	Até três ações com dono e prazo
-Post-mortem	A cada incidente relevante	Quem respondeu ao incidente e o dono do serviço	Documento sem culpados com ações preventivas[45]
 ### Critérios por etapa
-
-Esta seção define os critérios formais de entrada e de saída de cada etapa do ciclo. Cada etapa possui uma Definition of Ready, que estabelece as condições para iniciar o trabalho, e uma Definition of Done, que estabelece as condições para submetê-lo ao gate.[55] O fluxo apresenta a preparação, as responsabilidades de desenvolvimento e de qualidade, a conclusão e as decisões possíveis no gate. Selecione a etapa.
 
 POSIÇÃO NO VDSE
 Detalhamento operacional do ciclo de criação de valor descrito no framework.
 ONDE SE APLICA
 Em cada transição entre etapas, por produto, engenharia e qualidade, e na preparação das revisões de gate.
 POR QUE IMPORTA
-Elimina ambiguidade sobre quando começar e quando concluir, reduz retrabalho e torna as decisões de gate comparáveis entre equipes e iniciativas.
 Navegue pelo ciclo
 ENTRADA · DoR
 - Problema validado
@@ -1589,23 +1467,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Playbook de desenvolvimento e qualidade
 
-Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
-
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
-Este Playbook traduz o VDSE em rotinas para equipes de desenvolvimento e de qualidade. Parte de uma constatação frequente: em muitas organizações, a área de qualidade só atua quando o código está pronto, recebe um pacote e procura defeitos, momento em que já não é possível alterar o que mais importa. No VDSE, qualidade participa de todas as etapas, em um movimento conhecido como shift-left: contribui para medir a baseline em Descobrir, redige critérios de aceite com produto em Especificar e converte cada defeito escapado em teste automatizado em Aprender.
-
 POSIÇÃO NO VDSE
-Documento operacional do VDSE. Desdobra as camadas de processos e de práticas do framework em rituais, critérios, modelos e referências.
 ONDE SE APLICA
-Em times de produto, desenvolvimento, qualidade, segurança e operações, internos ou terceirizados, em qualquer nível de rigor.
 POR QUE IMPORTA
-Uniformiza a execução entre equipes, reduz a dependência de conhecimento tácito e torna auditável a relação entre o trabalho diário e as decisões de gate.
 PARA QUEM
-
-Desenvolvedores, analistas e engenheiros de qualidade, tech leads, product managers e designers que trabalham no mesmo produto.
 
 QUANDO USAR
 
@@ -1613,37 +1482,24 @@ Em toda iniciativa que passe pelo ciclo VDSE. A intensidade segue o nível de ri
 
 COMO LER
 
-Comece pelos rituais e pelas etapas. Use o catálogo como consulta: cada método tem descrição, quando usar e link para a referência original.
-
 ### Rituais e cadência
-
-Os rituais são os encontros recorrentes que sustentam o ciclo de criação de valor, cada um com finalidade, participantes e saída definidos. As frequências indicadas são um ponto de partida e devem ser ajustadas ao tamanho do time e ao nível de rigor. A revisão de gate, contudo, não deve ser suprimida: é ela que distingue o VDSE de uma operação orientada apenas ao volume de funcionalidades entregues.
 
 POSIÇÃO NO VDSE
 Mecanismo de governança do ciclo. Cada ritual prepara ou executa uma decisão de gate.
 ONDE SE APLICA
 No time de produto e nas lideranças que patrocinam a iniciativa, com cadência proporcional ao nível de rigor.
 POR QUE IMPORTA
-Garante que as decisões ocorram no momento certo e com a evidência necessária, em vez de serem adiadas até que o custo de mudar se torne alto.
 RITUAL	FREQUÊNCIA SUGERIDA	QUEM PARTICIPA	SAÍDA
-Conversas com clientes	Semanal	Produto, design, um representante de engenharia	Síntese de entrevista e árvore de oportunidades atualizada
 Refinamento de specs	Semanal	Produto, engenharia, qualidade	Specs com critérios de aceite prontas para construção
 Planejamento	A cada ciclo de trabalho	Time completo	Compromisso com resultados, não só com tarefas
-Revisão de gate	Ao fim de cada etapa	Dono do produto, tech lead, qualidade, patrocinador	Registro de gate com decisão: seguir, pivotar ou encerrar
-Revisão de qualidade e evals	Semanal e antes de cada release	Qualidade, engenharia, dados	Estado dos quality gates, defeitos abertos, resultado dos evals
-Leitura de indicadores	Semanal, desde o momento zero	Produto, dados, engenharia, qualidade	Indicadores atualizados contra a baseline, custo unitário e hipóteses revistas
 Retrospectiva	Quinzenal	Time completo	Até três ações com dono e prazo
-Post-mortem	A cada incidente relevante	Quem respondeu ao incidente e o dono do serviço	Documento sem culpados com ações preventivas[45]
 ### Critérios por etapa
-
-Esta seção define os critérios formais de entrada e de saída de cada etapa do ciclo. Cada etapa possui uma Definition of Ready, que estabelece as condições para iniciar o trabalho, e uma Definition of Done, que estabelece as condições para submetê-lo ao gate.[55] O fluxo apresenta a preparação, as responsabilidades de desenvolvimento e de qualidade, a conclusão e as decisões possíveis no gate. Selecione a etapa.
 
 POSIÇÃO NO VDSE
 Detalhamento operacional do ciclo de criação de valor descrito no framework.
 ONDE SE APLICA
 Em cada transição entre etapas, por produto, engenharia e qualidade, e na preparação das revisões de gate.
 POR QUE IMPORTA
-Elimina ambiguidade sobre quando começar e quando concluir, reduz retrabalho e torna as decisões de gate comparáveis entre equipes e iniciativas.
 Navegue pelo ciclo
 ENTRADA · DoR
 - Oportunidade financiada
@@ -1677,23 +1533,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Playbook de desenvolvimento e qualidade
 
-Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
-
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
-Este Playbook traduz o VDSE em rotinas para equipes de desenvolvimento e de qualidade. Parte de uma constatação frequente: em muitas organizações, a área de qualidade só atua quando o código está pronto, recebe um pacote e procura defeitos, momento em que já não é possível alterar o que mais importa. No VDSE, qualidade participa de todas as etapas, em um movimento conhecido como shift-left: contribui para medir a baseline em Descobrir, redige critérios de aceite com produto em Especificar e converte cada defeito escapado em teste automatizado em Aprender.
-
 POSIÇÃO NO VDSE
-Documento operacional do VDSE. Desdobra as camadas de processos e de práticas do framework em rituais, critérios, modelos e referências.
 ONDE SE APLICA
-Em times de produto, desenvolvimento, qualidade, segurança e operações, internos ou terceirizados, em qualquer nível de rigor.
 POR QUE IMPORTA
-Uniformiza a execução entre equipes, reduz a dependência de conhecimento tácito e torna auditável a relação entre o trabalho diário e as decisões de gate.
 PARA QUEM
-
-Desenvolvedores, analistas e engenheiros de qualidade, tech leads, product managers e designers que trabalham no mesmo produto.
 
 QUANDO USAR
 
@@ -1701,37 +1548,24 @@ Em toda iniciativa que passe pelo ciclo VDSE. A intensidade segue o nível de ri
 
 COMO LER
 
-Comece pelos rituais e pelas etapas. Use o catálogo como consulta: cada método tem descrição, quando usar e link para a referência original.
-
 ### Rituais e cadência
-
-Os rituais são os encontros recorrentes que sustentam o ciclo de criação de valor, cada um com finalidade, participantes e saída definidos. As frequências indicadas são um ponto de partida e devem ser ajustadas ao tamanho do time e ao nível de rigor. A revisão de gate, contudo, não deve ser suprimida: é ela que distingue o VDSE de uma operação orientada apenas ao volume de funcionalidades entregues.
 
 POSIÇÃO NO VDSE
 Mecanismo de governança do ciclo. Cada ritual prepara ou executa uma decisão de gate.
 ONDE SE APLICA
 No time de produto e nas lideranças que patrocinam a iniciativa, com cadência proporcional ao nível de rigor.
 POR QUE IMPORTA
-Garante que as decisões ocorram no momento certo e com a evidência necessária, em vez de serem adiadas até que o custo de mudar se torne alto.
 RITUAL	FREQUÊNCIA SUGERIDA	QUEM PARTICIPA	SAÍDA
-Conversas com clientes	Semanal	Produto, design, um representante de engenharia	Síntese de entrevista e árvore de oportunidades atualizada
 Refinamento de specs	Semanal	Produto, engenharia, qualidade	Specs com critérios de aceite prontas para construção
 Planejamento	A cada ciclo de trabalho	Time completo	Compromisso com resultados, não só com tarefas
-Revisão de gate	Ao fim de cada etapa	Dono do produto, tech lead, qualidade, patrocinador	Registro de gate com decisão: seguir, pivotar ou encerrar
-Revisão de qualidade e evals	Semanal e antes de cada release	Qualidade, engenharia, dados	Estado dos quality gates, defeitos abertos, resultado dos evals
-Leitura de indicadores	Semanal, desde o momento zero	Produto, dados, engenharia, qualidade	Indicadores atualizados contra a baseline, custo unitário e hipóteses revistas
 Retrospectiva	Quinzenal	Time completo	Até três ações com dono e prazo
-Post-mortem	A cada incidente relevante	Quem respondeu ao incidente e o dono do serviço	Documento sem culpados com ações preventivas[45]
 ### Critérios por etapa
-
-Esta seção define os critérios formais de entrada e de saída de cada etapa do ciclo. Cada etapa possui uma Definition of Ready, que estabelece as condições para iniciar o trabalho, e uma Definition of Done, que estabelece as condições para submetê-lo ao gate.[55] O fluxo apresenta a preparação, as responsabilidades de desenvolvimento e de qualidade, a conclusão e as decisões possíveis no gate. Selecione a etapa.
 
 POSIÇÃO NO VDSE
 Detalhamento operacional do ciclo de criação de valor descrito no framework.
 ONDE SE APLICA
 Em cada transição entre etapas, por produto, engenharia e qualidade, e na preparação das revisões de gate.
 POR QUE IMPORTA
-Elimina ambiguidade sobre quando começar e quando concluir, reduz retrabalho e torna as decisões de gate comparáveis entre equipes e iniciativas.
 Navegue pelo ciclo
 ENTRADA · DoR
 - Spec aprovada
@@ -1765,23 +1599,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Playbook de desenvolvimento e qualidade
 
-Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
-
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
-Este Playbook traduz o VDSE em rotinas para equipes de desenvolvimento e de qualidade. Parte de uma constatação frequente: em muitas organizações, a área de qualidade só atua quando o código está pronto, recebe um pacote e procura defeitos, momento em que já não é possível alterar o que mais importa. No VDSE, qualidade participa de todas as etapas, em um movimento conhecido como shift-left: contribui para medir a baseline em Descobrir, redige critérios de aceite com produto em Especificar e converte cada defeito escapado em teste automatizado em Aprender.
-
 POSIÇÃO NO VDSE
-Documento operacional do VDSE. Desdobra as camadas de processos e de práticas do framework em rituais, critérios, modelos e referências.
 ONDE SE APLICA
-Em times de produto, desenvolvimento, qualidade, segurança e operações, internos ou terceirizados, em qualquer nível de rigor.
 POR QUE IMPORTA
-Uniformiza a execução entre equipes, reduz a dependência de conhecimento tácito e torna auditável a relação entre o trabalho diário e as decisões de gate.
 PARA QUEM
-
-Desenvolvedores, analistas e engenheiros de qualidade, tech leads, product managers e designers que trabalham no mesmo produto.
 
 QUANDO USAR
 
@@ -1789,37 +1614,24 @@ Em toda iniciativa que passe pelo ciclo VDSE. A intensidade segue o nível de ri
 
 COMO LER
 
-Comece pelos rituais e pelas etapas. Use o catálogo como consulta: cada método tem descrição, quando usar e link para a referência original.
-
 ### Rituais e cadência
-
-Os rituais são os encontros recorrentes que sustentam o ciclo de criação de valor, cada um com finalidade, participantes e saída definidos. As frequências indicadas são um ponto de partida e devem ser ajustadas ao tamanho do time e ao nível de rigor. A revisão de gate, contudo, não deve ser suprimida: é ela que distingue o VDSE de uma operação orientada apenas ao volume de funcionalidades entregues.
 
 POSIÇÃO NO VDSE
 Mecanismo de governança do ciclo. Cada ritual prepara ou executa uma decisão de gate.
 ONDE SE APLICA
 No time de produto e nas lideranças que patrocinam a iniciativa, com cadência proporcional ao nível de rigor.
 POR QUE IMPORTA
-Garante que as decisões ocorram no momento certo e com a evidência necessária, em vez de serem adiadas até que o custo de mudar se torne alto.
 RITUAL	FREQUÊNCIA SUGERIDA	QUEM PARTICIPA	SAÍDA
-Conversas com clientes	Semanal	Produto, design, um representante de engenharia	Síntese de entrevista e árvore de oportunidades atualizada
 Refinamento de specs	Semanal	Produto, engenharia, qualidade	Specs com critérios de aceite prontas para construção
 Planejamento	A cada ciclo de trabalho	Time completo	Compromisso com resultados, não só com tarefas
-Revisão de gate	Ao fim de cada etapa	Dono do produto, tech lead, qualidade, patrocinador	Registro de gate com decisão: seguir, pivotar ou encerrar
-Revisão de qualidade e evals	Semanal e antes de cada release	Qualidade, engenharia, dados	Estado dos quality gates, defeitos abertos, resultado dos evals
-Leitura de indicadores	Semanal, desde o momento zero	Produto, dados, engenharia, qualidade	Indicadores atualizados contra a baseline, custo unitário e hipóteses revistas
 Retrospectiva	Quinzenal	Time completo	Até três ações com dono e prazo
-Post-mortem	A cada incidente relevante	Quem respondeu ao incidente e o dono do serviço	Documento sem culpados com ações preventivas[45]
 ### Critérios por etapa
-
-Esta seção define os critérios formais de entrada e de saída de cada etapa do ciclo. Cada etapa possui uma Definition of Ready, que estabelece as condições para iniciar o trabalho, e uma Definition of Done, que estabelece as condições para submetê-lo ao gate.[55] O fluxo apresenta a preparação, as responsabilidades de desenvolvimento e de qualidade, a conclusão e as decisões possíveis no gate. Selecione a etapa.
 
 POSIÇÃO NO VDSE
 Detalhamento operacional do ciclo de criação de valor descrito no framework.
 ONDE SE APLICA
 Em cada transição entre etapas, por produto, engenharia e qualidade, e na preparação das revisões de gate.
 POR QUE IMPORTA
-Elimina ambiguidade sobre quando começar e quando concluir, reduz retrabalho e torna as decisões de gate comparáveis entre equipes e iniciativas.
 Navegue pelo ciclo
 ENTRADA · DoR
 - Build aprovado em homologação
@@ -1853,23 +1665,14 @@ Value-Driven Software Engineering · Playbook
 
 ## Playbook de desenvolvimento e qualidade
 
-Rituais, critérios de entrada e saída por etapa, estratégia de testes, modelos de documento, catálogo de métodos e referências normativas para equipes de desenvolvimento e de qualidade.
-
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 ### Aplicação
 
-Este Playbook traduz o VDSE em rotinas para equipes de desenvolvimento e de qualidade. Parte de uma constatação frequente: em muitas organizações, a área de qualidade só atua quando o código está pronto, recebe um pacote e procura defeitos, momento em que já não é possível alterar o que mais importa. No VDSE, qualidade participa de todas as etapas, em um movimento conhecido como shift-left: contribui para medir a baseline em Descobrir, redige critérios de aceite com produto em Especificar e converte cada defeito escapado em teste automatizado em Aprender.
-
 POSIÇÃO NO VDSE
-Documento operacional do VDSE. Desdobra as camadas de processos e de práticas do framework em rituais, critérios, modelos e referências.
 ONDE SE APLICA
-Em times de produto, desenvolvimento, qualidade, segurança e operações, internos ou terceirizados, em qualquer nível de rigor.
 POR QUE IMPORTA
-Uniformiza a execução entre equipes, reduz a dependência de conhecimento tácito e torna auditável a relação entre o trabalho diário e as decisões de gate.
 PARA QUEM
-
-Desenvolvedores, analistas e engenheiros de qualidade, tech leads, product managers e designers que trabalham no mesmo produto.
 
 QUANDO USAR
 
@@ -1877,37 +1680,24 @@ Em toda iniciativa que passe pelo ciclo VDSE. A intensidade segue o nível de ri
 
 COMO LER
 
-Comece pelos rituais e pelas etapas. Use o catálogo como consulta: cada método tem descrição, quando usar e link para a referência original.
-
 ### Rituais e cadência
-
-Os rituais são os encontros recorrentes que sustentam o ciclo de criação de valor, cada um com finalidade, participantes e saída definidos. As frequências indicadas são um ponto de partida e devem ser ajustadas ao tamanho do time e ao nível de rigor. A revisão de gate, contudo, não deve ser suprimida: é ela que distingue o VDSE de uma operação orientada apenas ao volume de funcionalidades entregues.
 
 POSIÇÃO NO VDSE
 Mecanismo de governança do ciclo. Cada ritual prepara ou executa uma decisão de gate.
 ONDE SE APLICA
 No time de produto e nas lideranças que patrocinam a iniciativa, com cadência proporcional ao nível de rigor.
 POR QUE IMPORTA
-Garante que as decisões ocorram no momento certo e com a evidência necessária, em vez de serem adiadas até que o custo de mudar se torne alto.
 RITUAL	FREQUÊNCIA SUGERIDA	QUEM PARTICIPA	SAÍDA
-Conversas com clientes	Semanal	Produto, design, um representante de engenharia	Síntese de entrevista e árvore de oportunidades atualizada
 Refinamento de specs	Semanal	Produto, engenharia, qualidade	Specs com critérios de aceite prontas para construção
 Planejamento	A cada ciclo de trabalho	Time completo	Compromisso com resultados, não só com tarefas
-Revisão de gate	Ao fim de cada etapa	Dono do produto, tech lead, qualidade, patrocinador	Registro de gate com decisão: seguir, pivotar ou encerrar
-Revisão de qualidade e evals	Semanal e antes de cada release	Qualidade, engenharia, dados	Estado dos quality gates, defeitos abertos, resultado dos evals
-Leitura de indicadores	Semanal, desde o momento zero	Produto, dados, engenharia, qualidade	Indicadores atualizados contra a baseline, custo unitário e hipóteses revistas
 Retrospectiva	Quinzenal	Time completo	Até três ações com dono e prazo
-Post-mortem	A cada incidente relevante	Quem respondeu ao incidente e o dono do serviço	Documento sem culpados com ações preventivas[45]
 ### Critérios por etapa
-
-Esta seção define os critérios formais de entrada e de saída de cada etapa do ciclo. Cada etapa possui uma Definition of Ready, que estabelece as condições para iniciar o trabalho, e uma Definition of Done, que estabelece as condições para submetê-lo ao gate.[55] O fluxo apresenta a preparação, as responsabilidades de desenvolvimento e de qualidade, a conclusão e as decisões possíveis no gate. Selecione a etapa.
 
 POSIÇÃO NO VDSE
 Detalhamento operacional do ciclo de criação de valor descrito no framework.
 ONDE SE APLICA
 Em cada transição entre etapas, por produto, engenharia e qualidade, e na preparação das revisões de gate.
 POR QUE IMPORTA
-Elimina ambiguidade sobre quando começar e quando concluir, reduz retrabalho e torna as decisões de gate comparáveis entre equipes e iniciativas.
 Navegue pelo ciclo
 ENTRADA · DoR
 - Período de observação definido no Definir já cumprido
@@ -2116,6 +1906,8 @@ HARNESS MEDIR
 
 Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
+Os modelos de pull request, solicitação de mudança, checklist de revisão, Definition of Done por nível, matriz de quality gates, plano de rollback e inventário de ambientes estão nos Procedimentos.
+
 Abrir o repositório ↗
 Ver no catálogo
 
@@ -2123,14 +1915,10 @@ Ver no catálogo
 
 ### Modelos de documento
 
-Esta seção reúne os modelos dos documentos que registram as decisões e as evidências de cada etapa. São deliberadamente concisos, pois um documento que não é lido não produz evidência. Os campos entre colchetes devem ser preenchidos pela equipe responsável. Para cada modelo, a seção indica quando usá-lo, quem preenche, exemplos reais de aplicação, um prompt para redigi-lo com apoio de IA, a skill do VDSE e o harness MEDIR para uso com agentes.
-
 POSIÇÃO NO VDSE
 Artefatos exigidos pelas Definitions of Ready e of Done de cada etapa e consultados nas revisões de gate.
 ONDE SE APLICA
-Em toda iniciativa, com detalhamento proporcional ao nível de rigor; podem ser copiados e adaptados ao repositório da equipe.
 POR QUE IMPORTA
-Padronizam o registro de decisões, preservam a memória do produto e oferecem contexto consistente a novos integrantes e a agentes de IA.
 Registro de gate
 
 Formaliza a decisão tomada ao fim de uma etapa: a evidência apresentada, os riscos em aberto e a escolha entre seguir, pivotar ou encerrar. É o principal instrumento de governança do VDSE e a memória que permite auditar por que uma iniciativa continuou ou parou.
@@ -2187,8 +1975,6 @@ Próxima revisão: 2 dez. 2026
 
 COMO APLICAR EM UM PROMPT
 
-Cole o prompt no Claude ou em outro assistente, anexe os insumos indicados entre colchetes e cole o modelo ao final. O prompt impõe as regras do VDSE: não inventar dados, marcar lacunas como [a medir] e classificar cada indicador como quantitativo ou qualitativo, observado ou inferido. Revise sempre o resultado: o agente redige, a decisão continua humana.
-
 ```
 Você é o secretário de governança do VDSE. A partir da ata ou transcrição da revisão de gate [arquivo] e dos artefatos citados [links], preencha o Registro de gate abaixo.
 
@@ -2205,11 +1991,7 @@ Modelo:
 SKILL DO VDSE
 vdse-modelos-de-documento
 
-Skill para Claude que aplica as regras do VDSE ao preencher os seis modelos desta seção. Salve o arquivo SKILL.md na pasta de skills do Claude ou do Claude Code e peça, por exemplo: preencha a hipótese de valor com estas entrevistas e esta planilha.
-
 HARNESS MEDIR
-
-Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
 Abrir o repositório ↗
 Ver no catálogo
@@ -2218,14 +2000,10 @@ Ver no catálogo
 
 ### Modelos de documento
 
-Esta seção reúne os modelos dos documentos que registram as decisões e as evidências de cada etapa. São deliberadamente concisos, pois um documento que não é lido não produz evidência. Os campos entre colchetes devem ser preenchidos pela equipe responsável. Para cada modelo, a seção indica quando usá-lo, quem preenche, exemplos reais de aplicação, um prompt para redigi-lo com apoio de IA, a skill do VDSE e o harness MEDIR para uso com agentes.
-
 POSIÇÃO NO VDSE
 Artefatos exigidos pelas Definitions of Ready e of Done de cada etapa e consultados nas revisões de gate.
 ONDE SE APLICA
-Em toda iniciativa, com detalhamento proporcional ao nível de rigor; podem ser copiados e adaptados ao repositório da equipe.
 POR QUE IMPORTA
-Padronizam o registro de decisões, preservam a memória do produto e oferecem contexto consistente a novos integrantes e a agentes de IA.
 Spec
 
 Descreve o comportamento esperado de uma funcionalidade com critérios de aceite executáveis em Gherkin, os quality attributes, o tratamento de dados pessoais e, quando houver IA, os evals com limiar de liberação. No VDSE, a spec conduz a implementação e é o principal contexto entregue a agentes de código.
@@ -2298,8 +2076,6 @@ ADRs e dependências: ADR-014 (fila de mensagens); provedor de WhatsApp Business
 
 COMO APLICAR EM UM PROMPT
 
-Cole o prompt no Claude ou em outro assistente, anexe os insumos indicados entre colchetes e cole o modelo ao final. O prompt impõe as regras do VDSE: não inventar dados, marcar lacunas como [a medir] e classificar cada indicador como quantitativo ou qualitativo, observado ou inferido. Revise sempre o resultado: o agente redige, a decisão continua humana.
-
 ```
 Você é um engenheiro de especificação no VDSE. A partir da hipótese de valor [colar], do registro de gate do Definir [colar] e das notas da sessão de refinamento [arquivo], redija a Spec abaixo.
 
@@ -2317,11 +2093,7 @@ Modelo:
 SKILL DO VDSE
 vdse-modelos-de-documento
 
-Skill para Claude que aplica as regras do VDSE ao preencher os seis modelos desta seção. Salve o arquivo SKILL.md na pasta de skills do Claude ou do Claude Code e peça, por exemplo: preencha a hipótese de valor com estas entrevistas e esta planilha.
-
 HARNESS MEDIR
-
-Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
 Abrir o repositório ↗
 Ver no catálogo
@@ -2330,14 +2102,10 @@ Ver no catálogo
 
 ### Modelos de documento
 
-Esta seção reúne os modelos dos documentos que registram as decisões e as evidências de cada etapa. São deliberadamente concisos, pois um documento que não é lido não produz evidência. Os campos entre colchetes devem ser preenchidos pela equipe responsável. Para cada modelo, a seção indica quando usá-lo, quem preenche, exemplos reais de aplicação, um prompt para redigi-lo com apoio de IA, a skill do VDSE e o harness MEDIR para uso com agentes.
-
 POSIÇÃO NO VDSE
 Artefatos exigidos pelas Definitions of Ready e of Done de cada etapa e consultados nas revisões de gate.
 ONDE SE APLICA
-Em toda iniciativa, com detalhamento proporcional ao nível de rigor; podem ser copiados e adaptados ao repositório da equipe.
 POR QUE IMPORTA
-Padronizam o registro de decisões, preservam a memória do produto e oferecem contexto consistente a novos integrantes e a agentes de IA.
 ADR
 
 Registra uma decisão de arquitetura significativa, o contexto que a motivou, as alternativas consideradas e as consequências aceitas. O conjunto de ADRs forma a memória técnica do produto e é contexto valioso para novos integrantes e para agentes que alteram o código.
@@ -2394,8 +2162,6 @@ Alternativas consideradas:
 
 COMO APLICAR EM UM PROMPT
 
-Cole o prompt no Claude ou em outro assistente, anexe os insumos indicados entre colchetes e cole o modelo ao final. O prompt impõe as regras do VDSE: não inventar dados, marcar lacunas como [a medir] e classificar cada indicador como quantitativo ou qualitativo, observado ou inferido. Revise sempre o resultado: o agente redige, a decisão continua humana.
-
 ```
 Você é um arquiteto de software no VDSE. Com base na discussão técnica [thread ou ata], nos requisitos não funcionais da spec [colar] e nos ADRs existentes [lista], redija um ADR no modelo abaixo.
 
@@ -2413,11 +2179,7 @@ Modelo:
 SKILL DO VDSE
 vdse-modelos-de-documento
 
-Skill para Claude que aplica as regras do VDSE ao preencher os seis modelos desta seção. Salve o arquivo SKILL.md na pasta de skills do Claude ou do Claude Code e peça, por exemplo: preencha a hipótese de valor com estas entrevistas e esta planilha.
-
 HARNESS MEDIR
-
-Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
 Abrir o repositório ↗
 Ver no catálogo
@@ -2426,14 +2188,10 @@ Ver no catálogo
 
 ### Modelos de documento
 
-Esta seção reúne os modelos dos documentos que registram as decisões e as evidências de cada etapa. São deliberadamente concisos, pois um documento que não é lido não produz evidência. Os campos entre colchetes devem ser preenchidos pela equipe responsável. Para cada modelo, a seção indica quando usá-lo, quem preenche, exemplos reais de aplicação, um prompt para redigi-lo com apoio de IA, a skill do VDSE e o harness MEDIR para uso com agentes.
-
 POSIÇÃO NO VDSE
 Artefatos exigidos pelas Definitions of Ready e of Done de cada etapa e consultados nas revisões de gate.
 ONDE SE APLICA
-Em toda iniciativa, com detalhamento proporcional ao nível de rigor; podem ser copiados e adaptados ao repositório da equipe.
 POR QUE IMPORTA
-Padronizam o registro de decisões, preservam a memória do produto e oferecem contexto consistente a novos integrantes e a agentes de IA.
 Caso de eval
 
 Define um teste repetível para comportamento de IA: a entrada, o resultado esperado, quem avalia e o critério objetivo de sucesso. O conjunto de casos forma o eval da funcionalidade e o seu limiar de liberação decide se uma versão, ou uma troca de modelo, pode ir para produção.
@@ -2476,8 +2234,6 @@ Origem: falha real (incidente INC-2291, classificado como P3 pelo agente)
 
 COMO APLICAR EM UM PROMPT
 
-Cole o prompt no Claude ou em outro assistente, anexe os insumos indicados entre colchetes e cole o modelo ao final. O prompt impõe as regras do VDSE: não inventar dados, marcar lacunas como [a medir] e classificar cada indicador como quantitativo ou qualitativo, observado ou inferido. Revise sempre o resultado: o agente redige, a decisão continua humana.
-
 ```
 Você é um engenheiro de avaliação no VDSE. A partir da spec [colar], dos traces com falha [anexos] e da lista de riscos [colar], proponha casos de eval no modelo abaixo.
 
@@ -2495,11 +2251,7 @@ Modelo:
 SKILL DO VDSE
 vdse-modelos-de-documento
 
-Skill para Claude que aplica as regras do VDSE ao preencher os seis modelos desta seção. Salve o arquivo SKILL.md na pasta de skills do Claude ou do Claude Code e peça, por exemplo: preencha a hipótese de valor com estas entrevistas e esta planilha.
-
 HARNESS MEDIR
-
-Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
 Abrir o repositório ↗
 Ver no catálogo
@@ -2508,14 +2260,10 @@ Ver no catálogo
 
 ### Modelos de documento
 
-Esta seção reúne os modelos dos documentos que registram as decisões e as evidências de cada etapa. São deliberadamente concisos, pois um documento que não é lido não produz evidência. Os campos entre colchetes devem ser preenchidos pela equipe responsável. Para cada modelo, a seção indica quando usá-lo, quem preenche, exemplos reais de aplicação, um prompt para redigi-lo com apoio de IA, a skill do VDSE e o harness MEDIR para uso com agentes.
-
 POSIÇÃO NO VDSE
 Artefatos exigidos pelas Definitions of Ready e of Done de cada etapa e consultados nas revisões de gate.
 ONDE SE APLICA
-Em toda iniciativa, com detalhamento proporcional ao nível de rigor; podem ser copiados e adaptados ao repositório da equipe.
 POR QUE IMPORTA
-Padronizam o registro de decisões, preservam a memória do produto e oferecem contexto consistente a novos integrantes e a agentes de IA.
 Post-mortem
 
 Analisa um incidente sem atribuir culpa a pessoas: o que aconteceu, qual foi o impacto, por que o sistema permitiu a falha e quais ações evitam a repetição. No VDSE, cada post-mortem alimenta os ciclos de aprendizado contínuo e gera novos testes de regressão e casos de eval.
@@ -2571,8 +2319,6 @@ Revisão das ações em: 10 dez. 2026
 
 COMO APLICAR EM UM PROMPT
 
-Cole o prompt no Claude ou em outro assistente, anexe os insumos indicados entre colchetes e cole o modelo ao final. O prompt impõe as regras do VDSE: não inventar dados, marcar lacunas como [a medir] e classificar cada indicador como quantitativo ou qualitativo, observado ou inferido. Revise sempre o resultado: o agente redige, a decisão continua humana.
-
 ```
 Você é o facilitador de post-mortem do VDSE. A partir dos logs e traces [anexos], da linha do tempo do canal de incidente [exportação] e das métricas de impacto [painel], redija o Post-mortem abaixo.
 
@@ -2590,11 +2336,7 @@ Modelo:
 SKILL DO VDSE
 vdse-modelos-de-documento
 
-Skill para Claude que aplica as regras do VDSE ao preencher os seis modelos desta seção. Salve o arquivo SKILL.md na pasta de skills do Claude ou do Claude Code e peça, por exemplo: preencha a hipótese de valor com estas entrevistas e esta planilha.
-
 HARNESS MEDIR
-
-Para executar os modelos com agentes de código, o harness MEDIR, desenvolvido pelo autor, reúne o protocolo AGENTS.md, o CLAUDE.md e modelos como contrato de tarefa e modelo de skill na pasta playbook. O ciclo Mapear, Equipar, Delegar, Inspecionar e Reforçar organiza a delegação e a verificação do trabalho dos agentes.
 
 Abrir o repositório ↗
 Ver no catálogo
@@ -3508,7 +3250,7 @@ Abrir referência ↗
 [90]
 ### Glossário
 
-O glossário é comum às três partes do VDSE: framework, playbook e escala de maturidade. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
+O glossário é comum às quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
 
 ADR · Architecture Decision Record. Registro curto de uma decisão de arquitetura, seu contexto e suas consequências. ↩ voltar
 Agente de IA · Sistema baseado em modelo de linguagem que planeja e executa ações com ferramentas para atingir um objetivo, sob limites definidos. ↩ voltar
@@ -3689,7 +3431,7 @@ Links verificados em 30 de novembro de 2026. O link ↩ volta ao item do catálo
 - Placar público. SWE-bench Leaderboards. ↩
 - Placar público. Terminal-Bench. ↩
 
-Playbook VDSE para equipes de desenvolvimento e qualidade. Versão 1.3, novembro de 2026. Parte do framework Value-Driven Software Engineering e da Escala de maturidade.
+Playbook VDSE para equipes de desenvolvimento e qualidade. Versão 1.4, dezembro de 2026. Parte do framework Value-Driven Software Engineering e da Escala de maturidade.
 
 Fernando “Teco” Sodré | Opinião
 tecofernandosodre.substack.com
@@ -3710,7 +3452,7 @@ Value-Driven Software Engineering · Maturidade
 
 Cinco níveis e doze dimensões, do critério de aceite à hospedagem, com os documentos, as práticas e as normas exigidos em cada nível.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.3, novembro de 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Versão 1.4, dezembro de 2026
 
 NÍVEL 1 DE 5
 Inicial
@@ -3837,6 +3579,7 @@ Desenvolvimento e produção misturados. Servidores configurados à mão.
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
 
@@ -3848,6 +3591,11 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POP-02 Codificação e revisão ↗
+POP-03 Gestão de mudanças ↗
+POP-04 Pipeline de CI/CD ↗
+POP-05 Release e reversão ↗
+POP-06 Fluxo ↗
 09 · DIMENSÃO
 Observabilidade e operação
 
@@ -3893,8 +3641,6 @@ Green Software [29]
 **NÍVEL 2 Incluído ✓ Gerenciado Práticas por projeto**
 
 ### Níveis de maturidade
-
-Esta seção descreve o que cada nível exige em cada uma das doze dimensões. Cada cartão apresenta os documentos e as práticas requeridos naquele degrau e as normas e referências que passam a valer. Referências em tom escuro já são exigidas no nível selecionado; as claras entram em níveis superiores. Descrições completas estão nas referências do Playbook. Cada nível pressupõe o atendimento integral dos anteriores. Selecione um nível.
 
 POSIÇÃO NO VDSE
 Leitura horizontal da escala: todas as dimensões em um mesmo nível.
@@ -3985,6 +3731,7 @@ Desenvolvimento, homologação e produção separados. Configuração por variá
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
 
@@ -3996,6 +3743,11 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POP-02 Codificação e revisão ↗
+POP-03 Gestão de mudanças ↗
+POP-04 Pipeline de CI/CD ↗
+POP-05 Release e reversão ↗
+POP-06 Fluxo ↗
 09 · DIMENSÃO
 Observabilidade e operação
 
@@ -4041,8 +3793,6 @@ Green Software [29]
 **NÍVEL 3 Selecionado Definido Padrão da organização**
 
 ### Níveis de maturidade
-
-Esta seção descreve o que cada nível exige em cada uma das doze dimensões. Cada cartão apresenta os documentos e as práticas requeridos naquele degrau e as normas e referências que passam a valer. Referências em tom escuro já são exigidas no nível selecionado; as claras entram em níveis superiores. Descrições completas estão nas referências do Playbook. Cada nível pressupõe o atendimento integral dos anteriores. Selecione um nível.
 
 POSIÇÃO NO VDSE
 Leitura horizontal da escala: todas as dimensões em um mesmo nível.
@@ -4133,6 +3883,7 @@ Infraestrutura como código. Ambientes reproduzíveis. Dados de homologação an
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
 
@@ -4144,6 +3895,11 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POP-02 Codificação e revisão ↗
+POP-03 Gestão de mudanças ↗
+POP-04 Pipeline de CI/CD ↗
+POP-05 Release e reversão ↗
+POP-06 Fluxo ↗
 09 · DIMENSÃO
 Observabilidade e operação
 
@@ -4189,8 +3945,6 @@ Green Software [29]
 **NÍVEL 4 Medido Decisões por métricas**
 
 ### Níveis de maturidade
-
-Esta seção descreve o que cada nível exige em cada uma das doze dimensões. Cada cartão apresenta os documentos e as práticas requeridos naquele degrau e as normas e referências que passam a valer. Referências em tom escuro já são exigidas no nível selecionado; as claras entram em níveis superiores. Descrições completas estão nas referências do Playbook. Cada nível pressupõe o atendimento integral dos anteriores. Selecione um nível.
 
 POSIÇÃO NO VDSE
 Leitura horizontal da escala: todas as dimensões em um mesmo nível.
@@ -4281,6 +4035,7 @@ Ambientes efêmeros por pull request. Paridade entre homologação e produção.
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
 
@@ -4292,6 +4047,11 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POP-02 Codificação e revisão ↗
+POP-03 Gestão de mudanças ↗
+POP-04 Pipeline de CI/CD ↗
+POP-05 Release e reversão ↗
+POP-06 Fluxo ↗
 09 · DIMENSÃO
 Observabilidade e operação
 
@@ -4337,8 +4097,6 @@ Green Software [29]
 **NÍVEL 5 Otimizado Melhoria por evidência**
 
 ### Níveis de maturidade
-
-Esta seção descreve o que cada nível exige em cada uma das doze dimensões. Cada cartão apresenta os documentos e as práticas requeridos naquele degrau e as normas e referências que passam a valer. Referências em tom escuro já são exigidas no nível selecionado; as claras entram em níveis superiores. Descrições completas estão nas referências do Playbook. Cada nível pressupõe o atendimento integral dos anteriores. Selecione um nível.
 
 POSIÇÃO NO VDSE
 Leitura horizontal da escala: todas as dimensões em um mesmo nível.
@@ -4429,6 +4187,7 @@ Plataforma interna de autoatendimento. Redundância por zonas ou regiões confor
 NORMAS E REFERÊNCIAS
 Twelve-Factor [19]
 ISO 22301 [38]
+POP-01 Ambientes ↗
 08 · DIMENSÃO
 Integração, entrega e release
 
@@ -4440,6 +4199,11 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+POP-02 Codificação e revisão ↗
+POP-03 Gestão de mudanças ↗
+POP-04 Pipeline de CI/CD ↗
+POP-05 Release e reversão ↗
+POP-06 Fluxo ↗
 09 · DIMENSÃO
 Observabilidade e operação
 
@@ -4508,7 +4272,6 @@ Entra neste nível:
 Definition of Done [4]
 3
 NÍVEL 3 · DEFINIDO
-Product Brief e hipótese de valor por iniciativa. Critérios de aceite em Gherkin. DoR e DoD padronizados. Registro de gates.
 Entra neste nível:
 Gherkin [3]
 4
@@ -4516,7 +4279,6 @@ NÍVEL 4 · MEDIDO
 OKRs ligados à baseline. Rastreabilidade de spec a teste e a métrica. Critérios de aceite executados no pipeline.
 5
 NÍVEL 5 · OTIMIZADO
-Specs executáveis que conduzem humanos e agentes. Experimentos contínuos com decisão registrada. Portfólio gerido por evidência.
 
 **02 · DIMENSÃO Arquitetura e documentação Como as decisões estruturais são tomadas, registradas e mantidas legíveis para pessoas e agentes.**
 
@@ -4531,14 +4293,12 @@ NÍVEL 2 · GERENCIADO
 README por repositório. Diagrama de contexto. Decisões registradas em atas.
 3
 NÍVEL 3 · DEFINIDO
-Diagramas C4 de contexto e contêineres. ADRs. Documentação de arquitetura em arc42 resumido. Quality attributes registrados.
 Entra neste nível:
 C4 model [5]
 arc42 [6]
 ADR [7]
 4
 NÍVEL 4 · MEDIDO
-Documentação como código, versionada e revisada em pull request. Verificações automáticas dos quality attributes. Catálogo de serviços e APIs.
 5
 NÍVEL 5 · OTIMIZADO
 Documentação viva, validada no pipeline. Contexto de repositório legível por agentes. Revisão periódica de arquitetura.
@@ -4569,7 +4329,6 @@ NÍVEL 4 · MEDIDO
 Tokens compartilhados entre design e código. Testes visuais de regressão. Métricas HEART por jornada.
 5
 NÍVEL 5 · OTIMIZADO
-Design system gerido como produto, com versionamento, contribuição e adoção medida. Componentes prontos para uso por agentes.
 
 **04 · DIMENSÃO Qualidade e testes automatizados Como o comportamento do software é verificado, da conferência manual à suíte automatizada e aos evals.**
 
@@ -4581,12 +4340,10 @@ Nível selecionado
 Testes manuais no fim. Sem suíte de regressão.
 2
 NÍVEL 2 · GERENCIADO
-Testes de unidade nos módulos críticos. Revisão de código com guia escrito. Plano de testes por release. Registro de defeitos com severidade.
 Entra neste nível:
 Guia de revisão de código [49]
 3
 NÍVEL 3 · DEFINIDO
-Pirâmide de testes. Testes de aceite, integração e contrato automatizados. Análise estática de código no pipeline. Testes de carga antes de releases críticos. Acessibilidade automatizada. Quality gates no pipeline.
 Entra neste nível:
 Pirâmide de testes [11]
 ISO/IEC/IEEE 29119 [51]
@@ -4595,13 +4352,11 @@ JMeter (exemplo) [53]
 axe-core [54]
 4
 NÍVEL 4 · MEDIDO
-Testes de stress, pico e soak com metas definidas. Testes de mutação nos módulos críticos. Medidas de qualidade de código segundo a ISO/IEC 5055. Controle de testes instáveis. Taxa de retrabalho acompanhada.
 Entra neste nível:
 ISO/IEC 5055 [48]
 Testes de mutação [50]
 5
 NÍVEL 5 · OTIMIZADO
-Testes e evals mantidos com apoio de agentes, sob revisão. Testes em produção com feature flags. Defeito escapado vira teste.
 
 **05 · DIMENSÃO Segurança da informação Como ameaças são identificadas, prevenidas e testadas ao longo do ciclo e da cadeia de suprimentos.**
 
@@ -4618,7 +4373,6 @@ Entra neste nível:
 CIS Controls [42]
 3
 NÍVEL 3 · DEFINIDO
-Threat model nas iniciativas de rigor 2 e 3. SAST com regras que cobrem a CWE Top 25. DAST automatizado em homologação. Requisitos do OWASP ASVS nível 1. Controles da ISO/IEC 27002 selecionados. Prazos para corrigir vulnerabilidades.
 Entra neste nível:
 ISO/IEC 27002 [41]
 CWE Top 25 [43]
@@ -4626,7 +4380,6 @@ OWASP ASVS [12]
 ZAP (DAST) [46]
 4
 NÍVEL 4 · MEDIDO
-Pentest periódico, de preferência por terceiros, seguindo o OWASP WSTG ou o NIST SP 800-115. OWASP ASVS nível 2 em sistemas críticos. SBOM por release e Scorecard nas dependências. Riscos de segurança geridos pela ISO/IEC 27005. Autoavaliação OWASP SAMM.
 Entra neste nível:
 OWASP WSTG [44]
 NIST SP 800-115 [45]
@@ -4661,12 +4414,10 @@ Entra neste nível:
 RIPD [18]
 4
 NÍVEL 4 · MEDIDO
-Minimização e retenção automatizadas. Registro de consentimentos. Resposta a incidentes testada. Gestão de privacidade estruturada pela ISO/IEC 27701.
 Entra neste nível:
 ISO/IEC 27701 [40]
 5
 NÍVEL 5 · OTIMIZADO
-Privacidade verificada no pipeline: classificação de dados e bloqueio de dados pessoais em logs e no contexto de agentes. Auditoria contínua.
 
 **07 · DIMENSÃO Ambientes e hospedagem Como os ambientes de desenvolvimento, homologação e produção são criados, separados e mantidos.**
 
@@ -4686,12 +4437,10 @@ Entra neste nível:
 Twelve-Factor [19]
 4
 NÍVEL 4 · MEDIDO
-Ambientes efêmeros por pull request. Paridade entre homologação e produção. Backups testados com RPO e RTO definidos. Plano de continuidade alinhado à ISO 22301 nos serviços críticos.
 Entra neste nível:
 ISO 22301 [38]
 5
 NÍVEL 5 · OTIMIZADO
-Plataforma interna de autoatendimento. Redundância por zonas ou regiões conforme a criticidade. Sandbox isolado para agentes.
 
 **08 · DIMENSÃO Integração, entrega e release Como o código passa da integração à produção com segurança, frequência e possibilidade de reversão.**
 
@@ -4735,7 +4484,6 @@ NÍVEL 2 · GERENCIADO
 Logs centralizados. Monitoramento de disponibilidade. Contato de plantão definido.
 3
 NÍVEL 3 · DEFINIDO
-Métricas, logs e traces com OpenTelemetry. Quatro sinais de ouro nos serviços e métodos RED e USE. Runbooks. SLOs nos serviços críticos. Gestão de incidentes.
 Entra neste nível:
 OpenTelemetry [23]
 Sinais de ouro [55]
@@ -4749,7 +4497,6 @@ Entra neste nível:
 Post-mortem [25]
 5
 NÍVEL 5 · OTIMIZADO
-Detecção e remediação assistidas. Experimentos de engenharia do caos. Observabilidade de agentes: decisões, ferramentas e custo rastreados.
 Entra neste nível:
 Engenharia do caos [58]
 
@@ -4769,7 +4516,6 @@ NÍVEL 3 · DEFINIDO
 Baseline por iniciativa. Plano de instrumentação na spec. Dicionário de dados.
 4
 NÍVEL 4 · MEDIDO
-Painéis de valor, usuário, engenharia e confiança. Custo unitário de operação por transação, tempo ou tokens. Qualidade de dados monitorada. Experimentos com rigor estatístico.
 Entra neste nível:
 HEART [26]
 5
@@ -4789,19 +4535,16 @@ NÍVEL 2 · GERENCIADO
 Política de uso de IA. Ferramentas aprovadas. Nenhum dado sensível em ferramentas externas.
 3
 NÍVEL 3 · DEFINIDO
-Contexto de repositório para agentes. Permissões definidas. Revisão humana obrigatória. Evals em produtos com IA, com um framework aberto como o Inspect. Riscos do OWASP Top 10 para LLM tratados. Harness escolhido pelos critérios do Playbook.
 Entra neste nível:
 OWASP Top 10 para LLM [16]
 Inspect (evals) [59]
 4
 NÍVEL 4 · MEDIDO
-Harness com sensores e limites. Métricas agênticas: sucesso, custo, intervenções. Riscos de IA avaliados pelo NIST AI RMF e pela ISO/IEC 23894.
 Entra neste nível:
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 5
 NÍVEL 5 · OTIMIZADO
-Portfólio de agentes governado. Evals de regressão a cada troca de modelo. Auditoria de decisões automatizadas. Sistema de gestão de IA alinhado à ISO/IEC 42001.
 Entra neste nível:
 ISO/IEC 42001 [37]
 
@@ -4818,12 +4561,10 @@ NÍVEL 2 · GERENCIADO
 Custo por projeto visível. Responsáveis definidos.
 3
 NÍVEL 3 · DEFINIDO
-Gates registrados. Registro de riscos por produto segundo a ISO 31000. Custo unitário por produto. Níveis de rigor aplicados.
 Entra neste nível:
 ISO 31000 [34]
 4
 NÍVEL 4 · MEDIDO
-FinOps com metas por produto. Programa de cibersegurança mapeado ao NIST CSF 2.0. Intensidade de carbono medida. Revisão periódica de portfólio.
 Entra neste nível:
 NIST CSF 2.0 [39]
 FinOps [28]
@@ -4857,6 +4598,9 @@ Para quê. Servir clientes reais dentro dos SLOs.
 Dados. Reais, protegidos, com backup testado.
 Quem acessa. Operação, com acesso mínimo, nominal e registrado.
 Como o código chega. Só pelo pipeline, após o gate, com canário e rollback.
+
+O procedimento que transforma estes requisitos em passos e evidências para auditoria é o POP-01 Ambientes.
+
 ### Autoavaliação
 
 A autoavaliação permite que a própria equipe estime sua maturidade em cada uma das doze dimensões. Um nível só deve ser marcado quando todos os documentos e práticas a ele associados existem de fato. A página calcula a maturidade efetiva e os níveis de rigor que a equipe pode assumir. Nenhuma informação é armazenada ou enviada.
@@ -4898,7 +4642,7 @@ IA e agentes
 Governança
 ### Glossário
 
-O glossário é comum às três partes do VDSE: framework, playbook e escala de maturidade. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
+O glossário é comum às quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
 
 ADR · Architecture Decision Record. Registro curto de uma decisão de arquitetura, seu contexto e suas consequências. ↩ voltar
 Agente de IA · Sistema baseado em modelo de linguagem que planeja e executa ações com ferramentas para atingir um objetivo, sob limites definidos. ↩ voltar
@@ -5048,7 +4792,1268 @@ Links verificados em 30 de novembro de 2026. O link ↩ volta ao primeiro trecho
 - Principles of Chaos. Principles of Chaos Engineering. ↩
 - UK AI Security Institute. Inspect, framework de avaliação de LLMs. ↩
 
-Escala de maturidade VDSE. Versão 1.3, novembro de 2026. Parte do framework Value-Driven Software Engineering e do Playbook para equipes.
+Escala de maturidade VDSE. Versão 1.4, dezembro de 2026. Parte do framework Value-Driven Software Engineering e do Playbook para equipes.
+
+Fernando “Teco” Sodré | Opinião
+tecofernandosodre.substack.com
+@teco_sodre
+Contato: tecosodre@aboutdigital.com.br
+© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Todos os direitos reservados.
+
+
+---
+
+# Procedimentos VDSE · POPs e evidências para auditoria
+
+URL: https://vdse.aboutdigital.com.br/procedimentos.html
+
+VALUE-DRIVEN SOFTWARE ENGINEERING · PROCEDIMENTOS
+## Procedimentos operacionais padrão para engenharia de software
+
+Seis procedimentos, um por processo, que transformam as exigências da escala de maturidade em passos, registros e evidências. Cada passo indica a norma e a cláusula ou o controle a que atende e o nível a partir do qual é exigido.
+
+POP-01
+Ambientes
+POP-02
+Codificação e revisão
+POP-03
+Gestão de mudanças
+POP-04
+Pipeline de CI/CD
+POP-05
+Release e reversão
+POP-06
+Fluxo upstream e downstream
+
+A escala de maturidade diz o que se espera em cada nível, e o Playbook descreve como a equipe trabalha. Esta parte trata de como comprovar: quais registros cada procedimento gera e quais requisitos de norma esses registros ajudam a demonstrar. Ela se dirige a departamentos de qualidade, auditoria interna, tech leads e gestores de TI.
+
+POSIÇÃO NO VDSE
+Quarta parte do VDSE. Liga as dimensões 07 e 08 da escala de maturidade aos rituais e modelos do Playbook e às métricas do Framework.
+ONDE SE APLICA
+Em empresas que precisam demonstrar controle de ambientes, código, mudanças e entregas a departamentos de qualidade, auditorias internas, clientes ou organismos de certificação.
+POR QUE IMPORTA
+Cada passo gera um registro verificável. Isso reduz o esforço de preparar auditorias e liga a evidência de processo à evidência de valor que o VDSE já pede.
+AVISO SOBRE CERTIFICAÇÃO
+### Os procedimentos geram evidências. A certificação depende da empresa e de um organismo certificador.
+
+Os POPs do VDSE ajudam a produzir as evidências que auditorias e avaliações pedem. Eles não certificam a empresa, não garantem conformidade e não equivalem a nenhum nível de ISO, CMMI ou MPS.BR. A certificação em normas como a ISO 9001 e a ISO/IEC 27001 avalia o sistema de gestão da organização e é concedida por organismos de certificação independentes; a própria ISO não realiza certificação[1]. A maturidade de processos é avaliada por outros modelos, como a família ISO/IEC 33000[8], o CMMI[10] e o MPS.BR[11], cada um com regras próprias de avaliação.
+
+### Como ler
+
+Cada POP cobre um processo e organiza as exigências por nível de maturidade. Uma empresa costuma estar em níveis diferentes conforme o processo, por exemplo no nível 3 em entrega e no nível 1 em observabilidade, e por isso a leitura começa pelo processo. O nível 1 é a situação de partida e não tem procedimento: as exigências começam no nível 2.
+
+-
+1
+Escolha o processo
+Abra o POP do processo que será auditado ou melhorado: ambientes, codificação, mudanças, pipeline, release ou fluxo.
+-
+2
+Identifique o nível
+Use a autoavaliação da escala para saber o nível da empresa na dimensão ligada ao POP.
+-
+3
+Aplique e comprove
+Cumpra as exigências até esse nível e guarde os registros indicados. As exigências dos níveis acima formam o plano de evolução.
+NÍVEL DA EMPRESA NO PROCESSO
+Selecione o nível para destacar, em todos os POPs, o que já é exigido e o que vem no próximo nível.
+
+Os itens marcados com “◇ recomendado” detalham, em nível operacional, o que a escala de maturidade pede, mas ainda não constam dela: são recomendações, que serão propostas na próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado. Na matriz de cada POP, o nível dos passos ligados a esses itens também é recomendado.
+
+#### Relação indicativa com outros modelos
+
+A tabela aproxima os níveis do VDSE dos níveis de maturidade do CMMI e do MPS.BR, que vai do G ao A[11]. A relação é indicativa e não representa equivalência oficial: a classificação em cada modelo depende de avaliação formal segundo as regras desse modelo.
+
+NÍVEL DO VDSE	PROCEDIMENTOS	NÍVEL DO CMMI (INDICATIVO)	NÍVEL DO MPS.BR (INDICATIVO)
+1 · Inicial	Situação de partida, sem POP	1	Antes do G
+2 · Gerenciado	Exigências do nível 2	2	G e F
+3 · Definido	Exigências do nível 3	3	E, D e C
+4 · Medido	Exigências do nível 4	4	B
+5 · Otimizado	Exigências do nível 5	5	A
+### Os seis procedimentos
+
+Cada procedimento segue a mesma estrutura: objetivo, escopo, papéis, entradas, passos, critérios de saída, exigências por nível, registros e evidências, indicadores e matriz de rastreabilidade. Os modelos de documento citados estão na seção Modelos.
+
+POP-01 · DIMENSÃO 07 · AMBIENTES E HOSPEDAGEM
+#### Ambientes
+Ver a dimensão na escala ↗
+
+Objetivo. Manter os ambientes de desenvolvimento, homologação e produção separados, reproduzíveis e com dados adequados à finalidade de cada um, para que toda mudança seja testada sem expor clientes e dados reais.
+
+Escopo. Todos os ambientes que executam código do produto, inclusive ambientes efêmeros e sandboxes de agentes, em infraestrutura própria ou em nuvem.
+
+EXECUTA
+Engenharia de plataforma ou a própria equipe de produto.
+APROVA
+Tech lead e responsável por segurança da informação.
+AUDITA
+Qualidade ou auditoria interna.
+ENTRADAS
+Inventário de ambientes; Política de acesso por papel; Classificação de dados da dimensão 06 da escala; Metas de RPO e RTO, nos serviços críticos.
+PASSOS
+-
+1
+Inventariar. Registrar cada ambiente com finalidade, responsável, quem acessa e que tipo de dado contém.
+-
+2
+Separar e restringir. Manter produção com acesso mínimo, nominal e registrado. Escrita em produção fora do pipeline exige registro de exceção.
+-
+3
+Configurar por variáveis. Manter configuração em variáveis de ambiente e segredos em cofre, nunca no código[17].
+-
+4
+Provisionar por código. Criar ambientes a partir de definições versionadas e revisadas em pull request, como qualquer outra mudança.
+-
+5
+Preparar dados de teste. Usar dados sintéticos ou anonimizados. Dado de produção fora de produção exige aprovação registrada e mascaramento.
+-
+6
+Verificar paridade. Comparar versões de runtime, configuração e dependências entre homologação e produção antes de releases relevantes.
+-
+7
+Testar a recuperação. Restaurar backups e medir o tempo de recuperação contra as metas de RPO e RTO.
+-
+8
+Revisar e corrigir. Conferir inventário, acessos e divergências no período definido e abrir ação corretiva para cada desvio.
+
+Critérios de saída. Inventário atualizado e com responsável por ambiente; Revisão de acessos registrada no período; Nenhuma divergência de paridade sem registro; Teste de restauração dentro das metas, a partir do nível 4.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Desenvolvimento, homologação e produção separados
+- Configuração por variáveis de ambiente
+- Acesso a produção por papel, nominal e registrado
+- Inventário de ambientes com responsável ◇ recomendado
+Nível 3 · Definido
+EXIGIDO
+- Infraestrutura como código, revisada em pull request
+- Ambientes reproduzíveis
+- Dados de homologação anonimizados
+- Princípios Twelve-Factor
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- Ambientes efêmeros por pull request
+- Paridade entre homologação e produção verificada
+- Backups testados com RPO e RTO definidos
+- Plano de continuidade alinhado à ISO 22301 nos serviços críticos
+Nível 5 · Otimizado
+PLANO
+- Plataforma interna de autoatendimento
+- Redundância por zonas ou regiões conforme a criticidade
+- Sandbox isolado para agentes, com permissões e registros próprios
+REGISTROS E EVIDÊNCIAS
+- Inventário de ambientes. Lista datada com finalidade, responsável, acesso e classe de dados.
+- Definições de infraestrutura. Histórico do repositório com revisão em pull request.
+- Revisão de acessos. Registro periódico de quem tem acesso e das remoções feitas.
+- Uso de dados de produção. Aprovação registrada e evidência de mascaramento.
+- Relatório de paridade. Comparação entre homologação e produção por release relevante.
+- Teste de restauração. Data, tempo medido e comparação com RPO e RTO.
+INDICADORES
+- Escritas em produção fora do pipeline (meta zero)
+- Divergências de paridade por release
+- Tempo para criar um ambiente completo
+- Resultado do último teste de restauração contra RPO e RTO
+
+Normas de referência. ISO/IEC 27002:2022, controles 5.3, 8.9, 8.13, 8.31 e 8.33[4]; ISO/IEC 27001:2022, anexo A[3]; ISO 22301:2019, nos serviços críticos[9]; ISO/IEC 20000-1:2018, cláusula 8.7.2[7].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Inventariar	Inventário de ambientes	ISO/IEC 27002 8.9 (gestão de configuração) · ISO 9001 7.5 (informação documentada)	Nível 2
+2. Separar e restringir	Revisão de acessos	ISO/IEC 27002 5.3 (segregação de funções) e 8.31 (separação de ambientes)	Nível 2
+3. Configurar por variáveis	Definição de variáveis e cofre de segredos	ISO/IEC 27002 8.9	Nível 2
+4. Provisionar por código	Histórico das definições de infraestrutura	ISO/IEC 27002 8.9 e 8.32 (gestão de mudanças)	Nível 3
+5. Preparar dados de teste	Aprovação e evidência de mascaramento	ISO/IEC 27002 8.33 (informação de teste)	Nível 3
+6. Verificar paridade	Relatório de paridade	ISO/IEC 27002 8.31	Nível 4
+7. Testar a recuperação	Relatório de teste de restauração	ISO/IEC 27002 8.13 (cópias de segurança) · ISO 22301 · ISO/IEC 20000-1 8.7.2	Nível 4
+8. Revisar e corrigir	Ação corretiva registrada	ISO 9001 10.2 (não conformidade e ação corretiva)	Nível 2
+
+Modelos. Inventário de ambientes · Modelo de POP · Ambientes e hospedagem, na escala
+
+POP-02 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
+#### Codificação e revisão
+Ver a dimensão na escala ↗
+
+Objetivo. Garantir que todo código integrado ao tronco siga os padrões da equipe e tenha sido revisado por pessoa diferente do autor, com a revisão registrada na plataforma de desenvolvimento.
+
+Escopo. Código de produto, infraestrutura como código, definições de pipeline e mudanças produzidas por agentes de código.
+
+EXECUTA
+Autor da mudança, pessoa ou agente sob supervisão.
+APROVA
+Revisor designado, diferente do autor; donos do código nas áreas críticas.
+AUDITA
+Qualidade.
+ENTRADAS
+Guia de codificação da equipe; Checklist de revisão; Spec com critérios de aceite; Regras de análise estática.
+PASSOS
+-
+1
+Abrir branch curto. Criar branch de vida curta a partir do tronco, ligado a um item de backlog ou a uma CR[18].
+-
+2
+Implementar. Seguir o guia de codificação e as regras de codificação segura. Agentes de código recebem o guia e a spec como contexto.
+-
+3
+Verificar antes do pedido. Rodar lint, testes de unidade, análise estática e varredura de segredos.
+-
+4
+Abrir o pull request. Usar o modelo do VDSE: objetivo, item ligado, classe da mudança, riscos, testes e evidências[24].
+-
+5
+Revisar. O revisor aplica o checklist e registra comentários e aprovação na plataforma[23]. Código produzido por agente tem revisão humana obrigatória.
+-
+6
+Resolver e aprovar. O autor responde aos comentários. A proteção de branch impede merge sem aprovação e sem verificações verdes.
+-
+7
+Integrar. Fazer o merge no tronco e remover o branch.
+
+Critérios de saída. Aprovação registrada por pessoa diferente do autor; Verificações obrigatórias verdes; Item de backlog ou CR vinculado; Branch removido após o merge.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Controle de versão com revisão de código
+- Guia de revisão escrito
+- Segredos fora do código
+- Aprovação de pessoa diferente do autor antes do merge ◇ recomendado
+Nível 3 · Definido
+EXIGIDO
+- Trunk-based development, com branches de vida curta
+- Análise estática no pipeline, com regras que cobrem a CWE Top 25
+- Revisão humana obrigatória para código de agentes
+- Modelo de pull request padrão da organização e proteção de branch ◇ recomendado
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- Medidas de qualidade de código segundo a ISO/IEC 5055
+- Testes de mutação nos módulos críticos
+- Tempo de revisão e tamanho de pull request acompanhados ◇ recomendado
+Nível 5 · Otimizado
+PLANO
+- Testes e evals mantidos com apoio de agentes, sob revisão
+- Regras do guia de codificação verificadas automaticamente no pipeline ◇ recomendado
+REGISTROS E EVIDÊNCIAS
+- Histórico de commits. Autor, data e mensagem de cada mudança.
+- Pull request. Descrição pelo modelo, comentários, aprovação e verificações.
+- Proteção de branch. Configuração que exige aprovação e verificações antes do merge.
+- Relatório de análise estática. Alertas encontrados e tratamento dado.
+INDICADORES
+- Pull requests com aprovação de terceiro (meta 100%)
+- Tempo até a primeira revisão
+- Tamanho médio do pull request
+- Defeitos encontrados na revisão comparados aos escapados para produção
+
+Normas de referência. ISO/IEC 27002:2022, controles 5.3, 8.4 e 8.28[4]; ISO 9001:2026, cláusula 8.3.4[2]; ISO/IEC/IEEE 12207:2026, processos 6.4.7 e 6.4.9[6]; CWE Top 25[27].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Abrir branch curto	Branch ligado a item ou CR	ISO/IEC/IEEE 12207 6.3.5 (gestão de configuração)	Nível 3
+2. Implementar	Commits atribuídos ao autor	ISO/IEC 27002 8.28 (codificação segura) e 8.4 (acesso ao código-fonte)	Nível 2
+3. Verificar antes do pedido	Relatórios de lint, testes e análise estática	ISO/IEC 27002 8.28 · ISO/IEC/IEEE 12207 6.4.9 (verificação)	Nível 3
+4. Abrir o pull request	Pull request preenchido pelo modelo	ISO 9001 7.5 (informação documentada)	Nível 3
+5. Revisar	Comentários e aprovação na plataforma	ISO/IEC 27002 5.3 (segregação de funções) · ISO 9001 8.3.4 (controles de projeto e desenvolvimento)	Nível 2
+6. Resolver e aprovar	Configuração de proteção de branch	ISO/IEC 27002 8.4 e 8.32	Nível 3
+7. Integrar	Merge registrado no tronco	ISO/IEC/IEEE 12207 6.4.7 (implementação)	Nível 2
+
+Modelos. Modelo de pull request · Checklist de revisão de código · Definition of Done por nível · Spec e ADR, no Playbook
+
+POP-03 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
+#### Gestão de mudanças
+Ver a dimensão na escala ↗
+
+Objetivo. Garantir que toda mudança em produção seja registrada, classificada, avaliada quanto a impacto e risco, aprovada por quem tem autoridade e reversível.
+
+Escopo. Mudanças de código, configuração, infraestrutura, dados e modelos de IA que afetam produção, inclusive mudanças emergenciais.
+
+EXECUTA
+Equipe responsável pelo serviço, a partir da CR aberta pelo solicitante.
+APROVA
+Revisor par nas mudanças de baixo risco; responsável pelo serviço nas de alto risco. O comitê de mudanças coordena mudanças entre equipes.
+AUDITA
+Qualidade ou auditoria interna.
+ENTRADAS
+Classes de mudança e critérios de risco publicados; Pull request ou CR; Plano de rollback; Calendário de mudanças, quando houver dependência entre equipes.
+PASSOS
+-
+1
+Registrar. Abrir a CR, ou usar o próprio pull request como registro, com descrição, motivo e item ligado.
+-
+2
+Classificar. Enquadrar a mudança como padrão (pré-aprovada, de baixo risco e repetível), normal ou emergencial, segundo critérios publicados.
+-
+3
+Avaliar impacto e risco. Indicar serviços, dados, usuários, segurança e dependências afetados e, se necessário, a janela de execução.
+-
+4
+Planejar a reversão. Definir rollback testado ou desativação por feature flag, com critério objetivo para reverter.
+-
+5
+Aprovar. Registrar a aprovação por pessoa com autoridade e diferente de quem executa. A pesquisa DORA indica que a revisão por pares registrada na plataforma atende à segregação de funções e que aprovações externas pesadas tendem a atrasar a entrega, sem evidência de que reduzam a taxa de falhas[14].
+-
+6
+Executar pelo pipeline. Implantar somente pelo pipeline, com monitoramento ativo.
+-
+7
+Verificar o resultado. Conferir smoke tests, SLOs e indicadores. Se o critério falhar, reverter.
+-
+8
+Fechar e aprender. Registrar o resultado na CR. Mudança que falhou gera post-mortem com o modelo do Playbook; mudança emergencial passa por revisão posterior.
+
+Critérios de saída. CR ou pull request com classe, risco, aprovação e resultado; Reversão disponível e testada; Changelog atualizado; Post-mortem aberto para cada mudança com falha.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Toda mudança em produção passa por controle de versão com revisão
+- Registro de cada mudança com aprovação de pessoa diferente do autor ◇ recomendado
+Nível 3 · Definido
+EXIGIDO
+- Rollback documentado
+- Changelog
+- Classes de mudança (padrão, normal, emergencial) e critérios de risco publicados ◇ recomendado
+- Avaliação de impacto registrada nas mudanças normais ◇ recomendado
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- Deploy sem janela de manutenção
+- Métricas DORA acompanhadas, em especial taxa de falha de mudanças e tempo de recuperação
+- Mudanças padrão aprovadas pelo pipeline quando as verificações passam ◇ recomendado
+Nível 5 · Otimizado
+PLANO
+- Aprovação baseada em evidência
+- Releases progressivas automatizadas, com reversão automática
+REGISTROS E EVIDÊNCIAS
+- CR ou pull request. Descrição, motivo, classe, item ligado.
+- Avaliação de risco. Impactos, dependências e janela, quando houver.
+- Aprovação. Quem aprovou, quando e em qual classe.
+- Execução. Log do pipeline com versão implantada.
+- Verificação. Resultado dos smoke tests e dos indicadores após a mudança.
+- Post-mortem. Para mudanças com falha, sem atribuição de culpa.
+INDICADORES
+- Taxa de falha de mudanças
+- Tempo de recuperação de deploy com falha
+- Mudanças promovidas sem aprovação manual, por classe de risco[14]
+- Tempo de espera por aprovação
+- Mudanças emergenciais por período
+
+Normas de referência. ISO/IEC 27002:2022, controle 8.32[4]; ISO 9001:2026, cláusulas 8.3.6 e 8.5.6[2]; ISO/IEC 20000-1:2018, cláusula 8.5.1[7]; ISO/IEC/IEEE 12207:2026, processo 6.3.5[6]. Mudanças no próprio sistema de gestão seguem a cláusula 6.3 da ISO/IEC 27001:2022 e da ISO 9001:2026[3].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Registrar	CR ou pull request	ISO/IEC 27002 8.32 · ISO/IEC 20000-1 8.5.1	Nível 2
+2. Classificar	Classe registrada na CR	ISO/IEC 20000-1 8.5.1	Nível 3
+3. Avaliar impacto e risco	Avaliação de risco	ISO 9001 8.5.6 (controle de mudanças) · ISO/IEC 27002 8.32	Nível 3
+4. Planejar a reversão	Plano de rollback	ISO/IEC 27002 8.32	Nível 3
+5. Aprovar	Aprovação nominal registrada	ISO 9001 8.5.6 e 8.3.6 · ISO/IEC 27002 5.3	Nível 2
+6. Executar pelo pipeline	Log do pipeline	ISO/IEC/IEEE 12207 6.3.5 (gestão de configuração)	Nível 2
+7. Verificar o resultado	Resultado de smoke tests e indicadores	ISO 9001 8.5.6	Nível 3
+8. Fechar e aprender	CR fechada e post-mortem	ISO 9001 10.2 (não conformidade e ação corretiva)	Nível 3
+
+Modelos. Solicitação de mudança (CR) · Plano de rollback · Post-mortem e Registro de gate, no Playbook
+
+POP-04 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
+#### Pipeline de CI/CD
+Ver a dimensão na escala ↗
+
+Objetivo. Garantir que todo artefato que chega a produção seja construído, verificado e rastreado por um pipeline automatizado, com quality gates proporcionais ao nível de maturidade.
+
+Escopo. Pipelines de integração e entrega de todos os produtos, incluindo infraestrutura como código e componentes de IA.
+
+EXECUTA
+Engenharia ou plataforma, que mantém o pipeline.
+APROVA
+Tech lead nas mudanças do pipeline; segurança nas regras de segurança.
+AUDITA
+Qualidade.
+ENTRADAS
+Matriz de quality gates por nível; Estratégia de testes do Playbook; Regras de segurança e de dependências; Política de retenção de registros.
+PASSOS
+-
+1
+Definir o pipeline como código. Versionar e revisar a definição do pipeline como qualquer outra mudança.
+-
+2
+Commit. Executar lint, testes de unidade, SAST e varredura de segredos.
+-
+3
+Build. Gerar artefato imutável, com versão semântica[20], varredura de dependências e SBOM[13].
+-
+4
+Integração. Executar testes de integração, contrato e aceite e, quando houver IA, os evals.
+-
+5
+Homologação. Implantar o mesmo artefato e executar end-to-end, acessibilidade, DAST e performance.
+-
+6
+Aprovação. Registrar o gate humano ou a aprovação automática por evidência, conforme a classe da mudança no POP-03.
+-
+7
+Produção. Implantar com canário, smoke tests e monitoramento de SLO[19].
+-
+8
+Guardar as evidências. Reter logs, relatórios e proveniência do artefato pelo prazo definido na política.
+
+Critérios de saída. Todos os quality gates verdes, ou exceção aprovada e registrada; Artefato rastreável ao commit e à CR; Evidências retidas conforme a política.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Build automatizado
+- Versionamento semântico
+- Varredura de dependências
+- Testes de unidade nos módulos críticos
+Nível 3 · Definido
+EXIGIDO
+- CI/CD com quality gates
+- Análise estática de código no pipeline
+- Testes de aceite, integração e contrato automatizados
+- DAST automatizado em homologação
+- Pipeline definido como código e logs retidos ◇ recomendado
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- SBOM por release e Scorecard nas dependências
+- Feature flags e canário
+- Métricas DORA acompanhadas
+- Controle de testes instáveis
+Nível 5 · Otimizado
+PLANO
+- Cadeia de suprimentos com SLSA
+- Entrega contínua até produção, com aprovação baseada em evidência
+- Proveniência assinada por plataforma de build hospedada, nível Build L2 ou superior da SLSA ◇ recomendado
+REGISTROS E EVIDÊNCIAS
+- Definição do pipeline. Arquivo versionado com histórico de revisão.
+- Execuções. Log de cada execução com commit, versão e resultado de cada gate.
+- Relatórios de teste e de segurança. Resultados de testes, SAST, DAST e dependências.
+- SBOM e proveniência. Inventário de componentes e registro de como o artefato foi construído[12].
+- Exceções. Quality gate ignorado com aprovação, motivo e prazo.
+INDICADORES
+- Lead time de mudanças
+- Frequência de deploy[16]
+- Execuções verdes na primeira tentativa
+- Duração do pipeline
+- Testes instáveis
+- Vulnerabilidades críticas abertas
+
+Normas de referência. ISO/IEC 27002:2022, controles 8.8, 8.25, 8.28 e 8.29[4]; ISO 9001:2026, cláusula 8.6[2]; ISO/IEC/IEEE 12207:2026, processos 6.4.8 e 6.4.9[6]; SLSA v1.2[12].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Definir o pipeline como código	Definição versionada	ISO/IEC 27002 8.32 · ISO/IEC/IEEE 12207 6.3.5	Nível 3
+2. Commit	Relatórios de lint, testes e SAST	ISO/IEC 27002 8.28 e 8.25 (ciclo de vida seguro)	Nível 2
+3. Build	Artefato versionado, SBOM e varredura de dependências	ISO/IEC 27002 8.8 (vulnerabilidades técnicas) · SLSA	Nível 2
+4. Integração	Relatórios de testes e evals	ISO/IEC/IEEE 12207 6.4.8 (integração) e 6.4.9 (verificação)	Nível 3
+5. Homologação	Relatórios de end-to-end, DAST e performance	ISO/IEC 27002 8.29 (testes de segurança)	Nível 3
+6. Aprovação	Registro do gate ou da aprovação automática	ISO 9001 8.6 (liberação de produtos e serviços)	Nível 3
+7. Produção	Registro do canário e dos smoke tests	ISO 9001 8.6 · ISO/IEC/IEEE 12207 6.4.10 (transição)	Nível 4
+8. Guardar as evidências	Logs e proveniência retidos	ISO 9001 7.5 · SLSA	Nível 3
+
+Modelos. Matriz de quality gates · Definition of Done por nível · Estratégia de testes, no Playbook
+
+POP-05 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE
+#### Release e reversão
+Ver a dimensão na escala ↗
+
+Objetivo. Liberar versões de forma controlada, comunicada e reversível, separando a implantação do código da liberação da funcionalidade ao usuário.
+
+Escopo. Releases de produtos, APIs publicadas e mudanças de configuração com efeito para o usuário.
+
+EXECUTA
+Responsável pelo release na equipe.
+APROVA
+Product owner e tech lead.
+AUDITA
+Qualidade.
+ENTRADAS
+Versão candidata aprovada no pipeline; Changelog; Plano de rollback; Critérios de liberação e de reversão.
+PASSOS
+-
+1
+Definir versão e conteúdo. Atribuir a versão semântica e atualizar o changelog.
+-
+2
+Confirmar a liberação. Conferir quality gates, Definition of Done e registro de gate.
+-
+3
+Preparar a reversão. Revisar o plano de rollback e o critério objetivo de reversão, por exemplo erro acima do SLO.
+-
+4
+Implantar sem expor. Implantar com feature flags desligadas[21] ou em canário para pequena parcela de usuários[22].
+-
+5
+Ampliar. Aumentar a exposição de forma gradual enquanto os indicadores permanecem dentro do esperado.
+-
+6
+Reverter se necessário. Desligar a flag ou voltar a versão assim que o critério de reversão for atingido, e registrar o motivo.
+-
+7
+Comunicar. Publicar as notas de versão para usuários e áreas interessadas.
+-
+8
+Limpar. Remover flags de release que já cumpriram sua função.
+
+Critérios de saída. Versão e changelog publicados; Exposição completa ou reversão registrada; Flags de release antigas removidas.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Versionamento semântico
+- Build automatizado
+- Registro da versão implantada em cada ambiente ◇ recomendado
+Nível 3 · Definido
+EXIGIDO
+- Changelog
+- Rollback documentado
+- Rollback ensaiado em homologação ◇ recomendado
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- Feature flags e canário
+- Deploy sem janela de manutenção
+- Critérios de reversão monitorados durante a ampliação ◇ recomendado
+Nível 5 · Otimizado
+PLANO
+- Releases progressivas automatizadas
+- Ampliação e reversão automáticas baseadas em evidência
+REGISTROS E EVIDÊNCIAS
+- Changelog e notas de versão. O que mudou em cada versão.
+- Plano de rollback. Passos, responsável e critério de reversão.
+- Registro de exposição. Percentual de usuários por etapa e indicadores observados.
+- Registro de reversão. Motivo, horário e versão restaurada.
+- Inventário de flags. Flags ativas, finalidade, responsável e data prevista de remoção.
+INDICADORES
+- Releases revertidas por período
+- Tempo de recuperação após reversão
+- Idade média das flags de release
+- Taxa de falha de mudanças
+
+Normas de referência. ISO 9001:2026, cláusula 8.6[2]; ISO/IEC 20000-1:2018, cláusula 8.5.3[7]; ISO/IEC 27002:2022, controle 8.32[4]; ISO/IEC/IEEE 12207:2026, processo 6.4.10[6].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Definir versão e conteúdo	Changelog	ISO/IEC/IEEE 12207 6.3.5 (gestão de configuração)	Nível 2
+2. Confirmar a liberação	Registro de gate e Definition of Done	ISO 9001 8.6 (liberação de produtos e serviços)	Nível 3
+3. Preparar a reversão	Plano de rollback	ISO/IEC 27002 8.32	Nível 3
+4. Implantar sem expor	Registro do canário ou das flags	ISO/IEC 20000-1 8.5.3 (gestão de release e implantação)	Nível 4
+5. Ampliar	Registro de exposição e indicadores	ISO/IEC/IEEE 12207 6.4.10 (transição)	Nível 4
+6. Reverter se necessário	Registro de reversão	ISO 9001 8.7 (controle de saídas não conformes)	Nível 3
+7. Comunicar	Notas de versão publicadas	ISO/IEC 20000-1 8.5.3	Nível 3
+8. Limpar	Inventário de flags atualizado	ISO/IEC 27002 8.9 (gestão de configuração)	Nível 4
+
+Modelos. Plano de rollback · Definition of Done por nível
+
+POP-06 · DIMENSÃO 08 · INTEGRAÇÃO, ENTREGA E RELEASE, COM AS DIMENSÕES 10 E 12
+#### Fluxo upstream e downstream
+Ver a dimensão na escala ↗
+
+Objetivo. Tornar visível e medir o fluxo de trabalho do pedido à operação, limitando o trabalho em andamento para reduzir filas, lead time e variabilidade.
+
+Escopo. O upstream, que vai da descoberta à priorização, e o downstream, que vai da integração à operação, de cada produto. Este POP liga o ciclo de seis etapas do Framework às métricas DORA da dimensão 08.
+
+EXECUTA
+Equipe de produto.
+APROVA
+Product owner, que define a prioridade.
+AUDITA
+Qualidade ou escritório de projetos.
+ENTRADAS
+Etapas do ciclo VDSE, de Descobrir a Aprender; Backlog priorizado; Capacidade da equipe; Métricas DORA disponíveis.
+PASSOS
+-
+1
+Mapear o fluxo. Representar as etapas do ciclo como colunas visíveis, do pedido à produção.
+-
+2
+Limitar o trabalho em andamento. Definir limite de WIP por coluna conforme a capacidade[15].
+-
+3
+Puxar o trabalho. Iniciar um item somente quando houver espaço na coluna e marcar itens bloqueados.
+-
+4
+Registrar datas. Registrar início e fim de cada item em cada etapa.
+-
+5
+Medir. Calcular lead time e variabilidade do pedido à produção e as métricas DORA no downstream[16].
+-
+6
+Analisar a restrição. Discutir filas e gargalos na retrospectiva e agir sobre a restrição principal.
+-
+7
+Ajustar limites. Reduzir os limites quando forem cumpridos com folga.
+
+Critérios de saída. Quadro de fluxo atualizado; Lead time e variabilidade calculados no período; Ações de melhoria com responsável e prazo.
+
+EXIGÊNCIAS POR NÍVEL
+Nível 2 · Gerenciado
+EXIGIDO
+- Backlog único
+- Datas de início e fim registradas por item ◇ recomendado
+Nível 3 · Definido
+EXIGIDO
+- Gates registrados
+- Fluxo visível do pedido à produção, com limites de WIP por etapa ◇ recomendado
+Nível 4 · Medido
+PRÓXIMO NÍVEL
+- Métricas DORA acompanhadas
+- Lead time e variabilidade medidos de ponta a ponta ◇ recomendado
+Nível 5 · Otimizado
+PLANO
+- Decisões de portfólio alimentadas por evidência contínua
+- Experimentos de melhoria do fluxo com resultado registrado ◇ recomendado
+REGISTROS E EVIDÊNCIAS
+- Quadro de fluxo. Histórico de itens, colunas e limites.
+- Datas por item. Início e fim em cada etapa.
+- Relatório de métricas. Lead time, variabilidade, throughput e DORA no período.
+- Atas de retrospectiva. Restrição analisada e ações definidas.
+INDICADORES
+- Lead time do pedido à produção e sua variabilidade
+- Throughput por período
+- WIP médio por etapa
+- Tempo de bloqueio
+- As cinco métricas DORA
+
+Normas de referência. ISO 9001:2026, cláusula 9.1[2]; ISO/IEC/IEEE 12207:2026, processos 6.3.2 e 6.3.7[6]; DORA[16].
+
+MATRIZ DE RASTREABILIDADE
+PASSO	REGISTRO GERADO	NORMA E CLÁUSULA OU CONTROLE	A PARTIR DO NÍVEL
+1. Mapear o fluxo	Quadro de fluxo	ISO/IEC/IEEE 12207 6.3.2 (avaliação e controle do projeto)	Nível 3
+2. Limitar o trabalho em andamento	Limites registrados no quadro	ISO/IEC/IEEE 12207 6.3.2	Nível 3
+3. Puxar o trabalho	Histórico de movimentação	ISO/IEC/IEEE 12207 6.3.2	Nível 3
+4. Registrar datas	Datas por item	ISO 9001 9.1 (monitoramento, medição, análise e avaliação)	Nível 2
+5. Medir	Relatório de métricas	ISO/IEC/IEEE 12207 6.3.7 (medição) · ISO 9001 9.1	Nível 4
+6. Analisar a restrição	Ata de retrospectiva	ISO 9001 10.2	Nível 3
+7. Ajustar limites	Histórico de limites	ISO 9001 10.1 (melhoria contínua)	Nível 4
+
+Modelos. Modelo de POP · Definition of Done por nível
+
+**Modelo de pull request**
+
+### Modelos
+
+Os modelos desta seção são os artefatos que a equipe usa no dia a dia dos procedimentos. Eles complementam os seis modelos do Playbook (hipótese de valor, registro de gate, spec, ADR, caso de eval e post-mortem), que são citados nos POPs e não se repetem aqui. Cada modelo traz no início instruções para agentes de código, para uso com o harness MEDIR[26], e pode ser copiado para o repositório da empresa.
+
+Licença dos modelos. Os modelos desta seção são licenciados sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)[25]: podem ser copiados e adaptados, inclusive para uso comercial, com crédito ao autor, link para a licença e indicação das alterações. O restante do VDSE mantém todos os direitos reservados.
+
+Modelo de pull request
+
+Quando usar. Em todo pull request. No GitHub, salve em .github/pull_request_template.md para que o texto apareça ao abrir o pedido.
+
+PROCEDIMENTO
+POP-02
+ARQUIVO NO REPOSITÓRIO
+.github/pull_request_template.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Modelo de pull request · POP-02 Codificação e revisão
+Instruções para agentes de código:
+- Preencha todas as seções com base no diff, na spec e no item ligado.
+- Marque apenas o que você verificou. Quando faltar informação, escreva [a confirmar].
+- Não aprove o próprio pull request. A aprovação é de pessoa diferente do autor.
+-->
+
+## Objetivo
+[Uma frase: o que muda e por quê]
+
+## Item ligado
+- Backlog ou CR: [link]
+- Spec ou critério de aceite: [link]
+
+## Classe da mudança (POP-03)
+- [ ] Padrão (pré-aprovada)
+- [ ] Normal
+- [ ] Emergencial
+
+## Riscos e impacto
+[Serviços, dados, usuários e integrações afetados]
+
+## Como foi testado
+- [ ] Testes de unidade
+- [ ] Testes de integração ou de contrato
+- [ ] Verificação em homologação: [passos]
+- [ ] Evals, se houver IA: [resultado]
+
+## Segurança e privacidade
+- [ ] Nenhum segredo no código
+- [ ] Dados pessoais: [não há | quais e base legal]
+- [ ] Análise estática sem alertas críticos abertos
+
+## Reversão
+[Como desfazer: revert, feature flag ou plano de rollback]
+
+## Evidências
+[Links para relatórios do pipeline, capturas ou logs]
+
+## Autoria
+- [ ] Mudança produzida ou alterada por agente de IA: [ferramenta e escopo]
+
+---
+Modelo do VDSE. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licenciado sob CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.pt-br
+```
+
+**Solicitação de mudança (CR)**
+
+### Modelos
+
+Solicitação de mudança (CR)
+
+Quando usar. Em mudanças normais e emergenciais. Mudanças padrão podem usar o próprio pull request como registro.
+
+PROCEDIMENTO
+POP-03
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/change_request.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Solicitação de mudança (CR) · POP-03 Gestão de mudanças
+Instruções para agentes de código:
+- Preencha a partir do pull request, da spec e do inventário de serviços.
+- Não classifique como padrão uma mudança que não esteja na lista de mudanças pré-aprovadas.
+- Não registre aprovação: a aprovação é humana e nominal.
+-->
+
+# CR-[número] · [título curto]
+
+| Campo | Valor |
+|---|---|
+| Solicitante | [nome e papel] |
+| Data de abertura | [AAAA-MM-DD] |
+| Serviço ou produto | [nome] |
+| Classe | [padrão / normal / emergencial] |
+| Item ligado | [backlog, incidente ou pull request] |
+
+## Descrição e motivo
+[O que muda e por quê]
+
+## Avaliação de impacto e risco
+- Serviços e integrações afetados: [lista]
+- Dados afetados: [nenhum / quais]
+- Usuários afetados: [quem e quantos]
+- Risco: [baixo / médio / alto] · Justificativa: [texto]
+- Janela de execução, se necessária: [data e horário]
+
+## Plano de execução
+[Passos, sempre pelo pipeline]
+
+## Plano de reversão
+- Mecanismo: [revert / feature flag / restauração]
+- Critério objetivo para reverter: [ex.: taxa de erro acima do SLO por 5 min]
+- Plano de rollback: [link]
+
+## Aprovação
+| Papel | Nome | Data | Decisão |
+|---|---|---|---|
+| Revisor ou responsável pelo serviço | | | |
+
+## Resultado
+- Executada em: [data e hora] · Versão: [x.y.z]
+- Verificação: [smoke tests e indicadores]
+- Resultado: [sucesso / revertida] · Post-mortem: [link, se houver falha]
+
+---
+```
+
+**Checklist de revisão de código**
+
+### Modelos
+
+Checklist de revisão de código
+
+Quando usar. Na revisão de todo pull request, por pessoa diferente do autor. Serve também como contexto para agentes que fazem uma primeira revisão.
+
+PROCEDIMENTO
+POP-02
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/checklist_revisao.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Checklist de revisão de código · POP-02 Codificação e revisão
+Instruções para agentes de código:
+- Use este checklist para uma primeira leitura e registre cada item com ok, ajuste ou não se aplica.
+- Sua revisão não substitui a aprovação humana.
+-->
+
+# Checklist de revisão · PR [número]
+
+## Propósito
+- [ ] O pull request resolve o item ligado e nada além dele
+- [ ] Os critérios de aceite da spec estão atendidos
+
+## Código
+- [ ] Segue o guia de codificação da equipe
+- [ ] Nomes, funções e módulos legíveis
+- [ ] Sem código morto ou duplicado sem motivo
+
+## Testes
+- [ ] Testes novos ou alterados cobrem o comportamento mudado
+- [ ] Casos de erro e de borda testados
+
+## Segurança e privacidade
+- [ ] Entradas validadas e saídas tratadas
+- [ ] Sem segredos, chaves ou dados pessoais no código
+- [ ] Dependências novas justificadas e sem vulnerabilidades críticas
+
+## Operação
+- [ ] Logs e métricas adequados à mudança
+- [ ] Reversão possível e descrita no pull request
+
+## Decisão do revisor
+[aprovar / pedir ajustes] · Comentários: [texto]
+
+---
+```
+
+**Definition of Done por nível**
+
+### Modelos
+
+Definition of Done por nível
+
+Quando usar. Para definir, no nível de maturidade da equipe, o que precisa estar pronto antes de uma mudança ir a produção. Complementa os critérios por etapa do Playbook.
+
+PROCEDIMENTO
+POP-02 a POP-06
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/definition_of_done_por_nivel.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Definition of Done por nível de maturidade
+Instruções para agentes de código:
+- Considere apenas as linhas do nível declarado pela equipe e dos níveis abaixo.
+- Não marque como feito o que não tiver evidência ligada.
+-->
+
+# Definition of Done · Equipe [nome] · Nível declarado: [2 | 3 | 4 | 5]
+
+## Nível 2 · Gerenciado
+- [ ] Mudança em controle de versão, revisada por pessoa diferente do autor
+- [ ] Build automatizado e versão semântica atribuída
+- [ ] Testes de unidade nos módulos críticos passando
+- [ ] Nenhum segredo no código
+
+## Nível 3 · Definido
+- [ ] Quality gates do pipeline verdes
+- [ ] Testes de aceite, integração e contrato automatizados passando
+- [ ] Análise estática sem alertas críticos abertos
+- [ ] Changelog atualizado e rollback documentado
+
+## Nível 4 · Medido
+- [ ] SBOM gerado para o release
+- [ ] Feature flag ou canário configurado para a exposição
+- [ ] Indicadores da mudança acompanhados após a implantação
+
+## Nível 5 · Otimizado
+- [ ] Proveniência do artefato registrada (SLSA)
+- [ ] Ampliação e reversão automáticas configuradas
+
+Evidências: [links]
+
+---
+```
+
+**Matriz de quality gates**
+
+### Modelos
+
+Matriz de quality gates
+
+Quando usar. Ao configurar ou revisar o pipeline. A matriz mostra o que cada estágio verifica e a partir de qual nível a verificação é obrigatória.
+
+PROCEDIMENTO
+POP-04
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/matriz_quality_gates.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Matriz de quality gates · POP-04 Pipeline de CI/CD
+Instruções para agentes de código:
+- Ao alterar o pipeline, mantenha esta matriz atualizada no mesmo pull request.
+- Nunca desative um gate obrigatório sem exceção aprovada e registrada.
+-->
+
+# Matriz de quality gates · [produto]
+
+| Estágio | Verificação | Obrigatória a partir do nível | Bloqueia? | Evidência |
+|---|---|---|---|---|
+| Commit | Lint e testes de unidade | 2 | Sim | Log do pipeline |
+| Commit | Varredura de segredos | 2 | Sim | Relatório |
+| Commit | SAST | 3 | Sim, alertas críticos | Relatório |
+| Build | Artefato versionado (SemVer) | 2 | Sim | Registro do artefato |
+| Build | Varredura de dependências | 2 | Sim, vulnerabilidades críticas | Relatório |
+| Build | SBOM | 4 | Sim | Arquivo SBOM |
+| Build | Proveniência (SLSA) | 5 | Sim | Atestado de proveniência |
+| Integração | Testes de integração, contrato e aceite | 3 | Sim | Relatório |
+| Integração | Evals, se houver IA | 3 | Sim, abaixo do limiar | Relatório |
+| Homologação | End-to-end, acessibilidade, DAST, performance | 3 | Sim | Relatórios |
+| Aprovação | Gate humano ou aprovação por evidência | 2 | Sim | Registro de aprovação |
+| Produção | Canário, smoke tests, monitoramento de SLO | 4 | Reverte se falhar | Registro do canário |
+
+## Exceções
+| Data | Gate | Motivo | Aprovado por | Prazo para corrigir |
+|---|---|---|---|---|
+
+---
+```
+
+**Plano de rollback**
+
+### Modelos
+
+Plano de rollback
+
+Quando usar. Em toda mudança normal ou emergencial e em todo release. Revise o plano antes da implantação e ensaie em homologação a partir do nível 3.
+
+PROCEDIMENTO
+POP-03 e POP-05
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/plano_rollback.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Plano de rollback · POP-03 e POP-05
+Instruções para agentes de código:
+- Descreva passos executáveis, na ordem, com comandos ou links para o pipeline.
+- Se a mudança altera dados ou esquema, descreva como restaurar o estado anterior.
+-->
+
+# Plano de rollback · [CR ou release]
+
+| Campo | Valor |
+|---|---|
+| Versão atual | [x.y.z] |
+| Versão de retorno | [x.y.z] |
+| Responsável | [nome] |
+| Tempo máximo para reverter | [minutos] |
+
+## Critério objetivo para reverter
+[Ex.: taxa de erro acima do SLO por 5 minutos, ou falha em smoke test]
+
+## Mecanismo
+- [ ] Desligar feature flag: [nome]
+- [ ] Reimplantar versão anterior pelo pipeline
+- [ ] Restaurar dados ou esquema: [procedimento]
+
+## Passos
+1. [passo]
+2. [passo]
+3. Verificar smoke tests e indicadores após a reversão
+
+## Ensaio
+- Data do ensaio em homologação: [AAAA-MM-DD] · Resultado: [ok / ajustes]
+
+## Comunicação
+[Quem avisar e por qual canal]
+
+---
+```
+
+**Inventário de ambientes**
+
+### Modelos
+
+Inventário de ambientes
+
+Quando usar. Ao criar, alterar ou desativar um ambiente, e na revisão periódica de acessos.
+
+PROCEDIMENTO
+POP-01
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/inventario_ambientes.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Inventário de ambientes · POP-01 Ambientes
+Instruções para agentes de código:
+- Atualize este inventário no mesmo pull request que cria ou altera um ambiente.
+- Nunca registre segredos, senhas ou chaves neste arquivo.
+-->
+
+# Inventário de ambientes · [produto] · revisado em [AAAA-MM-DD]
+
+| Ambiente | Finalidade | Responsável | Quem acessa | Classe de dados | Criado por código? | Última revisão de acesso |
+|---|---|---|---|---|---|---|
+| Desenvolvimento | Construir e testar mudanças | | Engenharia, qualidade, agentes em sandbox | Sintéticos ou anonimizados | | |
+| Homologação | Validar a versão candidata | | Qualidade, produto, usuários convidados | Anonimizados | | |
+| Produção | Servir clientes reais | | Operação, acesso mínimo e nominal | Reais e protegidos | | |
+
+## Paridade entre homologação e produção
+| Item | Homologação | Produção | Divergência registrada? |
+|---|---|---|---|
+| Runtime | | | |
+| Configuração | | | |
+| Dependências | | | |
+
+## Recuperação
+- RPO: [valor] · RTO: [valor] · Último teste de restauração: [data e resultado]
+
+---
+```
+
+**Modelo de POP**
+
+### Modelos
+
+Modelo de POP
+
+Quando usar. Para adaptar um dos seis POPs à realidade da empresa ou escrever um procedimento novo no mesmo formato.
+
+PROCEDIMENTO
+Todos
+ARQUIVO NO REPOSITÓRIO
+procedimentos/templates/modelo_pop.md
+MODELO EM MARKDOWN
+
+```
+<!--
+VDSE · Modelo de procedimento operacional padrão (POP)
+Instruções para agentes de código:
+- Escreva passos verificáveis: cada passo deve gerar um registro.
+- Não cite cláusula ou controle de norma sem conferir na fonte oficial.
+-->
+
+# [Código] · [Título do procedimento]
+
+Versão: [x.y] · Aprovado por: [nome e papel] · Data: [AAAA-MM-DD] · Próxima revisão: [AAAA-MM-DD]
+
+## Objetivo
+[O que o procedimento garante]
+
+## Escopo
+[Onde se aplica e onde não se aplica]
+
+## Papéis
+| Papel | Quem |
+|---|---|
+| Executa | |
+| Aprova | |
+| Audita | |
+
+## Entradas
+- [entrada]
+
+## Passos
+1. [passo] · Registro gerado: [registro]
+2. [passo] · Registro gerado: [registro]
+
+## Critérios de saída
+- [critério]
+
+## Exigências por nível de maturidade
+| Nível | Exigências |
+|---|---|
+| 2 · Gerenciado | |
+| 3 · Definido | |
+| 4 · Medido | |
+| 5 · Otimizado | |
+
+## Registros e evidências
+| Registro | Onde fica | Retenção |
+|---|---|---|
+
+## Indicadores
+- [indicador e meta]
+
+## Matriz de rastreabilidade
+| Passo | Registro | Norma e cláusula ou controle | Nível a partir do qual se exige |
+|---|---|---|---|
+
+---
+```
+
+### Matriz geral
+
+A matriz cruza os seis POPs com as normas de referência. A ISO/IEC 27002:2022 detalha os controles do anexo A da ISO/IEC 27001:2022[4]; a ISO 9001:2026 é a norma de gestão da qualidade[2], e a ISO/IEC/IEEE 90003:2018 orienta sua aplicação a software[5]; a ISO/IEC/IEEE 12207:2026 descreve os processos do ciclo de vida do software[6]; a ISO/IEC 20000-1:2018 trata da gestão de serviços de TI[7]. Os números indicam cláusulas ou controles; os títulos estão logo abaixo da tabela.
+
+POP	ISO/IEC 27002:2022	ISO 9001:2026	ISO/IEC/IEEE 12207:2026	ISO/IEC 20000-1:2018	OUTRAS
+POP-01 Ambientes	5.3 · 8.9 · 8.13 · 8.31 · 8.33	7.5 · 10.2	·	8.7.2	ISO 22301 · Twelve-Factor
+POP-02 Codificação e revisão	5.3 · 8.4 · 8.28	7.5 · 8.3.4	6.3.5 · 6.4.7 · 6.4.9	·	CWE Top 25
+POP-03 Gestão de mudanças	5.3 · 8.32	6.3 · 8.3.6 · 8.5.6 · 10.2	6.3.5	8.5.1	DORA
+POP-04 Pipeline de CI/CD	8.8 · 8.25 · 8.28 · 8.29 · 8.32	7.5 · 8.6	6.3.5 · 6.4.8 · 6.4.9 · 6.4.10	·	SLSA · SBOM
+POP-05 Release e reversão	8.9 · 8.32	8.6 · 8.7	6.3.5 · 6.4.10	8.5.3	SemVer · feature flags
+POP-06 Fluxo upstream e downstream	·	9.1 · 10.1 · 10.2	6.3.2 · 6.3.7	·	DORA
+ISO/IEC 27002:2022
+- 5.3 Segregação de funções
+- 8.4 Acesso ao código-fonte
+- 8.8 Gestão de vulnerabilidades técnicas
+- 8.9 Gestão de configuração
+- 8.13 Cópias de segurança da informação
+- 8.25 Ciclo de vida de desenvolvimento seguro
+- 8.28 Codificação segura
+- 8.29 Testes de segurança no desenvolvimento e na aceitação
+- 8.31 Separação dos ambientes de desenvolvimento, teste e produção
+- 8.32 Gestão de mudanças
+- 8.33 Informação de teste
+ISO 9001:2026
+- 6.3 Planejamento de mudanças
+- 7.5 Informação documentada
+- 8.3.4 Controles de projeto e desenvolvimento
+- 8.3.6 Mudanças de projeto e desenvolvimento
+- 8.5.6 Controle de mudanças
+- 8.6 Liberação de produtos e serviços
+- 8.7 Controle de saídas não conformes
+- 9.1 Monitoramento, medição, análise e avaliação
+- 10.1 Melhoria contínua
+- 10.2 Não conformidade e ação corretiva
+ISO/IEC/IEEE 12207:2026
+- 6.3.2 Processo de avaliação e controle do projeto
+- 6.3.5 Processo de gestão de configuração
+- 6.3.7 Processo de medição
+- 6.4.7 Processo de implementação
+- 6.4.8 Processo de integração
+- 6.4.9 Processo de verificação
+- 6.4.10 Processo de transição
+ISO/IEC 20000-1:2018
+- 8.5.1 Gestão de mudanças
+- 8.5.3 Gestão de release e implantação
+- 8.7.2 Gestão de continuidade do serviço
+
+Títulos em tradução livre. O texto das normas é pago e deve ser consultado na edição oficial. Mudanças no próprio sistema de gestão, como a revisão de um procedimento ou de uma política, seguem a cláusula 6.3 da ISO 9001:2026 e da ISO/IEC 27001:2022.
+
+### Glossário
+
+O glossário reúne os termos das quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos. Siglas e termos de mercado ficam no original. O link ↩ volta ao ponto de leitura.
+
+Ação corretiva · Ação que elimina a causa de uma não conformidade para evitar que ela se repita, com responsável, prazo e verificação de eficácia. ↩ voltar
+ADR · Architecture Decision Record. Registro curto de uma decisão de arquitetura, seu contexto e suas consequências. ↩ voltar
+Agente de IA · Sistema baseado em modelo de linguagem que planeja e executa ações com ferramentas para atingir um objetivo, sob limites definidos. ↩ voltar
+Ambiente efêmero · Ambiente completo criado automaticamente para cada pull request e destruído depois da revisão. ↩ voltar
+API · Application Programming Interface. Contrato pelo qual sistemas trocam dados e funções. ↩ voltar
+Auditoria interna · Avaliação sistemática conduzida pela própria organização, ou em seu nome, para verificar se o sistema de gestão atende aos requisitos. ↩ voltar
+Backlog · Lista priorizada do trabalho a fazer. No VDSE, cada item precisa estar ligado a uma hipótese de valor. ↩ voltar
+Baseline · Medida do estado atual, registrada no momento zero, contra a qual o valor gerado é comparado. ↩ voltar
+BDD · Behavior-Driven Development. Especificação do comportamento esperado em exemplos legíveis por pessoas e executáveis por ferramentas. ↩ voltar
+C4 model · Modelo de diagramas de arquitetura em quatro níveis: contexto, contêineres, componentes e código. ↩ voltar
+CI/CD · Integração e entrega contínuas: cada mudança é integrada, testada e preparada para produção de forma automatizada. ↩ voltar
+Ciclos de aprendizado contínuo · Etapa 6 do VDSE, Aprender, estendida como trilha transversal: mede indicadores quantitativos e qualitativos, observados ou inferidos, desde o momento zero até a operação, e realimenta a descoberta. ↩ voltar
+CMMI · Capability Maturity Model Integration. Modelo de maturidade de processos organizado em cinco níveis. ↩ voltar
+Comitê de mudanças · Grupo que avalia ou coordena mudanças entre equipes, também chamado de CAB, change advisory board. ↩ voltar
+Context Engineering · Curadoria das informações que entram na janela de contexto do modelo a cada passo: instruções, ferramentas, dados e histórico. ↩ voltar
+CR · Change request, ou solicitação de mudança: registro formal de uma mudança proposta, com motivo, impacto, risco, plano de reversão e aprovação. ↩ voltar
+Custo unitário de operação · Custo de operar a solução dividido por uma unidade de volume, como transação, usuário ativo, minuto de processamento, mil tokens ou interação. ↩ voltar
+DDD · Domain-Driven Design. Modelagem do software a partir da linguagem e das regras do negócio. ↩ voltar
+Definition of Done · Estado em que o trabalho atende às medidas de qualidade exigidas para ser considerado concluído e submetido ao gate. ↩ voltar
+Definition of Ready · Condições mínimas para um trabalho poder começar. ↩ voltar
+Deploy canário · Liberação de uma versão para uma pequena parcela de usuários antes de expandi-la para todos. ↩ voltar
+Design system · Conjunto versionado de componentes, padrões e diretrizes de interface, mantido como produto e reutilizado entre equipes. ↩ voltar
+DevSecOps · Segurança incorporada ao fluxo de desenvolvimento e de operação, e não verificada apenas no fim. ↩ voltar
+DORA · DevOps Research and Assessment. Programa de pesquisa, hoje no Google Cloud, que define as métricas de desempenho de entrega de software. ↩ voltar
+Dual-track · Descoberta e entrega acontecendo ao mesmo tempo, em trilhas paralelas. ↩ voltar
+Evals · Testes para sistemas de IA: uma entrada, uma lógica de avaliação e uma medida de sucesso, executados de forma repetível. ↩ voltar
+Evidência · Registro verificável, datado e atribuído a alguém, que demonstra que um passo do procedimento foi executado. ↩ voltar
+FDD · Feature-Driven Development. Processo iterativo que planeja, desenha e constrói o software por funcionalidade. ↩ voltar
+Feature factory · Organização que mede o time pelo volume de funcionalidades entregues, e não pelo impacto delas no cliente e no negócio. ↩ voltar
+Feature flag · Chave que liga ou desliga uma funcionalidade em produção sem novo deploy, permitindo liberação gradual e reversão rápida. ↩ voltar
+FinOps · Prática que torna o custo de nuvem visível e compartilhado entre tecnologia, produto e finanças, com metas por produto. ↩ voltar
+Flaky test · Teste que passa e falha sem mudança no código. Deve ser isolado e corrigido, pois corrói a confiança na suíte. ↩ voltar
+Gate · Ponto de decisão ao fim de cada etapa: seguir, pivotar ou encerrar, com base na evidência produzida. ↩ voltar
+Gherkin · Linguagem estruturada (Dado, Quando, Então) para critérios de aceite que pessoas leem e ferramentas executam. Aceita palavras-chave em português. ↩ voltar
+Harness · Ambiente em que o agente trabalha: ferramentas, permissões, orquestração, sensores e ciclos de feedback que restringem, informam, verificam e corrigem. ↩ voltar
+HEART · Happiness, Engagement, Adoption, Retention e Task success. Modelo do Google para métricas centradas no usuário. ↩ voltar
+Homologação (staging) · Ambiente o mais parecido possível com produção, usado para validar a versão candidata. ↩ voltar
+Infraestrutura como código · Ambientes e servidores descritos em arquivos versionados e criados automaticamente, em vez de configurados à mão. ↩ voltar
+ISO/IEC · Normas internacionais publicadas pela ISO e pela IEC, como as séries 27000, de segurança da informação, e 25000, de qualidade de software. ↩ voltar
+JTBD · Jobs to be Done. O progresso que uma pessoa tenta fazer em uma circunstância e que a leva a contratar um produto. ↩ voltar
+Lead time · Tempo entre o início de um item e sua entrega. No VDSE, mede-se do pedido à produção; nas métricas DORA, do commit à produção. ↩ voltar
+Leading e lagging indicators · Indicadores antecedentes, que antecipam o resultado e permitem corrigir a rota, e consequentes, que o confirmam depois. ↩ voltar
+LGPD · Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que regula o tratamento de dados pessoais no Brasil. ↩ voltar
+LLM · Large Language Model. Modelo de linguagem de grande porte que interpreta e gera texto. ↩ voltar
+MEDIR · Ciclo de harness engineering desenvolvido pelo autor: Mapear, Equipar, Delegar, Inspecionar e Reforçar. ↩ voltar
+Momento zero · Instante em que a demanda chega, antes de qualquer solução. É quando se registra a baseline do problema e do usuário. ↩ voltar
+MVP · Minimum Viable Product. A menor versão de um produto capaz de testar uma hipótese com usuários reais. ↩ voltar
+Não conformidade · Não atendimento a um requisito de norma, contrato ou procedimento interno, identificado em auditoria ou na operação. ↩ voltar
+NIST · National Institute of Standards and Technology. Instituto dos Estados Unidos que publica padrões e guias de segurança, privacidade e IA. ↩ voltar
+Observabilidade · Capacidade de entender o estado interno de um sistema a partir de logs, métricas e traces. ↩ voltar
+OKR · Objectives and Key Results. Objetivos qualitativos acompanhados de resultados-chave mensuráveis. ↩ voltar
+Organismo de certificação · Entidade independente que audita o sistema de gestão de uma organização e emite o certificado. A acreditação confirma a competência desse organismo. ↩ voltar
+OST · Opportunity Solution Tree. Árvore que liga um resultado desejado a oportunidades, soluções e experimentos. ↩ voltar
+OWASP · Open Worldwide Application Security Project. Fundação aberta que publica guias, padrões e listas de referência de segurança de aplicações. ↩ voltar
+Paradoxo da Abundância · Formulação do VDSE segundo a qual a importância de decidir o que construir, e de comprovar o valor gerado, cresce na razão inversa do custo de produzir software. ↩ voltar
+Pentest · Teste de intrusão feito por especialistas, que exploram a aplicação como um atacante faria. ↩ voltar
+POP · Procedimento Operacional Padrão. Documento que descreve objetivo, escopo, papéis, passos, registros e critérios de um processo que se repete. ↩ voltar
+Post-mortem · Análise sem culpados de um incidente: o que aconteceu, por que aconteceu e quais ações evitam a repetição. ↩ voltar
+Privacy by Design e Security by Design · Privacidade e segurança incorporadas desde a concepção, como requisitos e padrões, e não acrescentadas no fim. ↩ voltar
+Product Discovery · Conjunto de práticas para validar o problema, o valor e a usabilidade antes de investir na construção. ↩ voltar
+Proveniência · Registro verificável de como, onde e a partir de quais fontes um artefato foi construído. ↩ voltar
+Pull request · Pedido de integração de uma mudança ao código principal, revisado antes do merge. ↩ voltar
+Quality attributes · Características de qualidade do produto, como desempenho, segurança e acessibilidade, também chamadas de requisitos não funcionais. ↩ voltar
+Quality gate · Verificação automática no pipeline que impede uma mudança de avançar se um critério de qualidade não for atendido. ↩ voltar
+Rastreabilidade · Capacidade de ligar cada registro ao requisito, à mudança e ao artefato correspondentes. ↩ voltar
+Regressão · Conjunto de testes que confirma que o que já funcionava continua funcionando depois de uma mudança. ↩ voltar
+RFC · Request for change: nome usado em gestão de serviços para a solicitação de mudança. No VDSE, equivale à CR. ↩ voltar
+RIPD · Relatório de Impacto à Proteção de Dados Pessoais, previsto na LGPD para tratamentos de maior risco. ↩ voltar
+ROI · Retorno sobre o investimento: relação entre o ganho obtido e o valor investido. ↩ voltar
+Rollback · Reversão para uma versão ou configuração anterior, conhecida e estável. ↩ voltar
+Rollout · Liberação gradual de uma versão ou funcionalidade em produção, acompanhada de métricas e com possibilidade de reversão. ↩ voltar
+RPO e RTO · RPO: quanto dado se pode perder em um desastre. RTO: em quanto tempo o serviço precisa voltar. ↩ voltar
+Runbook · Procedimento documentado para operar e recuperar um serviço em situações conhecidas. ↩ voltar
+SAMM · Software Assurance Maturity Model. Modelo da OWASP para medir e evoluir a maturidade em segurança de software. ↩ voltar
+SAST e DAST · SAST analisa o código-fonte sem executá-lo; DAST testa a aplicação em execução, de fora para dentro. ↩ voltar
+SBOM · Software Bill of Materials. Inventário dos componentes e dependências de um software. ↩ voltar
+Segregação de funções · Separação entre quem executa e quem aprova uma atividade, para reduzir erro e fraude. ↩ voltar
+SemVer · Versionamento semântico no formato maior.menor.correção, que sinaliza a compatibilidade de cada versão. ↩ voltar
+Shift-left · Antecipar atividades de qualidade e de segurança para o início do ciclo, onde corrigir é mais barato. ↩ voltar
+SLO · Service Level Objective. Meta de confiabilidade de um serviço, como disponibilidade ou latência. ↩ voltar
+SLSA · Supply-chain Levels for Software Artifacts. Framework de níveis para proteger a cadeia de produção de software. ↩ voltar
+Smoke test · Verificação rápida do essencial logo após um deploy, para confirmar que o sistema está de pé. ↩ voltar
+Spec · Especificação do comportamento esperado de uma funcionalidade, com critérios de aceite. No VDSE, também é contexto para agentes. ↩ voltar
+Spec-Driven Development · Abordagem em que a especificação é o artefato central e conduz a implementação, os testes e a quebra de tarefas. ↩ voltar
+SSDF · Secure Software Development Framework (NIST SP 800-218). Conjunto de práticas para desenvolvimento seguro de software. ↩ voltar
+SVPG · Silicon Valley Product Group. Organização de Marty Cagan que difundiu o trio de produto e a descoberta contínua. ↩ voltar
+TDD · Test-Driven Development. Escrever o teste antes do código que o satisfaz. ↩ voltar
+Telemetria · Coleta automática de dados de uso e de funcionamento do sistema em produção. ↩ voltar
+Teste de mutação · Técnica que altera o código de propósito e verifica se a suíte de testes percebe. Mede a eficácia dos testes, não só a cobertura. ↩ voltar
+Testes de carga e stress · Carga verifica o sistema sob o volume esperado; stress o leva além do limite; soak mantém a carga por horas; pico simula saltos repentinos. ↩ voltar
+Threat model · Análise estruturada das ameaças a um sistema, de como podem ocorrer e de quais controles as mitigam. ↩ voltar
+Token · Unidade de texto processada por um modelo de linguagem. Base de cobrança e de limite de contexto. ↩ voltar
+Trunk-based development · Prática de integrar mudanças pequenas e frequentes em um único ramo principal. ↩ voltar
+Twelve-Factor · Doze princípios para aplicações em nuvem, como configuração por variáveis de ambiente e paridade entre ambientes. ↩ voltar
+Upstream e downstream · No fluxo de valor, upstream é o que vem antes do código (descoberta, especificação, priorização) e downstream é o que vem depois (integração, entrega, operação). ↩ voltar
+User-Centered Design · Abordagem que coloca as necessidades, o contexto e o comportamento das pessoas no centro das decisões de produto. ↩ voltar
+Value by Design · Princípio do VDSE: o valor esperado é definido e medido desde a concepção, e não verificado só depois da entrega. ↩ voltar
+VBSE · Value-Based Software Engineering. Agenda de Barry Boehm que integra o valor percebido pelos stakeholders a todas as práticas da engenharia de software. ↩ voltar
+WCAG · Web Content Accessibility Guidelines. Diretrizes do W3C para acessibilidade de conteúdo web; o nível AA é a referência usual. ↩ voltar
+WIP · Work in progress, ou trabalho em andamento: quantidade de itens iniciados e ainda não concluídos. ↩ voltar
+### Referências
+
+Links verificados em 1º de dezembro de 2026. O link ↩ volta ao primeiro trecho que cita a fonte.
+
+- ISO. Does ISO carry out certification?. ↩
+- ISO. ISO 9001:2026, Quality management systems, Requirements. ↩
+- ISO. ISO/IEC 27001:2022, Information security management systems. ↩
+- ISO. ISO/IEC 27002:2022, Information security controls. ↩
+- ISO. ISO/IEC/IEEE 90003:2018, Guidelines for the application of ISO 9001:2015 to computer software. ↩
+- ISO. ISO/IEC/IEEE 12207:2026, Software life cycle processes. ↩
+- ISO. ISO/IEC 20000-1:2018, Service management system requirements. ↩
+- ISO. ISO/IEC 33001:2015, Process assessment, Concepts and terminology. ↩
+- ISO. ISO 22301:2019, Business continuity management systems. ↩
+- CMMI Institute (ISACA). CMMI. ↩
+- Softex. MPS.BR, Melhoria do Processo de Software Brasileiro. ↩
+- OpenSSF. SLSA v1.2, Build Track basics. ↩
+- CISA. Software Bill of Materials (SBOM). ↩
+- DORA. Streamlining change approval. ↩
+- DORA. Work in process limits. ↩
+- DORA. DORA’s software delivery performance metrics. ↩
+- 12factor.net. The Twelve-Factor App. ↩
+- trunkbaseddevelopment.com. Trunk Based Development. ↩
+- Jez Humble. What is Continuous Delivery?. ↩
+- semver.org. Semantic Versioning 2.0.0. ↩
+- Pete Hodgson. Feature Toggles (aka Feature Flags). ↩
+- Danilo Sato. Canary Release. ↩
+- Google. Code Review Developer Guide. ↩
+- GitHub Docs. Creating a pull request template for your repository. ↩
+- Creative Commons. Atribuição 4.0 Internacional (CC BY 4.0). ↩
+- Fernando “Teco” Sodré. Harness MEDIR. ↩
+- MITRE. CWE Top 25 Most Dangerous Software Weaknesses. ↩
+
+Procedimentos operacionais padrão do VDSE. Versão 1.4, dezembro de 2026. Parte do framework Value-Driven Software Engineering, do Playbook para equipes e da Escala de maturidade. Modelos licenciados sob CC BY 4.0.
 
 Fernando “Teco” Sodré | Opinião
 tecofernandosodre.substack.com

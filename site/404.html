@@ -27,7 +27,7 @@ small{font-size:13px;color:#686C6F}
 <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><small>VDSE · Value-Driven Software Engineering</small><span class="lsw" id="lsw"></span></div>
 <h1 id="t">Página não encontrada</h1>
 <p id="d">O endereço solicitado não existe neste site. Escolha uma das três partes do VDSE.</p>
-<nav id="n"><a class="primary" href="/">Framework</a><a href="/playbook.html">Playbook para equipes</a><a href="/maturidade.html">Escala de maturidade</a></nav>
+<nav id="n"><a class="primary" href="/">Framework</a><a href="/playbook.html">Playbook para equipes</a><a href="/maturidade.html">Escala de maturidade</a><a href="/procedimentos.html">Procedimentos</a></nav>
 <small id="c">© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios</small>
 </main>
 <script>
@@ -42,7 +42,7 @@ if(/^\/en(\/|$)/.test(path))L='en';else if(/^\/es(\/|$)/.test(path))L='es';
 else{var n=(navigator.language||'').toLowerCase();if(path==='/404.html'||path==='/'){if(n.indexOf('en')===0)L='en';else if(n.indexOf('es')===0)L='es';}}
 function set(l){var t=T[l];document.documentElement.lang=t.lang;document.title=t.title;
  document.getElementById('t').textContent=t.h;document.getElementById('d').textContent=t.d;document.getElementById('c').textContent=t.c;
- var nav=document.getElementById('n');nav.innerHTML='';[['index.html',0],['playbook.html',1],['maturidade.html',2]].forEach(function(x,i){var a=document.createElement('a');a.href=t.p+(i?x[0]:'');a.textContent=t.a[x[1]];if(!i)a.className='primary';nav.appendChild(a);});
+ var nav=document.getElementById('n');nav.innerHTML='';[['index.html',0],['playbook.html',1],['maturidade.html',2]].forEach(function(x,i){var a=document.createElement('a');a.href=t.p+(i?x[0]:'');a.textContent=t.a[x[1]];if(!i)a.className='primary';nav.appendChild(a);});if(l==='pt'){var a4=document.createElement('a');a4.href='/procedimentos.html';a4.textContent='Procedimentos';nav.appendChild(a4);}
  var s=document.getElementById('lsw');s.innerHTML='';['pt','en','es'].forEach(function(k){var a=document.createElement('a');a.href='#';a.textContent=k.toUpperCase();a.lang=T[k].lang;if(k===l)a.setAttribute('aria-current','true');a.onclick=function(e){e.preventDefault();set(k);};s.appendChild(a);});}
 set(L);
 })();

@@ -1,6 +1,6 @@
 # VDSE · Value-Driven Software Engineering
 
-> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Três partes (Framework, Playbook para equipes e Escala de maturidade), publicadas em português do Brasil, inglês e espanhol da América Latina. Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.3, novembro de 2026.
+> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Quatro partes (Framework, Playbook para equipes, Escala de maturidade e Procedimentos), em português do Brasil; as três primeiras também em inglês e espanhol da América Latina. Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4 (português), dezembro de 2026; inglês e espanhol na versão 1.3. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0; o restante tem todos os direitos reservados.
 
 As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.
 
@@ -11,7 +11,8 @@ Ao citar, atribua a Fernando “Teco” Sodré · About Digital e indique o ende
 - [VDSE · Value-Driven Software Engineering](https://vdse.aboutdigital.com.br/): VDSE · Value-Driven Software Engineering. Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software.
 - [Playbook VDSE · equipes de desenvolvimento e qualidade](https://vdse.aboutdigital.com.br/playbook.html): Playbook do VDSE para equipes de desenvolvimento e de qualidade: rituais, critérios por etapa, testes, modelos de documento, catálogo de métodos e normas técnicas.
 - [Escala de maturidade VDSE · desenvolvimento, documentação e arquitetura](https://vdse.aboutdigital.com.br/maturidade.html): Escala de maturidade do VDSE em engenharia de software: cinco níveis e doze dimensões, com documentos, práticas e normas exigidos em cada nível.
-- [Texto integral em português](https://vdse.aboutdigital.com.br/llms-full.txt): as três partes em texto, com todas as abas expandidas
+- [Procedimentos VDSE · POPs e evidências para auditoria](https://vdse.aboutdigital.com.br/procedimentos.html): Procedimentos operacionais padrão do VDSE para ambientes, codificação e revisão, gestão de mudanças, pipeline de CI/CD, release e fluxo, com registros e evidências para auditorias ISO.
+- [Texto integral em português](https://vdse.aboutdigital.com.br/llms-full.txt): as quatro partes em texto, com todas as abas expandidas
 
 ## English
 

@@ -53,7 +53,7 @@ def processa(page):
     return t, rel
 HEAD = {
  '': ('VDSE · Value-Driven Software Engineering: texto integral em português',
-      'Versão em texto das três páginas do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.3, novembro de 2026. Fonte oficial: '+BASE+'/'),
+      'Versão em texto das quatro partes do VDSE, gerada a partir das páginas publicadas, para leitura por modelos de linguagem. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. Os modelos de documento dos Procedimentos são licenciados sob CC BY 4.0. Fonte oficial: '+BASE+'/'),
  'en/': ('VDSE · Value-Driven Software Engineering: full text in English',
       'Text version of the three VDSE pages, generated from the published pages for reading by language models. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Version 1.3, November 2026. Official source: '+BASE+'/en/'),
  'es/': ('VDSE · Value-Driven Software Engineering: texto completo en español',
@@ -63,12 +63,19 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     for d,(h1,intro) in HEAD.items():
         parts = [f'# {h1}\n\n> {intro}\n']
-        for pg in ['index.html','playbook.html','maturidade.html']:
+        for pg in ['index.html','playbook.html','maturidade.html'] + (['procedimentos.html'] if d == '' else []):
             page = b.new_page(viewport={'width':1366,'height':900}, reduced_motion='reduce')
             page.goto(f'http://127.0.0.1:8767/{d}{pg}', wait_until='networkidle'); page.wait_for_timeout(800)
             title = page.title()
             t, rel = processa(page); print(d+pg, rel)
             t = t.replace('[+]','')
+            # parágrafos longos repetidos (o mesmo texto em cada aba) ficam só na primeira vez
+            vistos, linhas = set(), []
+            for ln in t.split('\n'):
+                k = ln.strip()
+                if len(k) >= 120 and not k.startswith(('|', '-', '```')) and k in vistos: continue
+                vistos.add(k); linhas.append(ln)
+            t = '\n'.join(linhas)
             t = re.sub(r'[ \t]+\n', '\n', t); t = re.sub(r'\n{3,}', '\n\n', t).strip()
             u = BASE + '/' + d + ('' if pg=='index.html' else pg)
             parts.append(f'\n---\n\n# {title}\n\nURL: {u}\n\n{t}\n')

@@ -9,6 +9,7 @@ import sys, os, re
 
 root = sys.argv[1]
 PAGES = ['index.html', 'playbook.html', 'maturidade.html']
+SO_PT = ['procedimentos.html']  # partes que ainda existem só em português
 CONJ = {'': 'e', 'en/': 'and', 'es/': 'y'}
 MARCA = 'data-refm'
 
@@ -47,8 +48,10 @@ LIVRO = ('<svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><pa
          '<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 for d, conj in CONJ.items():
-    for p in PAGES:
+    for p in PAGES + (SO_PT if d == '' else []):
         path = os.path.join(root, d, p)
+        if not os.path.exists(path):
+            continue
         s = open(path, encoding='utf-8', newline='').read()
         if MARCA in s:
             # já aplicado: só atualiza o CSS e o JS do submenu
