@@ -12,6 +12,7 @@ ALT = {'': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” So
        'en/': 'VDSE · Value-Driven Software Engineering, by Fernando “Teco” Sodré · About Digital: two crossing curves on a dark background.',
        'es/': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: dos curvas que se cruzan sobre fondo oscuro.'}
 DIRS = {'': ('pt-BR','pt_BR'), 'en/': ('en','en_US'), 'es/': ('es-419','es_LA')}
+PERFIS = ['https://tecofernandosodre.substack.com', 'https://www.linkedin.com/in/fernandotecosodre/', 'https://www.instagram.com/teco_sodre/']
 def url(rel):  # rel: caminho a partir da raiz do site
     rel = rel.lstrip('/')
     if rel.endswith('index.html'): rel = rel[:-len('index.html')]
@@ -35,7 +36,7 @@ for d,(lang,loc) in DIRS.items():
               "description":desc,"inLanguage":lang,
               "isPartOf":{"@type":"WebSite","@id":BASE+"/#site","name":"VDSE · Value-Driven Software Engineering","url":BASE+"/"},
               "author":{"@type":"Person","name":"Fernando “Teco” Sodré","url":"https://tecofernandosodre.substack.com",
-                        "sameAs":["https://tecofernandosodre.substack.com"]},
+                        "sameAs":PERFIS},
               "publisher":{"@type":"Organization","name":"About Digital Inovação em Negócios"},
               "copyrightYear":2026,"copyrightHolder":{"@type":"Person","name":"Fernando “Teco” Sodré"},
               "version":VERSAO[d]}
@@ -50,6 +51,13 @@ for d,(lang,loc) in DIRS.items():
             ultimo = [m.end() for m in re.finditer(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n', s)][-1]
             s = s[:ultimo] + bloco + s[ultimo:]
         s = re.sub(r'("version": ")[0-9.]+(")', lambda m: m.group(1) + VERSAO[d] + m.group(2), s)  # versão em vigor
+        # perfis do autor (sameAs) em vigor, também nas páginas que já tinham o bloco
+        m_ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', s)
+        if m_ld:
+            ld_atual = json.loads(m_ld.group(1))
+            if ld_atual.get('author', {}).get('sameAs') != PERFIS:
+                ld_atual['author']['sameAs'] = PERFIS
+                s = s[:m_ld.start(1)] + json.dumps(ld_atual, ensure_ascii=False) + s[m_ld.end(1):]
         if 'property="og:image"' not in s:
             img = ('<meta name="twitter:card" content="summary_large_image">\n'
                    f'<meta property="og:image" content="{BASE}/og-vdse.jpg">\n'

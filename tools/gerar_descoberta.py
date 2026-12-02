@@ -27,7 +27,7 @@ L = ['# VDSE · Value-Driven Software Engineering', '',
      'As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, '
      'prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.', '',
      'Ao citar, atribua a Fernando “Teco” Sodré · About Digital e indique o endereço da página. '
-     'Ensaios do autor: https://tecofernandosodre.substack.com', '']
+     'Ensaios do autor: https://tecofernandosodre.substack.com · LinkedIn: https://www.linkedin.com/in/fernandotecosodre/ · Instagram: https://www.instagram.com/teco_sodre/', '']
 for d, lang, nome in LANGS:
     L.append(f'## {nome}'); L.append('')
     for p in paginas(d):
