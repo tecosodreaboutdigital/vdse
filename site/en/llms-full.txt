@@ -1,6 +1,6 @@
 # VDSE · Value-Driven Software Engineering: full text in English
 
-> Text version of the three VDSE pages, generated from the published pages for reading by language models. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Version 1.3, November 2026. Official source: https://vdse.aboutdigital.com.br/en/
+> Text version of the four parts of VDSE, generated from the published pages for reading by language models. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Version 1.4, December 2026. Licenses: the Procedures (page, SOPs and templates) are licensed under CC BY-NC 4.0, for non-commercial use with credit to the author (https://creativecommons.org/licenses/by-nc/4.0/); the Framework, Playbook and Maturity scale have all rights reserved. Official source: https://vdse.aboutdigital.com.br/en/
 
 
 ---
@@ -17,11 +17,12 @@ Value-driven engineering of digital products and services
 
 A method to conceive, develop and prove the value of software-based digital products and services, with human teams and AI agents held to the same quality standard.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 Method structure
 Team playbook
 Maturity scale
+Procedures
 
 The journey of a demand. Follow how a vague request turns, stage by stage, into proven value.
 
@@ -269,6 +270,24 @@ per processing minute
 per thousand tokens
 per interaction or click
 human time saved per task
+REAL CASES
+Do
+##### Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+
+The article describes a change in how Bing ad headlines were displayed, tested in an experiment, that produced a revenue gain far above expectations. The authors advocate deciding by experiment.
+
+Source, grade A: HBR, Kohavi and Thomke ↗. Checked on December 1, 2026.
+
+Don't
+##### Post Office Horizon, United Kingdom: blind trust in the system record
+
+The public inquiry covers the case in which data from an accounting system was used as evidence against the people running post office branches. Volume 1 covers the human impact and redress; the causes are left to later volumes.
+
+Lesson. A system record is evidence to be validated, with traceability and the right to challenge it.
+
+Source, grade A: Post Office Horizon IT Inquiry, Volume 1 ↗. Checked on December 1, 2026.
+
+Pending verification: the inquiry volumes on the causes have not yet been published.
 
 **User**
 
@@ -313,6 +332,20 @@ per processing minute
 per thousand tokens
 per interaction or click
 human time saved per task
+REAL CASES
+Do
+##### Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+
+Source, grade A: HBR, Kohavi and Thomke ↗. Checked on December 1, 2026.
+
+Don't
+##### Post Office Horizon, United Kingdom: blind trust in the system record
+
+Lesson. A system record is evidence to be validated, with traceability and the right to challenge it.
+
+Source, grade A: Post Office Horizon IT Inquiry, Volume 1 ↗. Checked on December 1, 2026.
+
+Pending verification: the inquiry volumes on the causes have not yet been published.
 
 **Engineering**
 
@@ -357,6 +390,20 @@ per processing minute
 per thousand tokens
 per interaction or click
 human time saved per task
+REAL CASES
+Do
+##### Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+
+Source, grade A: HBR, Kohavi and Thomke ↗. Checked on December 1, 2026.
+
+Don't
+##### Post Office Horizon, United Kingdom: blind trust in the system record
+
+Lesson. A system record is evidence to be validated, with traceability and the right to challenge it.
+
+Source, grade A: Post Office Horizon IT Inquiry, Volume 1 ↗. Checked on December 1, 2026.
+
+Pending verification: the inquiry volumes on the causes have not yet been published.
 
 **Agentic**
 
@@ -401,6 +448,20 @@ per processing minute
 per thousand tokens
 per interaction or click
 human time saved per task
+REAL CASES
+Do
+##### Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+
+Source, grade A: HBR, Kohavi and Thomke ↗. Checked on December 1, 2026.
+
+Don't
+##### Post Office Horizon, United Kingdom: blind trust in the system record
+
+Lesson. A system record is evidence to be validated, with traceability and the right to challenge it.
+
+Source, grade A: Post Office Horizon IT Inquiry, Volume 1 ↗. Checked on December 1, 2026.
+
+Pending verification: the inquiry volumes on the causes have not yet been published.
 
 **Trust and operations**
 
@@ -445,6 +506,20 @@ per processing minute
 per thousand tokens
 per interaction or click
 human time saved per task
+REAL CASES
+Do
+##### Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+
+Source, grade A: HBR, Kohavi and Thomke ↗. Checked on December 1, 2026.
+
+Don't
+##### Post Office Horizon, United Kingdom: blind trust in the system record
+
+Lesson. A system record is evidence to be validated, with traceability and the right to challenge it.
+
+Source, grade A: Post Office Horizon IT Inquiry, Volume 1 ↗. Checked on December 1, 2026.
+
+Pending verification: the inquiry volumes on the causes have not yet been published.
 
 **AI-assisted development**
 
@@ -527,6 +602,23 @@ Users know they are talking to AI; behavior is monitored over time.
 DISCIPLINE 01 OF 05 · INPUT · WHAT IS WANTED
 Specification Engineering
 
+REAL CASES
+Do · evidence
+##### DORA, 2025: AI amplifies what the organization already is
+
+The report, based on nearly 5,000 professionals, concludes that AI amplifies what already exists. Without strong controls (automated testing, mature version control, fast feedback), more changes produce more instability.
+
+Source, grade A: DORA 2025, announcement ↗ · DORA 2025, report (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
+
+Don't · evidence
+##### METR, 2025: perceived gain differs from measured gain
+
+Measure against a baseline instead of relying on impressions.
+
+See the case in Dos & Don'ts, in the Procedures
+
 ### Trust and sustainability
 
 Trust, in VDSE, designates the set of privacy, security, accessibility, responsible AI and sustainability requirements that condition every digital solution. It is not a stage at the end of the cycle, but a constraint that cuts across all stages, with an explicit normative reference and its own indicator in the trust and operations dimension.
@@ -573,6 +665,18 @@ Flexibility
 Safety
 
 The attributes are defined in the Specify stage, together with the domain model and the ADRs. Cost and economic efficiency belong to FinOps, so they are not counted twice.
+
+REAL CASES
+Don't
+##### Microsoft Exchange Online, 2023: cascade of security failures
+
+The Cyber Safety Review Board concluded that the intrusion was preventable and resulted from a cascade of security failures.
+
+Lesson. Key governance and leadership accountability for security.
+
+Source, grade A: CISA, CSRB report page ↗ · CSRB, report (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
 
 **LEVEL 1 Experiment Internal, reversible, no personal data**
 
@@ -1152,7 +1256,7 @@ In VDSE. This version.
 
 ### Glossary
 
-The glossary is shared by the three parts of VDSE: framework, playbook and maturity scale. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
+The glossary is shared by the four parts of VDSE: framework, playbook, maturity scale and procedures. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
 
 Abundance Paradox · VDSE's formulation according to which the importance of deciding what to build, and of proving the value created, grows in inverse proportion to the cost of producing software. ↩ back
 ADR · Architecture Decision Record. A short record of an architecture decision, its context and its consequences. ↩ back
@@ -1293,7 +1397,7 @@ Links verified on November 30, 2026. The ↩ link returns to the first citation 
 - The W. Edwards Deming Institute. PDSA Cycle. ↩
 - Eric Evans. Domain-Driven Design: Tackling Complexity in the Heart of Software. Addison-Wesley, Aug 2003. ↩
 
-VDSE · Value-Driven Software Engineering. Version 1.3, November 2026. A living document, accompanied by the Team playbook and the Maturity scale.
+VDSE · Value-Driven Software Engineering. Version 1.4, December 2026. A living document, accompanied by the Team playbook, the Maturity scale and the Procedures.
 
 Fernando “Teco” Sodré | Opinion
 tecofernandosodre.substack.com
@@ -1316,7 +1420,7 @@ Value-Driven Software Engineering · Playbook
 
 Rituals, entry and exit criteria by stage, testing strategy, document templates, a catalog of methods and normative references for development and quality teams.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1402,7 +1506,7 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1469,7 +1573,7 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1538,7 +1642,7 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1607,7 +1711,7 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1676,7 +1780,7 @@ Value-Driven Software Engineering · Playbook
 
 ## Development and quality playbook
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 ### Application
 
@@ -1919,6 +2023,8 @@ A Claude skill that applies the VDSE rules when filling in the six templates in 
 MEDIR HARNESS
 
 To run the templates with coding agents, the MEDIR harness, developed by the author, brings together the AGENTS.md protocol, the CLAUDE.md file and templates such as the task contract and the skill template in the playbook folder. The Map, Equip, Delegate, Inspect and Reinforce cycle organizes how work is delegated to agents and verified.
+
+The pull request, change request, code review checklist, Definition of Done by level, quality gates matrix, rollback plan and environment inventory templates are in the Procedures.
 
 Open the repository ↗
 View in the catalog
@@ -3262,7 +3368,7 @@ Open reference ↗
 [90]
 ### Glossary
 
-The glossary is shared by the three parts of VDSE: framework, playbook and maturity scale. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
+The glossary is shared by the four parts of VDSE: framework, playbook, maturity scale and procedures. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
 
 Abundance Paradox · VDSE's formulation according to which the importance of deciding what to build, and of proving the value created, grows in inverse proportion to the cost of producing software. ↩ back
 ADR · Architecture Decision Record. A short record of an architecture decision, its context and its consequences. ↩ back
@@ -3443,7 +3549,7 @@ Links verified on November 30, 2026. The ↩ link returns to the catalog item or
 - Public leaderboard. SWE-bench Leaderboards. ↩
 - Public leaderboard. Terminal-Bench. ↩
 
-VDSE playbook for development and quality teams. Version 1.3, November 2026. Part of the Value-Driven Software Engineering framework and the Maturity scale.
+VDSE playbook for development and quality teams. Version 1.4, December 2026. Part of the Value-Driven Software Engineering framework and the Maturity scale.
 
 Fernando “Teco” Sodré | Opinion
 tecofernandosodre.substack.com
@@ -3464,7 +3570,7 @@ Value-Driven Software Engineering · Maturity
 
 Five levels and twelve dimensions, from acceptance criteria to hosting, with the documents, practices and standards required at each level.
 
-Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.3, November 2026
+Fernando “Teco” Sodré · About Digital Inovação em Negócios · Version 1.4, December 2026
 
 LEVEL 1 OF 5
 Initial
@@ -3521,6 +3627,10 @@ Requests arrive by conversation or email. There are no written acceptance criter
 STANDARDS AND REFERENCES
 Definition of Done [4]
 Gherkin [3]
+WHY IT MATTERS · REAL CASES
+Don't · Healthcare.gov, 2013: launch without verifying performance requirements
+Do · Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+Do · Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
 02 · DIMENSION
 Architecture and documentation
 
@@ -3530,6 +3640,10 @@ STANDARDS AND REFERENCES
 C4 model [5]
 arc42 [6]
 ADR [7]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS DynamoDB, 2025: race condition in DNS automation
+Do · Prime Video, 2023: architecture decision driven by cost and scale
+Do · 37signals, 2023: leaving the cloud based on measured cost
 03 · DIMENSION
 Design and design system
 
@@ -3541,6 +3655,10 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+WHY IT MATTERS · REAL CASES
+Do · GOV.UK Design System: reuse and accessibility
+Don't · Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+Don't · Domino's, 2019: website and app without screen reader support
 04 · DIMENSION
 Quality and automated testing
 
@@ -3555,6 +3673,10 @@ JMeter (example) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Mutation testing [50]
+WHY IT MATTERS · REAL CASES
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Don't → Do · Cloudflare, 2019: rule deployed globally without gradual rollout
+Do · Google: modern code review
 05 · DIMENSION
 Information security
 
@@ -3574,6 +3696,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+WHY IT MATTERS · REAL CASES
+Don't · Uber, 2014 and 2016: cloud key with full privileges in a code repository
+Don't · Equifax, 2017: critical patch not applied
+Don't · SolarWinds, 2020: implant on the build server
 06 · DIMENSION
 Privacy and data protection
 
@@ -3583,6 +3709,10 @@ STANDARDS AND REFERENCES
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+WHY IT MATTERS · REAL CASES
+Don't · Tea (app), 2025: forgotten legacy storage left exposed
+Don't · Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+Do · ANPD, 2024: regulation on reporting and recording security incidents
 07 · DIMENSION
 Environments and hosting
 
@@ -3591,6 +3721,11 @@ Development and production mixed together. Servers configured by hand.
 STANDARDS AND REFERENCES
 Twelve-Factor [19]
 ISO 22301 [38]
+WHY IT MATTERS · REAL CASES
+Don't → Do · GitLab.com, 2017: backups that did not restore
+Don't → Do · Atlassian, 2022: deletion script with the wrong identifiers
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+SOP-01 Environments ↗
 08 · DIMENSION
 Integration, delivery and release
 
@@ -3602,6 +3737,15 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+WHY IT MATTERS · REAL CASES
+Don't · Knight Capital, 2012: incorrect deployment reactivates an old function
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Do · Amazon: safe deployments without manual intervention
+SOP-02 Coding and review ↗
+SOP-03 Change management ↗
+SOP-04 CI/CD pipeline ↗
+SOP-05 Release and rollback ↗
+SOP-06 Upstream and downstream flow ↗
 09 · DIMENSION
 Observability and operations
 
@@ -3615,6 +3759,10 @@ USE method [57]
 SLOs [24]
 Post-mortem [25]
 Chaos engineering [58]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS S3, 2017: operational command with incorrect input
+Don't → Do · Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+Do · Google SRE: blameless post-mortem culture
 10 · DIMENSION
 Data and evidence
 
@@ -3622,6 +3770,10 @@ Numbers in personal spreadsheets.
 
 STANDARDS AND REFERENCES
 HEART [26]
+WHY IT MATTERS · REAL CASES
+Don't · METR, 2025: perceived gain differs from measured gain
+Don't · Post Office Horizon, United Kingdom: blind trust in the system record
+Do · BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
 11 · DIMENSION
 AI and agents
 
@@ -3633,6 +3785,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+WHY IT MATTERS · REAL CASES
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+Don't → Do · Supabase MCP, 2025: agent with a privileged key reads untrusted data
+Do · DORA, 2025: AI amplifies what the organization already is
 12 · DIMENSION
 Governance, cost and sustainability
 
@@ -3643,6 +3799,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+WHY IT MATTERS · REAL CASES
+Don't · TSB, 2018: all-at-once migration
+Don't · Microsoft Exchange Online, 2023: cascade of security failures
+Don't → Do · Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
 
 **LEVEL 2 Included ✓ Managed Practices per project**
 
@@ -3667,6 +3827,10 @@ A single backlog. Stories with acceptance criteria in free text. A team Definiti
 STANDARDS AND REFERENCES
 Definition of Done [4]
 Gherkin [3]
+WHY IT MATTERS · REAL CASES
+Don't · Healthcare.gov, 2013: launch without verifying performance requirements
+Do · Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+Do · Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
 02 · DIMENSION
 Architecture and documentation
 
@@ -3676,6 +3840,10 @@ STANDARDS AND REFERENCES
 C4 model [5]
 arc42 [6]
 ADR [7]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS DynamoDB, 2025: race condition in DNS automation
+Do · Prime Video, 2023: architecture decision driven by cost and scale
+Do · 37signals, 2023: leaving the cloud based on measured cost
 03 · DIMENSION
 Design and design system
 
@@ -3687,6 +3855,10 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+WHY IT MATTERS · REAL CASES
+Do · GOV.UK Design System: reuse and accessibility
+Don't · Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+Don't · Domino's, 2019: website and app without screen reader support
 04 · DIMENSION
 Quality and automated testing
 
@@ -3701,6 +3873,10 @@ JMeter (example) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Mutation testing [50]
+WHY IT MATTERS · REAL CASES
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Don't → Do · Cloudflare, 2019: rule deployed globally without gradual rollout
+Do · Google: modern code review
 05 · DIMENSION
 Information security
 
@@ -3720,6 +3896,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+WHY IT MATTERS · REAL CASES
+Don't · Uber, 2014 and 2016: cloud key with full privileges in a code repository
+Don't · Equifax, 2017: critical patch not applied
+Don't · SolarWinds, 2020: implant on the build server
 06 · DIMENSION
 Privacy and data protection
 
@@ -3729,18 +3909,27 @@ STANDARDS AND REFERENCES
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+WHY IT MATTERS · REAL CASES
+Don't · Tea (app), 2025: forgotten legacy storage left exposed
+Don't · Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+Do · ANPD, 2024: regulation on reporting and recording security incidents
 07 · DIMENSION
 Environments and hosting
 
-Separate development, staging and production. Configuration through environment variables.
+Separate development, staging and production. Configuration through environment variables. Environment inventory with an owner for each environment.
 
 STANDARDS AND REFERENCES
 Twelve-Factor [19]
 ISO 22301 [38]
+WHY IT MATTERS · REAL CASES
+Don't → Do · GitLab.com, 2017: backups that did not restore
+Don't → Do · Atlassian, 2022: deletion script with the wrong identifiers
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+SOP-01 Environments ↗
 08 · DIMENSION
 Integration, delivery and release
 
-Version control with code review. Automated build. Semantic versioning.
+Version control with code review. Automated build. Semantic versioning. Approval by someone other than the author before merge. Every production change recorded, along with the version deployed to each environment. Start and end dates recorded per item.
 
 STANDARDS AND REFERENCES
 SemVer [32]
@@ -3748,6 +3937,15 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+WHY IT MATTERS · REAL CASES
+Don't · Knight Capital, 2012: incorrect deployment reactivates an old function
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Do · Amazon: safe deployments without manual intervention
+SOP-02 Coding and review ↗
+SOP-03 Change management ↗
+SOP-04 CI/CD pipeline ↗
+SOP-05 Release and rollback ↗
+SOP-06 Upstream and downstream flow ↗
 09 · DIMENSION
 Observability and operations
 
@@ -3761,6 +3959,10 @@ USE method [57]
 SLOs [24]
 Post-mortem [25]
 Chaos engineering [58]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS S3, 2017: operational command with incorrect input
+Don't → Do · Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+Do · Google SRE: blameless post-mortem culture
 10 · DIMENSION
 Data and evidence
 
@@ -3768,6 +3970,10 @@ Basic usage metrics. Source of truth defined for the main indicators.
 
 STANDARDS AND REFERENCES
 HEART [26]
+WHY IT MATTERS · REAL CASES
+Don't · METR, 2025: perceived gain differs from measured gain
+Don't · Post Office Horizon, United Kingdom: blind trust in the system record
+Do · BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
 11 · DIMENSION
 AI and agents
 
@@ -3779,6 +3985,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+WHY IT MATTERS · REAL CASES
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+Don't → Do · Supabase MCP, 2025: agent with a privileged key reads untrusted data
+Do · DORA, 2025: AI amplifies what the organization already is
 12 · DIMENSION
 Governance, cost and sustainability
 
@@ -3789,6 +3999,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+WHY IT MATTERS · REAL CASES
+Don't · TSB, 2018: all-at-once migration
+Don't · Microsoft Exchange Online, 2023: cascade of security failures
+Don't → Do · Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
 
 **LEVEL 3 Selected Defined Organizational standard**
 
@@ -3813,6 +4027,10 @@ Product Brief and value hypothesis per initiative. Acceptance criteria in Gherki
 STANDARDS AND REFERENCES
 Definition of Done [4]
 Gherkin [3]
+WHY IT MATTERS · REAL CASES
+Don't · Healthcare.gov, 2013: launch without verifying performance requirements
+Do · Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+Do · Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
 02 · DIMENSION
 Architecture and documentation
 
@@ -3822,6 +4040,10 @@ STANDARDS AND REFERENCES
 C4 model [5]
 arc42 [6]
 ADR [7]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS DynamoDB, 2025: race condition in DNS automation
+Do · Prime Video, 2023: architecture decision driven by cost and scale
+Do · 37signals, 2023: leaving the cloud based on measured cost
 03 · DIMENSION
 Design and design system
 
@@ -3833,6 +4055,10 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+WHY IT MATTERS · REAL CASES
+Do · GOV.UK Design System: reuse and accessibility
+Don't · Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+Don't · Domino's, 2019: website and app without screen reader support
 04 · DIMENSION
 Quality and automated testing
 
@@ -3847,6 +4073,10 @@ JMeter (example) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Mutation testing [50]
+WHY IT MATTERS · REAL CASES
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Don't → Do · Cloudflare, 2019: rule deployed globally without gradual rollout
+Do · Google: modern code review
 05 · DIMENSION
 Information security
 
@@ -3866,6 +4096,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+WHY IT MATTERS · REAL CASES
+Don't · Uber, 2014 and 2016: cloud key with full privileges in a code repository
+Don't · Equifax, 2017: critical patch not applied
+Don't · SolarWinds, 2020: implant on the build server
 06 · DIMENSION
 Privacy and data protection
 
@@ -3875,6 +4109,10 @@ STANDARDS AND REFERENCES
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+WHY IT MATTERS · REAL CASES
+Don't · Tea (app), 2025: forgotten legacy storage left exposed
+Don't · Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+Do · ANPD, 2024: regulation on reporting and recording security incidents
 07 · DIMENSION
 Environments and hosting
 
@@ -3883,10 +4121,15 @@ Infrastructure as code. Reproducible environments. Anonymized staging data. Twel
 STANDARDS AND REFERENCES
 Twelve-Factor [19]
 ISO 22301 [38]
+WHY IT MATTERS · REAL CASES
+Don't → Do · GitLab.com, 2017: backups that did not restore
+Don't → Do · Atlassian, 2022: deletion script with the wrong identifiers
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+SOP-01 Environments ↗
 08 · DIMENSION
 Integration, delivery and release
 
-CI/CD with quality gates. Trunk-based development. Documented rollback. Changelog.
+CI/CD with quality gates. Trunk-based development. Rollback documented and rehearsed in staging. Changelog. Standard pull request template and branch protection. Change classes and risk criteria published, with impact assessment for normal changes. Pipeline defined as code, with retained logs. Flow visible from request to production, with WIP limits per stage.
 
 STANDARDS AND REFERENCES
 SemVer [32]
@@ -3894,6 +4137,15 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+WHY IT MATTERS · REAL CASES
+Don't · Knight Capital, 2012: incorrect deployment reactivates an old function
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Do · Amazon: safe deployments without manual intervention
+SOP-02 Coding and review ↗
+SOP-03 Change management ↗
+SOP-04 CI/CD pipeline ↗
+SOP-05 Release and rollback ↗
+SOP-06 Upstream and downstream flow ↗
 09 · DIMENSION
 Observability and operations
 
@@ -3907,6 +4159,10 @@ USE method [57]
 SLOs [24]
 Post-mortem [25]
 Chaos engineering [58]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS S3, 2017: operational command with incorrect input
+Don't → Do · Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+Do · Google SRE: blameless post-mortem culture
 10 · DIMENSION
 Data and evidence
 
@@ -3914,6 +4170,10 @@ Baseline per initiative. Instrumentation plan in the spec. Data dictionary.
 
 STANDARDS AND REFERENCES
 HEART [26]
+WHY IT MATTERS · REAL CASES
+Don't · METR, 2025: perceived gain differs from measured gain
+Don't · Post Office Horizon, United Kingdom: blind trust in the system record
+Do · BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
 11 · DIMENSION
 AI and agents
 
@@ -3925,6 +4185,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+WHY IT MATTERS · REAL CASES
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+Don't → Do · Supabase MCP, 2025: agent with a privileged key reads untrusted data
+Do · DORA, 2025: AI amplifies what the organization already is
 12 · DIMENSION
 Governance, cost and sustainability
 
@@ -3935,6 +4199,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+WHY IT MATTERS · REAL CASES
+Don't · TSB, 2018: all-at-once migration
+Don't · Microsoft Exchange Online, 2023: cascade of security failures
+Don't → Do · Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
 
 **LEVEL 4 Measured Decisions by metrics**
 
@@ -3959,6 +4227,10 @@ OKRs tied to the baseline. Traceability from spec to test and to metric. Accepta
 STANDARDS AND REFERENCES
 Definition of Done [4]
 Gherkin [3]
+WHY IT MATTERS · REAL CASES
+Don't · Healthcare.gov, 2013: launch without verifying performance requirements
+Do · Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+Do · Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
 02 · DIMENSION
 Architecture and documentation
 
@@ -3968,6 +4240,10 @@ STANDARDS AND REFERENCES
 C4 model [5]
 arc42 [6]
 ADR [7]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS DynamoDB, 2025: race condition in DNS automation
+Do · Prime Video, 2023: architecture decision driven by cost and scale
+Do · 37signals, 2023: leaving the cloud based on measured cost
 03 · DIMENSION
 Design and design system
 
@@ -3979,6 +4255,10 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+WHY IT MATTERS · REAL CASES
+Do · GOV.UK Design System: reuse and accessibility
+Don't · Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+Don't · Domino's, 2019: website and app without screen reader support
 04 · DIMENSION
 Quality and automated testing
 
@@ -3993,6 +4273,10 @@ JMeter (example) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Mutation testing [50]
+WHY IT MATTERS · REAL CASES
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Don't → Do · Cloudflare, 2019: rule deployed globally without gradual rollout
+Do · Google: modern code review
 05 · DIMENSION
 Information security
 
@@ -4012,6 +4296,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+WHY IT MATTERS · REAL CASES
+Don't · Uber, 2014 and 2016: cloud key with full privileges in a code repository
+Don't · Equifax, 2017: critical patch not applied
+Don't · SolarWinds, 2020: implant on the build server
 06 · DIMENSION
 Privacy and data protection
 
@@ -4021,6 +4309,10 @@ STANDARDS AND REFERENCES
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+WHY IT MATTERS · REAL CASES
+Don't · Tea (app), 2025: forgotten legacy storage left exposed
+Don't · Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+Do · ANPD, 2024: regulation on reporting and recording security incidents
 07 · DIMENSION
 Environments and hosting
 
@@ -4029,10 +4321,15 @@ Ephemeral environments per pull request. Parity between staging and production. 
 STANDARDS AND REFERENCES
 Twelve-Factor [19]
 ISO 22301 [38]
+WHY IT MATTERS · REAL CASES
+Don't → Do · GitLab.com, 2017: backups that did not restore
+Don't → Do · Atlassian, 2022: deletion script with the wrong identifiers
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+SOP-01 Environments ↗
 08 · DIMENSION
 Integration, delivery and release
 
-Frequent deployments with feature flags and canary releases. DORA metrics tracked. Deployment without maintenance windows.
+Frequent deployments with feature flags and canary releases. DORA metrics tracked. Deployment without maintenance windows. Review time and pull request size tracked. Standard changes approved by the pipeline when checks pass. Rollback criteria monitored during rollout. End-to-end lead time and variability measured.
 
 STANDARDS AND REFERENCES
 SemVer [32]
@@ -4040,6 +4337,15 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+WHY IT MATTERS · REAL CASES
+Don't · Knight Capital, 2012: incorrect deployment reactivates an old function
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Do · Amazon: safe deployments without manual intervention
+SOP-02 Coding and review ↗
+SOP-03 Change management ↗
+SOP-04 CI/CD pipeline ↗
+SOP-05 Release and rollback ↗
+SOP-06 Upstream and downstream flow ↗
 09 · DIMENSION
 Observability and operations
 
@@ -4053,6 +4359,10 @@ USE method [57]
 SLOs [24]
 Post-mortem [25]
 Chaos engineering [58]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS S3, 2017: operational command with incorrect input
+Don't → Do · Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+Do · Google SRE: blameless post-mortem culture
 10 · DIMENSION
 Data and evidence
 
@@ -4060,6 +4370,10 @@ Value, user, engineering and trust dashboards. Unit operating cost per transacti
 
 STANDARDS AND REFERENCES
 HEART [26]
+WHY IT MATTERS · REAL CASES
+Don't · METR, 2025: perceived gain differs from measured gain
+Don't · Post Office Horizon, United Kingdom: blind trust in the system record
+Do · BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
 11 · DIMENSION
 AI and agents
 
@@ -4071,6 +4385,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+WHY IT MATTERS · REAL CASES
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+Don't → Do · Supabase MCP, 2025: agent with a privileged key reads untrusted data
+Do · DORA, 2025: AI amplifies what the organization already is
 12 · DIMENSION
 Governance, cost and sustainability
 
@@ -4081,6 +4399,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+WHY IT MATTERS · REAL CASES
+Don't · TSB, 2018: all-at-once migration
+Don't · Microsoft Exchange Online, 2023: cascade of security failures
+Don't → Do · Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
 
 **LEVEL 5 Optimized Improvement by evidence**
 
@@ -4105,6 +4427,10 @@ Executable specs that guide humans and agents. Continuous experiments with recor
 STANDARDS AND REFERENCES
 Definition of Done [4]
 Gherkin [3]
+WHY IT MATTERS · REAL CASES
+Don't · Healthcare.gov, 2013: launch without verifying performance requirements
+Do · Controlled experiments at Bing (Kohavi and Thomke, HBR, 2017)
+Do · Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
 02 · DIMENSION
 Architecture and documentation
 
@@ -4114,6 +4440,10 @@ STANDARDS AND REFERENCES
 C4 model [5]
 arc42 [6]
 ADR [7]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS DynamoDB, 2025: race condition in DNS automation
+Do · Prime Video, 2023: architecture decision driven by cost and scale
+Do · 37signals, 2023: leaving the cloud based on measured cost
 03 · DIMENSION
 Design and design system
 
@@ -4125,6 +4455,10 @@ Atomic Design [30]
 Design tokens [9]
 Storybook [8]
 WCAG 2.2 AA [10]
+WHY IT MATTERS · REAL CASES
+Do · GOV.UK Design System: reuse and accessibility
+Don't · Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+Don't · Domino's, 2019: website and app without screen reader support
 04 · DIMENSION
 Quality and automated testing
 
@@ -4139,6 +4473,10 @@ JMeter (example) [53]
 axe-core [54]
 ISO/IEC 5055 [48]
 Mutation testing [50]
+WHY IT MATTERS · REAL CASES
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Don't → Do · Cloudflare, 2019: rule deployed globally without gradual rollout
+Do · Google: modern code review
 05 · DIMENSION
 Information security
 
@@ -4158,6 +4496,10 @@ OpenSSF Scorecard [47]
 ISO/IEC 27005 [35]
 SLSA [14]
 ISO/IEC 27001 [13]
+WHY IT MATTERS · REAL CASES
+Don't · Uber, 2014 and 2016: cloud key with full privileges in a code repository
+Don't · Equifax, 2017: critical patch not applied
+Don't · SolarWinds, 2020: implant on the build server
 06 · DIMENSION
 Privacy and data protection
 
@@ -4167,6 +4509,10 @@ STANDARDS AND REFERENCES
 LGPD [17]
 RIPD [18]
 ISO/IEC 27701 [40]
+WHY IT MATTERS · REAL CASES
+Don't · Tea (app), 2025: forgotten legacy storage left exposed
+Don't · Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+Do · ANPD, 2024: regulation on reporting and recording security incidents
 07 · DIMENSION
 Environments and hosting
 
@@ -4175,10 +4521,15 @@ Internal self-service platform. Redundancy across zones or regions according to 
 STANDARDS AND REFERENCES
 Twelve-Factor [19]
 ISO 22301 [38]
+WHY IT MATTERS · REAL CASES
+Don't → Do · GitLab.com, 2017: backups that did not restore
+Don't → Do · Atlassian, 2022: deletion script with the wrong identifiers
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+SOP-01 Environments ↗
 08 · DIMENSION
 Integration, delivery and release
 
-Continuous delivery all the way to production, with evidence-based approval. Automated progressive releases.
+Continuous delivery all the way to production, with evidence-based approval. Automated progressive releases. Coding guide rules checked automatically in the pipeline. Signed provenance from a hosted build platform, SLSA Build L2 or higher. Flow improvement experiments with recorded results.
 
 STANDARDS AND REFERENCES
 SemVer [32]
@@ -4186,6 +4537,15 @@ Trunk-based [20]
 Continuous Delivery [21]
 Feature flags [31]
 DORA [22]
+WHY IT MATTERS · REAL CASES
+Don't · Knight Capital, 2012: incorrect deployment reactivates an old function
+Don't → Do · CrowdStrike, 2024: configuration content without gradual rollout
+Do · Amazon: safe deployments without manual intervention
+SOP-02 Coding and review ↗
+SOP-03 Change management ↗
+SOP-04 CI/CD pipeline ↗
+SOP-05 Release and rollback ↗
+SOP-06 Upstream and downstream flow ↗
 09 · DIMENSION
 Observability and operations
 
@@ -4199,6 +4559,10 @@ USE method [57]
 SLOs [24]
 Post-mortem [25]
 Chaos engineering [58]
+WHY IT MATTERS · REAL CASES
+Don't → Do · AWS S3, 2017: operational command with incorrect input
+Don't → Do · Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+Do · Google SRE: blameless post-mortem culture
 10 · DIMENSION
 Data and evidence
 
@@ -4206,6 +4570,10 @@ Data treated as a product, with owners and contracts. Portfolio decisions fed by
 
 STANDARDS AND REFERENCES
 HEART [26]
+WHY IT MATTERS · REAL CASES
+Don't · METR, 2025: perceived gain differs from measured gain
+Don't · Post Office Horizon, United Kingdom: blind trust in the system record
+Do · BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
 11 · DIMENSION
 AI and agents
 
@@ -4217,6 +4585,10 @@ Inspect (evals) [59]
 NIST AI RMF [27]
 ISO/IEC 23894 [36]
 ISO/IEC 42001 [37]
+WHY IT MATTERS · REAL CASES
+Don't → Do · Replit, 2025: agent deletes production database during a freeze
+Don't → Do · Supabase MCP, 2025: agent with a privileged key reads untrusted data
+Do · DORA, 2025: AI amplifies what the organization already is
 12 · DIMENSION
 Governance, cost and sustainability
 
@@ -4227,6 +4599,10 @@ ISO 31000 [34]
 NIST CSF 2.0 [39]
 FinOps [28]
 Green Software [29]
+WHY IT MATTERS · REAL CASES
+Don't · TSB, 2018: all-at-once migration
+Don't · Microsoft Exchange Online, 2023: cascade of security failures
+Don't → Do · Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
 
 ### Progression by dimension
 
@@ -4414,7 +4790,6 @@ Selected level
 Development and production mixed together. Servers configured by hand.
 2
 LEVEL 2 · MANAGED
-Separate development, staging and production. Configuration through environment variables.
 3
 LEVEL 3 · DEFINED
 Infrastructure as code. Reproducible environments. Anonymized staging data. Twelve-Factor principles.
@@ -4437,12 +4812,10 @@ Selected level
 Manual deployment, with no versioning.
 2
 LEVEL 2 · MANAGED
-Version control with code review. Automated build. Semantic versioning.
 New at this level:
 SemVer [32]
 3
 LEVEL 3 · DEFINED
-CI/CD with quality gates. Trunk-based development. Documented rollback. Changelog.
 New at this level:
 Trunk-based [20]
 Continuous Delivery [21]
@@ -4453,7 +4826,6 @@ Feature flags [31]
 DORA [22]
 5
 LEVEL 5 · OPTIMIZED
-Continuous delivery all the way to production, with evidence-based approval. Automated progressive releases.
 
 **09 · DIMENSION Observability and operations How the production system is monitored, diagnosed and recovered in the face of failures.**
 
@@ -4583,6 +4955,9 @@ Purpose. Serve real customers within the SLOs.
 Data. Real, protected, with tested backups.
 Access. Operations, with minimal, named and logged access.
 How code gets there. Only through the pipeline, after the gate, with canary and rollback.
+
+The procedure that turns these requirements into steps and evidence for audits is SOP-01 Environments.
+
 ### Self-assessment
 
 The self-assessment lets the team itself estimate its maturity in each of the twelve dimensions. A level should only be checked when all the documents and practices associated with it actually exist. The page calculates the effective maturity and the rigor levels the team can take on. No information is stored or sent.
@@ -4624,7 +4999,7 @@ AI and agents
 Governance
 ### Glossary
 
-The glossary is shared by the three parts of VDSE: framework, playbook and maturity scale. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
+The glossary is shared by the four parts of VDSE: framework, playbook, maturity scale and procedures. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
 
 Abundance Paradox · VDSE's formulation according to which the importance of deciding what to build, and of proving the value created, grows in inverse proportion to the cost of producing software. ↩ back
 ADR · Architecture Decision Record. A short record of an architecture decision, its context and its consequences. ↩ back
@@ -4774,10 +5149,2765 @@ Links verified on November 30, 2026. The ↩ link returns to the first passage t
 - Principles of Chaos. Principles of Chaos Engineering. ↩
 - UK AI Security Institute. Inspect, LLM evaluation framework. ↩
 
-VDSE maturity scale. Version 1.3, November 2026. Part of the Value-Driven Software Engineering framework and the Team playbook.
+VDSE maturity scale. Version 1.4, December 2026. Part of the Value-Driven Software Engineering framework and the Team playbook.
 
 Fernando “Teco” Sodré | Opinion
 tecofernandosodre.substack.com
 @teco_sodre
 Contact: tecosodre@aboutdigital.com.br
 © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. All rights reserved.
+
+
+---
+
+# VDSE Procedures · SOPs and audit evidence
+
+URL: https://vdse.aboutdigital.com.br/en/procedimentos.html
+
+VALUE-DRIVEN SOFTWARE ENGINEERING · PROCEDURES
+## Standard operating procedures for software engineering
+
+Six procedures, one per process, that turn the requirements of the maturity scale into steps, records and evidence. Each step indicates the standard and the clause or control it addresses and the level from which it is required.
+
+License CC BY-NC 4.0. The procedures, the SOPs and the templates on this page may be copied, adapted and shared for non-commercial purposes, with credit to the author. License details
+
+SOP-01
+Environments
+SOP-02
+Coding and review
+SOP-03
+Change management
+SOP-04
+CI/CD pipeline
+SOP-05
+Release and rollback
+SOP-06
+Upstream and downstream flow
+
+The maturity scale states what is expected at each level, and the Playbook describes how the team works. This part covers how to prove it: which records each procedure produces and which requirements of standards those records help demonstrate. It is aimed at quality departments, internal audit, tech leads and IT managers.
+
+POSITION IN VDSE
+The fourth part of VDSE. It links dimensions 07 and 08 of the maturity scale to the rituals and templates of the Playbook and to the metrics of the Framework.
+WHERE IT APPLIES
+In companies that need to demonstrate control over environments, code, changes and deliveries to quality departments, internal audits, customers or certification bodies.
+WHY IT MATTERS
+Each step produces a verifiable record. This reduces the effort of preparing for audits and links process evidence to the value evidence that VDSE already requires.
+NOTE ON CERTIFICATION
+### The procedures produce evidence. Certification depends on the company and on a certification body.
+
+The SOPs in VDSE help produce the evidence that audits and assessments require. They do not certify the company, do not guarantee compliance and are not equivalent to any level of ISO, CMMI or MPS.BR. Certification against standards such as ISO 9001 and ISO/IEC 27001 assesses the organization's management system and is granted by independent certification bodies (ISO itself does not perform certification)[1]. Process maturity is assessed by other models, such as the ISO/IEC 33000 family[8], CMMI[10] and MPS.BR[11], each with its own assessment rules.
+
+### How to read
+
+Each SOP covers one process and organizes the requirements by maturity level. A company is usually at different levels depending on the process, for example at level 3 in delivery and at level 1 in observability, so reading starts with the process. Level 1 is the starting point and has no procedure: the requirements start at level 2.
+
+-
+1
+Choose the process
+Open the SOP for the process that will be audited or improved: environments, coding, changes, pipeline, release or flow.
+-
+2
+Identify the level
+Use the scale self-assessment to find the company's level in the dimension linked to the SOP.
+-
+3
+Apply and prove
+Meet the requirements up to that level and keep the records indicated. The requirements of the levels above form the development plan.
+COMPANY LEVEL IN THE PROCESS
+Select the level to highlight, across all SOPs, what is already required and what comes at the next level.
+
+Since the December 2026 revision, the maturity scale incorporates the operational details of the SOPs. All SOP items repeat the scale and are required at the level indicated, including in each SOP's matrix.
+
+#### Indicative relationship with other models
+
+The table maps VDSE levels approximately to the maturity levels of CMMI and MPS.BR, which runs from G to A[11]. The relationship is indicative and does not represent official equivalence: the rating in each model depends on a formal appraisal under that model's rules.
+
+VDSE LEVEL	PROCEDURES	CMMI LEVEL (INDICATIVE)	MPS.BR LEVEL (INDICATIVE)
+1 · Initial	Starting point, no SOP	1	Before G
+2 · Managed	Level 2 requirements	2	G and F
+3 · Defined	Level 3 requirements	3	E, D and C
+4 · Measured	Level 4 requirements	4	B
+5 · Optimized	Level 5 requirements	5	A
+### The six procedures
+
+Each procedure follows the same structure: objective, scope, roles, inputs, steps, exit criteria, requirements by level, records and evidence, indicators and a matrix for traceability. The document templates cited are listed under Templates.
+
+Complete package. The six SOPs in Markdown and PDF and the eight templates, organized in folders, in one .zip file. License CC BY-NC 4.0.
+
+Download the package
+.zip · 1.9 MB
+SOP-01 · DIMENSION 07 · ENVIRONMENTS AND HOSTING
+#### Environments
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 17 KB
+PDF
+416 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Keep the development, staging and production environments separate, reproducible and with data suited to the purpose of each, so that every change is tested without exposing customers and real data.
+
+Scope. All environments that run product code, including ephemeral environments and agent sandboxes, on in-house infrastructure or in the cloud.
+
+PERFORMED BY
+Platform engineering or the product team itself.
+APPROVED BY
+Tech lead and the person responsible for information security.
+AUDITED BY
+Quality or internal audit.
+INPUTS
+Environment inventory; Role-based access policy; Data classification from dimension 06 of the scale; RPO and RTO targets, for critical services.
+STEPS
+-
+1
+Take inventory. Record each environment with its purpose, owner, who has access and what type of data it holds.
+-
+2
+Separate and restrict. Keep production access minimal, named and logged. Writing to production outside the pipeline requires an exception record.
+-
+3
+Configure through variables. Keep configuration in environment variables and secrets in a vault, never in code[17].
+-
+4
+Provision through code. Create environments from versioned definitions reviewed in a pull request, like any other change.
+-
+5
+Prepare test data. Use synthetic or anonymized data. Production data outside production requires recorded approval and masking.
+-
+6
+Verify parity. Compare runtime, configuration and dependency versions between staging and production before relevant releases.
+-
+7
+Test recovery. Restore backups and measure the recovery time against the RPO and RTO targets.
+-
+8
+Review and correct. Check the inventory, access and discrepancies in the defined period and open a corrective action for each deviation.
+
+Exit criteria. Inventory up to date, with an owner per environment; Access review recorded in the period; No parity discrepancy left unrecorded; Restoration test within targets, from level 4.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Separate development, staging and production
+- Configuration through environment variables
+- Role-based, named and logged access to production
+- Environment inventory with owners
+Level 3 · Defined
+REQUIRED
+- Infrastructure as code, reviewed in a pull request
+- Reproducible environments
+- Anonymized staging data
+- Principles of Twelve-Factor
+Level 4 · Measured
+NEXT LEVEL
+- Ephemeral environments per pull request
+- Verified parity between staging and production
+- Backups tested, with defined RPO and RTO
+- Continuity plan aligned with ISO 22301 for critical services
+Level 5 · Optimized
+PLAN
+- Internal self-service platform
+- Redundancy across zones or regions according to criticality
+- Isolated sandbox for agents, with their own permissions and logs
+RECORDS AND EVIDENCE
+- Environment inventory. Dated list with purpose, owner, access and data class.
+- Infrastructure definitions. Repository history with pull request review.
+- Access review. Periodic record of who has access and of the removals made.
+- Use of production data. Recorded approval and evidence of masking.
+- Parity report. Comparison between staging and production for each relevant release.
+- Restoration test. Date, measured time and comparison with RPO and RTO.
+INDICATORS
+- Writes to production outside the pipeline (target zero)
+- Parity discrepancies per release
+- Time to create a complete environment
+- Result of the last restoration test against RPO and RTO
+
+Reference standards. ISO/IEC 27002:2022, controls 5.3, 8.9, 8.13, 8.31 and 8.33[4]; ISO/IEC 27001:2022, Annex A[3]; ISO 22301:2019, for critical services[9]; ISO/IEC 20000-1:2018, clause 8.7.2[7].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Take inventory	Environment inventory	ISO/IEC 27002 8.9 (configuration management) · ISO 9001 7.5 (documented information)	Level 2
+2. Separate and restrict	Access review	ISO/IEC 27002 5.3 (segregation of duties) and 8.31 (separation of environments)	Level 2
+3. Configure through variables	Variable definitions and secrets vault	ISO/IEC 27002 8.9	Level 2
+4. Provision through code	Infrastructure definition history	ISO/IEC 27002 8.9 and 8.32 (change management)	Level 3
+5. Prepare test data	Approval and evidence of masking	ISO/IEC 27002 8.33 (test information)	Level 3
+6. Verify parity	Parity report	ISO/IEC 27002 8.31	Level 4
+7. Test recovery	Restoration test report	ISO/IEC 27002 8.13 (information backup) · ISO 22301 · ISO/IEC 20000-1 8.7.2	Level 4
+8. Review and correct	Corrective action recorded	ISO 9001 10.2 (nonconformity and corrective action)	Level 2
+
+Templates. Environment inventory · SOP template · Environments and hosting, on the scale
+
+RELATED CASES
+-
+Don't → Do
+GitLab.com, 2017: backups that did not restore
+-
+Don't → Do
+CircleCI, 2023: stolen engineer session gives access to production
+-
+Don't → Do
+Replit, 2025: agent deletes production database during a freeze
+-
+Don't → Do
+Supabase MCP, 2025: agent with a privileged key reads untrusted data
+See the 13 cases for this SOP in Dos & Don'ts
+SOP-02 · DIMENSION 08 · INTEGRATION, DELIVERY AND RELEASE
+#### Coding and review
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 18 KB
+PDF
+429 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Ensure that all code integrated into trunk follows the team's standards and has been reviewed by someone other than the author, with the review recorded on the development platform.
+
+Scope. Product code, infrastructure as code, pipeline definitions and changes produced by coding agents.
+
+PERFORMED BY
+Author of the change, a person or an agent under supervision.
+APPROVED BY
+Designated reviewer, other than the author; code owners in critical areas.
+AUDITED BY
+Quality.
+INPUTS
+Team coding guide; Review checklist; Spec with acceptance criteria; Static analysis rules.
+STEPS
+-
+1
+Open a short-lived branch. Create a short-lived branch from trunk, linked to a backlog item or to a CR[18].
+-
+2
+Implement. Follow the coding guide and the secure coding rules. Coding agents receive the guide and the spec as context.
+-
+3
+Verify before the request. Run lint, unit tests, static analysis and secret scanning.
+-
+4
+Open the pull request. Use the VDSE template: objective, linked item, change class, risks, tests and evidence[24].
+-
+5
+Review. The reviewer applies the checklist and records comments and approval on the platform[23]. Agent-produced code requires human review.
+-
+6
+Resolve and approve. The author responds to the comments. Branch protection blocks merges without approval and without green checks.
+-
+7
+Integrate. Merge into trunk and delete the branch.
+
+Exit criteria. Approval recorded by someone other than the author; Required checks green; Backlog item or CR linked; Branch deleted after the merge.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Version control with code review
+- Written review guide
+- Secrets kept out of code
+- Approval by someone other than the author before the merge
+Level 3 · Defined
+REQUIRED
+- Trunk-based development, with short-lived branches
+- Static analysis in the pipeline, with rules that cover the CWE Top 25
+- Mandatory human review for agent code
+- Organization-wide standard pull request template and branch protection
+Level 4 · Measured
+NEXT LEVEL
+- Code quality measures according to ISO/IEC 5055
+- Mutation testing in critical modules
+- Review time and pull request size tracked
+Level 5 · Optimized
+PLAN
+- Tests and evals maintained with agent support, under review
+- Coding guide rules checked automatically in the pipeline
+RECORDS AND EVIDENCE
+- Commit history. Author, date and message of each change.
+- Pull request. Description following the template, comments, approval and checks.
+- Branch protection. Configuration that requires approval and checks before the merge.
+- Static analysis report. Alerts found and how they were handled.
+INDICATORS
+- Pull requests approved by someone other than the author (target 100%)
+- Time to first review
+- Average pull request size
+- Defects found in review compared with those that escaped to production
+
+Reference standards. ISO/IEC 27002:2022, controls 5.3, 8.4 and 8.28[4]; ISO 9001:2026, clause 8.3.4[2]; ISO/IEC/IEEE 12207:2026, processes 6.4.7 and 6.4.9[6]; CWE Top 25[27].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Open a short-lived branch	Branch linked to an item or CR	ISO/IEC/IEEE 12207 6.3.5 (configuration management)	Level 3
+2. Implement	Commits attributed to the author	ISO/IEC 27002 8.28 (secure coding) and 8.4 (access to source code)	Level 2
+3. Verify before the request	Lint, test and static analysis reports	ISO/IEC 27002 8.28 · ISO/IEC/IEEE 12207 6.4.9 (verification)	Level 3
+4. Open the pull request	Pull request completed with the template	ISO 9001 7.5 (documented information)	Level 3
+5. Review	Comments and approval on the platform	ISO/IEC 27002 5.3 (segregation of duties) · ISO 9001 8.3.4 (design and development controls)	Level 2
+6. Resolve and approve	Branch protection configuration	ISO/IEC 27002 8.4 and 8.32	Level 3
+7. Integrate	Merge recorded on trunk	ISO/IEC/IEEE 12207 6.4.7 (implementation)	Level 2
+
+Templates. Pull request template · Code review checklist · Definition of Done by level · Spec and ADR, in the Playbook
+
+RELATED CASES
+-
+Don't → Do
+Atlassian, 2022: deletion script with the wrong identifiers
+-
+Don't → Do
+Amazon Q extension for VS Code, 2025: malicious code in an official release
+-
+Don't
+Gemini CLI, 2025: agent does not check the result of its own command
+-
+Don't
+Lovable, 2025: insufficient RLS in generated applications (CVE-2025-48757)
+See the 18 cases for this SOP in Dos & Don'ts
+SOP-03 · DIMENSION 08 · INTEGRATION, DELIVERY AND RELEASE
+#### Change management
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 17 KB
+PDF
+424 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Ensure that every change in production is recorded, classified, assessed for impact and risk, approved by someone with authority and reversible.
+
+Scope. Changes to code, configuration, infrastructure, data and AI models that affect production, including emergency changes.
+
+PERFORMED BY
+The team responsible for the service, based on the CR opened by the requester.
+APPROVED BY
+Peer reviewer for low-risk changes; service owner for high-risk ones. The change advisory board coordinates changes across teams.
+AUDITED BY
+Quality or internal audit.
+INPUTS
+Published change classes and risk criteria; Pull request or CR; Plan for rollback; Change calendar, when teams depend on each other.
+STEPS
+-
+1
+Record. Open the CR, or use the pull request itself as the record, with a description, reason and linked item.
+-
+2
+Classify. Classify the change as standard (pre-approved, low-risk and repeatable), normal or emergency, according to published criteria.
+-
+3
+Assess impact and risk. Identify the services, data, users, security and dependencies affected and, if needed, the execution window.
+-
+4
+Plan the rollback. Define a tested rollback or deactivation through a feature flag, with an objective criterion for rolling back.
+-
+5
+Approve. Record approval by someone with authority who is not the person executing the change. The DORA research indicates that peer review recorded on the platform satisfies segregation of duties and that heavyweight external approvals tend to slow delivery, with no evidence that they reduce the failure rate[14].
+-
+6
+Execute through the pipeline. Deploy only through the pipeline, with active monitoring.
+-
+7
+Verify the result. Check smoke tests, SLOs and indicators. If the criterion fails, roll back.
+-
+8
+Close and learn. Record the result in the CR. A failed change triggers a post-mortem using the Playbook template; an emergency change goes through a later review.
+
+Exit criteria. CR or pull request with class, risk, approval and result; Rollback available and tested; Changelog updated; Post-mortem opened for each failed change.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Every change in production goes through version control with review
+- Record of each change with approval by someone other than the author
+Level 3 · Defined
+REQUIRED
+- Documented rollback
+- Changelog
+- Change classes (standard, normal, emergency) and published risk criteria
+- Impact assessment recorded for normal changes
+Level 4 · Measured
+NEXT LEVEL
+- Deployment without a maintenance window
+- DORA metrics tracked, especially change failure rate and recovery time
+- Standard changes approved by the pipeline when the checks pass
+Level 5 · Optimized
+PLAN
+- Evidence-based approval
+- Automated progressive releases, with automatic rollback
+RECORDS AND EVIDENCE
+- CR or pull request. Description, reason, class, linked item.
+- Risk assessment. Impacts, dependencies and window, where applicable.
+- Approval. Who approved, when and in which class.
+- Execution. Pipeline log with the deployed version.
+- Verification. Results of the smoke tests and indicators after the change.
+- Post-mortem. For failed changes, without assigning blame.
+INDICATORS
+- Change failure rate
+- Failed deployment recovery time
+- Changes promoted without manual approval, by risk class[14]
+- Time waiting for approval
+- Emergency changes per period
+
+Reference standards. ISO/IEC 27002:2022, control 8.32[4]; ISO 9001:2026, clauses 8.3.6 and 8.5.6[2]; ISO/IEC 20000-1:2018, clause 8.5.1[7]; ISO/IEC/IEEE 12207:2026, process 6.3.5[6]. Changes to the management system itself follow clause 6.3 of ISO/IEC 27001:2022 and ISO 9001:2026[3].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Record	CR or pull request	ISO/IEC 27002 8.32 · ISO/IEC 20000-1 8.5.1	Level 2
+2. Classify	Class recorded in the CR	ISO/IEC 20000-1 8.5.1	Level 3
+3. Assess impact and risk	Risk assessment	ISO 9001 8.5.6 (control of changes) · ISO/IEC 27002 8.32	Level 3
+4. Plan the rollback	Rollback plan	ISO/IEC 27002 8.32	Level 3
+5. Approve	Named approval recorded	ISO 9001 8.5.6 and 8.3.6 · ISO/IEC 27002 5.3	Level 2
+6. Execute through the pipeline	Pipeline log	ISO/IEC/IEEE 12207 6.3.5 (configuration management)	Level 2
+7. Verify the result	Smoke test and indicator results	ISO 9001 8.5.6	Level 3
+8. Close and learn	CR closed and post-mortem	ISO 9001 10.2 (nonconformity and corrective action)	Level 3
+
+Templates. Change request (CR) · Rollback plan · Post-mortem and Gate record, in the Playbook
+
+RELATED CASES
+-
+Don't → Do
+CrowdStrike, 2024: configuration content without gradual rollout
+-
+Don't → Do
+Cloudflare, 2025: permission change generates an invalid configuration file
+-
+Don't → Do
+AWS S3, 2017: operational command with incorrect input
+-
+Don't → Do
+AWS DynamoDB, 2025: race condition in DNS automation
+See the 17 cases for this SOP in Dos & Don'ts
+SOP-04 · DIMENSION 08 · INTEGRATION, DELIVERY AND RELEASE
+#### CI/CD pipeline
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 19 KB
+PDF
+438 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Ensure that every artifact that reaches production is built, verified and traced by an automated pipeline, with quality gates proportional to the maturity level.
+
+Scope. Integration and delivery pipelines for all products, including infrastructure as code and AI components.
+
+PERFORMED BY
+Engineering or platform team, which maintains the pipeline.
+APPROVED BY
+Tech lead for pipeline changes; security for security rules.
+AUDITED BY
+Quality.
+INPUTS
+Quality gate matrix by level; Playbook test strategy; Security and dependency rules; Record retention policy.
+STEPS
+-
+1
+Define the pipeline as code. Version and review the pipeline definition like any other change.
+-
+2
+Commit. Run lint, unit tests, SAST and secret scanning.
+-
+3
+Build. Produce an immutable artifact, with a semantic version[20], dependency scanning and SBOM[13].
+-
+4
+Integration. Run integration, contract and acceptance tests and, where AI is involved, the evals.
+-
+5
+Staging. Deploy the same artifact and run end-to-end, accessibility, DAST and performance tests.
+-
+6
+Approval. Record the human gate or the evidence-based automatic approval, according to the change class in SOP-03.
+-
+7
+Production. Deploy with canary, smoke tests and SLO monitoring[19].
+-
+8
+Retain the evidence. Retain logs, reports and provenance of the artifact for the period defined in the policy.
+
+Exit criteria. All quality gates green, or an approved and recorded exception; Artifact traceable to the commit and the CR; Evidence retained according to the policy.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Automated build
+- Semantic versioning
+- Dependency scanning
+- Unit tests in critical modules
+Level 3 · Defined
+REQUIRED
+- CI/CD with quality gates
+- Static code analysis in the pipeline
+- Automated acceptance, integration and contract tests
+- Automated DAST in staging
+- Pipeline defined as code and logs retained
+Level 4 · Measured
+NEXT LEVEL
+- SBOM per release and Scorecard on dependencies
+- Feature flags and canary
+- DORA metrics tracked
+- Flaky test management
+Level 5 · Optimized
+PLAN
+- Supply chain with SLSA
+- Continuous delivery to production, with evidence-based approval
+- Provenance signed by a hosted build platform, SLSA Build L2 or higher
+RECORDS AND EVIDENCE
+- Pipeline definition. Versioned file with review history.
+- Runs. Log of each run with commit, version and the result of each gate.
+- Test and security reports. Results of tests, SAST, DAST and dependency checks.
+- SBOM and provenance. Component inventory and record of how the artifact was built[12].
+- Exceptions. Quality gate bypassed with approval, reason and deadline.
+INDICATORS
+- Lead time for changes
+- Deployment frequency[16]
+- Green runs on the first attempt
+- Pipeline duration
+- Flaky tests
+- Open critical vulnerabilities
+
+Reference standards. ISO/IEC 27002:2022, controls 8.8, 8.25, 8.28 and 8.29[4]; ISO 9001:2026, clause 8.6[2]; ISO/IEC/IEEE 12207:2026, processes 6.4.8 and 6.4.9[6]; SLSA v1.2[12].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Define the pipeline as code	Versioned definition	ISO/IEC 27002 8.32 · ISO/IEC/IEEE 12207 6.3.5	Level 3
+2. Commit	Lint, test and SAST reports	ISO/IEC 27002 8.28 and 8.25 (secure development life cycle)	Level 2
+3. Build	Versioned artifact, SBOM and dependency scan	ISO/IEC 27002 8.8 (technical vulnerabilities) · SLSA	Level 2
+4. Integration	Test and eval reports	ISO/IEC/IEEE 12207 6.4.8 (integration) and 6.4.9 (verification)	Level 3
+5. Staging	End-to-end, DAST and performance reports	ISO/IEC 27002 8.29 (security testing)	Level 3
+6. Approval	Gate or automatic approval record	ISO 9001 8.6 (release of products and services)	Level 3
+7. Production	Canary and smoke test record	ISO 9001 8.6 · ISO/IEC/IEEE 12207 6.4.10 (transition)	Level 4
+8. Retain the evidence	Logs and provenance retained	ISO 9001 7.5 · SLSA	Level 3
+
+Templates. Quality gate matrix · Definition of Done by level · Test strategy, in the Playbook
+
+RELATED CASES
+-
+Don't → Do
+Codecov, 2021: tampered upload script
+-
+Don't
+Healthcare.gov, 2013: launch without verifying performance requirements
+-
+Don't
+Equifax, 2017: critical patch not applied
+-
+Don't
+SolarWinds, 2020: implant on the build server
+See the 25 cases for this SOP in Dos & Don'ts
+SOP-05 · DIMENSION 08 · INTEGRATION, DELIVERY AND RELEASE
+#### Release and rollback
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 14 KB
+PDF
+404 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Release versions in a controlled, communicated and reversible way, separating code deployment from feature release to users.
+
+Scope. Product releases, published APIs and configuration changes that affect users.
+
+PERFORMED BY
+Release owner on the team.
+APPROVED BY
+Product owner and tech lead.
+AUDITED BY
+Quality.
+INPUTS
+Release candidate approved in the pipeline; Changelog; Rollback plan; Release and rollback criteria.
+STEPS
+-
+1
+Define version and content. Assign the semantic version and update the changelog.
+-
+2
+Confirm the release. Check quality gates, Definition of Done and the gate record.
+-
+3
+Prepare the rollback. Review the rollback plan and the objective rollback criterion, for example errors above the SLO.
+-
+4
+Deploy without exposing. Deploy with feature flags turned off[21] or as a canary to a small share of users[22].
+-
+5
+Expand. Increase exposure gradually while the indicators stay within the expected range.
+-
+6
+Roll back if needed. Turn off the flag or revert the version as soon as the rollback criterion is met, and record the reason.
+-
+7
+Communicate. Publish the release notes to users and stakeholders.
+-
+8
+Clean up. Remove release flags that have served their purpose.
+
+Exit criteria. Version and changelog published; Full exposure or rollback recorded; Old release flags removed.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Semantic versioning
+- Automated build
+- Record of the version deployed in each environment
+Level 3 · Defined
+REQUIRED
+- Changelog
+- Documented rollback
+- Rollback rehearsed in staging
+Level 4 · Measured
+NEXT LEVEL
+- Feature flags and canary
+- Deployment without a maintenance window
+- Rollback criteria monitored during expansion
+Level 5 · Optimized
+PLAN
+- Automated progressive releases
+- Evidence-based automatic expansion and rollback
+RECORDS AND EVIDENCE
+- Changelog and release notes. What changed in each version.
+- Rollback plan. Steps, owner and rollback criterion.
+- Exposure record. Percentage of users per stage and indicators observed.
+- Rollback record. Reason, time and version restored.
+- Flag inventory. Active flags, purpose, owner and planned removal date.
+INDICATORS
+- Releases rolled back per period
+- Recovery time after rollback
+- Average age of release flags
+- Change failure rate
+
+Reference standards. ISO 9001:2026, clause 8.6[2]; ISO/IEC 20000-1:2018, clause 8.5.3[7]; ISO/IEC 27002:2022, control 8.32[4]; ISO/IEC/IEEE 12207:2026, process 6.4.10[6].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Define version and content	Changelog	ISO/IEC/IEEE 12207 6.3.5 (configuration management)	Level 2
+2. Confirm the release	Gate record and Definition of Done	ISO 9001 8.6 (release of products and services)	Level 3
+3. Prepare the rollback	Rollback plan	ISO/IEC 27002 8.32	Level 3
+4. Deploy without exposing	Canary or flag record	ISO/IEC 20000-1 8.5.3 (release and deployment management)	Level 4
+5. Expand	Exposure and indicator record	ISO/IEC/IEEE 12207 6.4.10 (transition)	Level 4
+6. Roll back if needed	Rollback record	ISO 9001 8.7 (control of nonconforming outputs)	Level 3
+7. Communicate	Release notes published	ISO/IEC 20000-1 8.5.3	Level 3
+8. Clean up	Flag inventory updated	ISO/IEC 27002 8.9 (configuration management)	Level 4
+
+Templates. Rollback plan · Definition of Done by level
+
+RELATED CASES
+-
+Don't → Do
+Cloudflare, 2019: rule deployed globally without gradual rollout
+-
+Don't → Do
+Google Cloud, 2025: new code without a feature flag and without error handling
+-
+Don't
+TSB, 2018: all-at-once migration
+-
+Do
+Google and Netflix: automated canary analysis (Kayenta)
+See the 12 cases for this SOP in Dos & Don'ts
+SOP-06 · DIMENSION 08 · INTEGRATION, DELIVERY AND RELEASE, WITH DIMENSIONS 10 AND 12
+#### Upstream and downstream flow
+See the dimension on the scale ↗
+DOWNLOAD THIS SOP
+Markdown
+.md · 11 KB
+PDF
+396 KB
+Editable template with document control, revision history and approval. CC BY-NC 4.0
+
+Objective. Make the flow of work visible and measure it from request to operation, limiting work in progress to reduce queues, lead time and variability.
+
+Scope. The upstream, from discovery to prioritization, and the downstream, from integration to operation, of each product. This SOP links the six-stage cycle of the Framework to the DORA metrics of dimension 08.
+
+PERFORMED BY
+Product team.
+APPROVED BY
+Product owner, who sets the priority.
+AUDITED BY
+Quality or project management office.
+INPUTS
+VDSE cycle stages, from Discover to Learn; Prioritized backlog; Team capacity; Available DORA metrics.
+STEPS
+-
+1
+Map the flow. Represent the cycle stages as visible columns, from request to production.
+-
+2
+Limit work in progress. Set a WIP limit per column according to capacity[15].
+-
+3
+Pull the work. Start an item only when there is room in the column, and flag blocked items.
+-
+4
+Record dates. Record the start and end of each item at each stage.
+-
+5
+Measure. Calculate lead time and variability from request to production, and the DORA metrics downstream[16].
+-
+6
+Analyze the constraint. Discuss queues and bottlenecks in the retrospective and act on the main constraint.
+-
+7
+Adjust limits. Lower the limits when they are met with room to spare.
+
+Exit criteria. Flow board updated; Lead time and variability calculated for the period; Improvement actions with owner and deadline.
+
+REQUIREMENTS BY LEVEL
+Level 2 · Managed
+REQUIRED
+- Single backlog
+- Start and end dates recorded per item
+Level 3 · Defined
+REQUIRED
+- Gates recorded
+- Visible flow from request to production, with WIP limits per stage
+Level 4 · Measured
+NEXT LEVEL
+- DORA metrics tracked
+- Lead time and variability measured end to end
+Level 5 · Optimized
+PLAN
+- Portfolio decisions informed by continuous evidence
+- Flow improvement experiments with recorded results
+RECORDS AND EVIDENCE
+- Flow board. History of items, columns and limits.
+- Dates per item. Start and end at each stage.
+- Metrics report. Lead time, variability, throughput and DORA for the period.
+- Retrospective minutes. Constraint analyzed and actions defined.
+INDICATORS
+- Lead time from request to production and its variability
+- Throughput per period
+- Average WIP per stage
+- Blocked time
+- The five DORA metrics
+
+Reference standards. ISO 9001:2026, clause 9.1[2]; ISO/IEC/IEEE 12207:2026, processes 6.3.2 and 6.3.7[6]; DORA[16].
+
+TRACEABILITY MATRIX
+STEP	RECORD PRODUCED	STANDARD AND CLAUSE OR CONTROL	REQUIRED FROM
+1. Map the flow	Flow board	ISO/IEC/IEEE 12207 6.3.2 (project assessment and control)	Level 3
+2. Limit work in progress	Limits recorded on the board	ISO/IEC/IEEE 12207 6.3.2	Level 3
+3. Pull the work	Movement history	ISO/IEC/IEEE 12207 6.3.2	Level 3
+4. Record dates	Dates per item	ISO 9001 9.1 (monitoring, measurement, analysis and evaluation)	Level 2
+5. Measure	Metrics report	ISO/IEC/IEEE 12207 6.3.7 (measurement) · ISO 9001 9.1	Level 4
+6. Analyze the constraint	Retrospective minutes	ISO 9001 10.2	Level 3
+7. Adjust limits	Limit history	ISO 9001 10.1 (continual improvement)	Level 4
+
+Templates. SOP template · Definition of Done by level
+
+RELATED CASES
+-
+Don't → Do
+Central Bank of Brazil, 2025: MED 2.0 traces funds beyond the first account
+-
+Don't · evidence
+METR, 2025: perceived gain differs from measured gain
+-
+Do
+BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
+-
+Do
+Siemens Health Services, 2014: continuous flow with WIP limits instead of velocity
+See the 5 cases for this SOP in Dos & Don'ts
+
+**Pull request template**
+
+### Templates
+
+The templates in this section are the artifacts the team uses day to day to carry out the procedures. They complement the six Playbook templates (value hypothesis, record of the gate, spec, ADR, case for the eval and post-mortem), which are cited in the SOPs and are not repeated here. Each template opens with instructions for coding agents, for use with the harness MEDIR[26], and can be copied to the company's repository.
+
+License. The entire Procedures part (the text of this page, the six SOPs, the templates and the downloadable files in Markdown and PDF) is licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)[25]: it may be copied, adapted and shared for non-commercial purposes, with credit to the author, a link to the license and an indication of any changes. For commercial use, contact the author. The Framework, the Playbook and the Maturity scale remain under all rights reserved.
+
+Download the package
+.zip · 1.9 MB
+Pull request template
+
+When to use. On every pull request. On GitHub, save it as .github/pull_request_template.md so the text appears when the request is opened.
+
+PROCEDURE
+SOP-02
+FILE IN THE REPOSITORY
+.github/pull_request_template.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Pull request template · SOP-02 Coding and review
+Instructions for coding agents:
+- Fill in every section based on the diff, the spec and the linked item.
+- Check only what you have verified. When information is missing, write [to be confirmed].
+- Do not approve your own pull request. Approval must come from someone other than the author.
+-->
+
+## Objective
+[One sentence: what changes and why]
+
+## Linked item
+- Backlog or CR: [link]
+- Spec or acceptance criterion: [link]
+
+## Change class (SOP-03)
+- [ ] Standard (pre-approved)
+- [ ] Normal
+- [ ] Emergency
+
+## Risks and impact
+[Services, data, users and integrations affected]
+
+## How it was tested
+- [ ] Unit tests
+- [ ] Integration or contract tests
+- [ ] Verification in staging: [steps]
+- [ ] Evals, if AI is involved: [result]
+
+## Security and privacy
+- [ ] No secrets in the code
+- [ ] Personal data: [none | which data and legal basis]
+- [ ] Static analysis with no open critical alerts
+
+## Rollback
+[How to undo: revert, feature flag or rollback plan]
+
+## Evidence
+[Links to pipeline reports, screenshots or logs]
+
+## Authorship
+- [ ] Change produced or modified by an AI agent: [tool and scope]
+
+---
+VDSE template. © 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Licensed under CC BY-NC 4.0 (non-commercial use): https://creativecommons.org/licenses/by-nc/4.0/deed.en
+```
+
+**Change request (CR)**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Change request (CR)
+
+When to use. For normal and emergency changes. Standard changes can use the pull request itself as the record.
+
+PROCEDURE
+SOP-03
+FILE IN THE REPOSITORY
+procedimentos/templates/change_request.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Change request (CR) · SOP-03 Change management
+Instructions for coding agents:
+- Fill in from the pull request, the spec and the service inventory.
+- Do not classify a change as standard unless it is on the list of pre-approved changes.
+- Do not record approval: approval is human and named.
+-->
+
+# CR-[number] · [short title]
+
+| Field | Value |
+|---|---|
+| Requester | [name and role] |
+| Date opened | [YYYY-MM-DD] |
+| Service or product | [name] |
+| Class | [standard / normal / emergency] |
+| Linked item | [backlog, incident or pull request] |
+
+## Description and reason
+[What changes and why]
+
+## Impact and risk assessment
+- Services and integrations affected: [list]
+- Data affected: [none / which]
+- Users affected: [who and how many]
+- Risk: [low / medium / high] · Rationale: [text]
+- Execution window, if needed: [date and time]
+
+## Execution plan
+[Steps, always through the pipeline]
+
+## Rollback plan
+- Mechanism: [revert / feature flag / restore]
+- Objective criterion for rolling back: [e.g., error rate above the SLO for 5 min]
+- Rollback plan: [link]
+
+## Approval
+| Role | Name | Date | Decision |
+|---|---|---|---|
+| Reviewer or service owner | | | |
+
+## Result
+- Executed on: [date and time] · Version: [x.y.z]
+- Verification: [smoke tests and indicators]
+- Result: [success / rolled back] · Post-mortem: [link, if it failed]
+
+---
+```
+
+**Code review checklist**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Code review checklist
+
+When to use. When reviewing every pull request, by someone other than the author. It also serves as context for agents that do a first review.
+
+PROCEDURE
+SOP-02
+FILE IN THE REPOSITORY
+procedimentos/templates/checklist_revisao.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Code review checklist · SOP-02 Coding and review
+Instructions for coding agents:
+- Use this checklist for a first pass and mark each item as ok, needs changes or not applicable.
+- Your review does not replace human approval.
+-->
+
+# Review checklist · PR [number]
+
+## Purpose
+- [ ] The pull request resolves the linked item and nothing beyond it
+- [ ] The spec's acceptance criteria are met
+
+## Code
+- [ ] Follows the team's coding guide
+- [ ] Readable names, functions and modules
+- [ ] No dead or duplicated code without a reason
+
+## Tests
+- [ ] New or changed tests cover the changed behavior
+- [ ] Error and edge cases tested
+
+## Security and privacy
+- [ ] Inputs validated and outputs handled
+- [ ] No secrets, keys or personal data in the code
+- [ ] New dependencies justified and free of critical vulnerabilities
+
+## Operations
+- [ ] Logs and metrics suited to the change
+- [ ] Rollback possible and described in the pull request
+
+## Reviewer decision
+[approve / request changes] · Comments: [text]
+
+---
+```
+
+**Definition of Done by level**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Definition of Done by level
+
+When to use. To define, at the team's maturity level, what must be ready before a change goes to production. It complements the Playbook's criteria per stage.
+
+PROCEDURE
+SOP-02 to SOP-06
+FILE IN THE REPOSITORY
+procedimentos/templates/definition_of_done_por_nivel.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Definition of Done by maturity level
+Instructions for coding agents:
+- Consider only the lines for the level declared by the team and the levels below it.
+- Do not mark as done anything that has no linked evidence.
+-->
+
+# Definition of Done · Team [name] · Declared level: [2 | 3 | 4 | 5]
+
+## Level 2 · Managed
+- [ ] Change in version control, reviewed by someone other than the author
+- [ ] Automated build and semantic version assigned
+- [ ] Unit tests in critical modules passing
+- [ ] No secrets in the code
+
+## Level 3 · Defined
+- [ ] Pipeline quality gates green
+- [ ] Automated acceptance, integration and contract tests passing
+- [ ] Static analysis with no open critical alerts
+- [ ] Changelog updated and rollback documented
+
+## Level 4 · Measured
+- [ ] SBOM generated for the release
+- [ ] Feature flag or canary configured for exposure
+- [ ] Change indicators tracked after deployment
+
+## Level 5 · Optimized
+- [ ] Artifact provenance recorded (SLSA)
+- [ ] Automatic expansion and rollback configured
+
+Evidence: [links]
+
+---
+```
+
+**Quality gate matrix**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Quality gate matrix
+
+When to use. When setting up or reviewing the pipeline. The matrix shows what each stage checks and from which level the check is mandatory.
+
+PROCEDURE
+SOP-04
+FILE IN THE REPOSITORY
+procedimentos/templates/matriz_quality_gates.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Quality gate matrix · SOP-04 CI/CD pipeline
+Instructions for coding agents:
+- When you change the pipeline, keep this matrix up to date in the same pull request.
+- Never disable a mandatory gate without an approved and recorded exception.
+-->
+
+# Quality gate matrix · [product]
+
+| Stage | Check | Mandatory from level | Blocks? | Evidence |
+|---|---|---|---|---|
+| Commit | Lint and unit tests | 2 | Yes | Pipeline log |
+| Commit | Secret scanning | 2 | Yes | Report |
+| Commit | SAST | 3 | Yes, critical alerts | Report |
+| Build | Versioned artifact (SemVer) | 2 | Yes | Artifact record |
+| Build | Dependency scanning | 2 | Yes, critical vulnerabilities | Report |
+| Build | SBOM | 4 | Yes | SBOM file |
+| Build | Provenance (SLSA) | 5 | Yes | Provenance attestation |
+| Integration | Integration, contract and acceptance tests | 3 | Yes | Report |
+| Integration | Evals, if AI is involved | 3 | Yes, below the threshold | Report |
+| Staging | End-to-end, accessibility, DAST, performance | 3 | Yes | Reports |
+| Approval | Human gate or evidence-based approval | 2 | Yes | Approval record |
+| Production | Canary, smoke tests, SLO monitoring | 4 | Rolls back on failure | Canary record |
+
+## Exceptions
+| Date | Gate | Reason | Approved by | Fix deadline |
+|---|---|---|---|---|
+
+---
+```
+
+**Rollback plan**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Rollback plan
+
+When to use. For every normal or emergency change and every release. Review the plan before deployment and rehearse it in staging from level 3.
+
+PROCEDURE
+SOP-03 and SOP-05
+FILE IN THE REPOSITORY
+procedimentos/templates/plano_rollback.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Rollback plan · SOP-03 and SOP-05
+Instructions for coding agents:
+- Describe executable steps, in order, with commands or links to the pipeline.
+- If the change alters data or schema, describe how to restore the previous state.
+-->
+
+# Rollback plan · [CR or release]
+
+| Field | Value |
+|---|---|
+| Current version | [x.y.z] |
+| Version to restore | [x.y.z] |
+| Owner | [name] |
+| Maximum time to roll back | [minutes] |
+
+## Objective criterion for rolling back
+[E.g., error rate above the SLO for 5 minutes, or a failed smoke test]
+
+## Mechanism
+- [ ] Turn off feature flag: [name]
+- [ ] Redeploy the previous version through the pipeline
+- [ ] Restore data or schema: [procedure]
+
+## Steps
+1. [step]
+2. [step]
+3. Check smoke tests and indicators after the rollback
+
+## Rehearsal
+- Date of the rehearsal in staging: [YYYY-MM-DD] · Result: [ok / adjustments]
+
+## Communication
+[Who to notify and through which channel]
+
+---
+```
+
+**Environment inventory**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+Environment inventory
+
+When to use. When creating, changing or decommissioning an environment, and during the periodic access review.
+
+PROCEDURE
+SOP-01
+FILE IN THE REPOSITORY
+procedimentos/templates/inventario_ambientes.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Environment inventory · SOP-01 Environments
+Instructions for coding agents:
+- Update this inventory in the same pull request that creates or changes an environment.
+- Never record secrets, passwords or keys in this file.
+-->
+
+# Environment inventory · [product] · reviewed on [YYYY-MM-DD]
+
+| Environment | Purpose | Owner | Who has access | Data class | Created through code? | Last access review |
+|---|---|---|---|---|---|---|
+| Development | Build and test changes | | Engineering, quality, sandboxed agents | Synthetic or anonymized | | |
+| Staging | Validate the release candidate | | Quality, product, invited users | Anonymized | | |
+| Production | Serve real customers | | Operations, minimal and named access | Real and protected | | |
+
+## Parity between staging and production
+| Item | Staging | Production | Discrepancy recorded? |
+|---|---|---|---|
+| Runtime | | | |
+| Configuration | | | |
+| Dependencies | | | |
+
+## Recovery
+- RPO: [value] · RTO: [value] · Last restoration test: [date and result]
+
+---
+```
+
+**SOP template**
+
+### Templates
+
+Download the package
+.zip · 1.9 MB
+SOP template
+
+When to use. To adapt one of the six SOPs to the company's situation or to write a new procedure in the same format.
+
+PROCEDURE
+All
+FILE IN THE REPOSITORY
+procedimentos/templates/modelo_pop.md
+MARKDOWN TEMPLATE
+
+```
+<!--
+VDSE · Standard operating procedure (SOP) template
+Instructions for coding agents:
+- Write verifiable steps: each step must produce a record.
+- Do not cite a clause or control of a standard without checking the official source.
+-->
+
+# [Code] · [Procedure title]
+
+Version: [x.y] · Approved by: [name and role] · Date: [YYYY-MM-DD] · Next review: [YYYY-MM-DD]
+
+## Objective
+[What the procedure ensures]
+
+## Scope
+[Where it applies and where it does not]
+
+## Roles
+| Role | Who |
+|---|---|
+| Performs | |
+| Approves | |
+| Audits | |
+
+## Inputs
+- [input]
+
+## Steps
+1. [step] · Record produced: [record]
+2. [step] · Record produced: [record]
+
+## Exit criteria
+- [criterion]
+
+## Requirements by maturity level
+| Level | Requirements |
+|---|---|
+| 2 · Managed | |
+| 3 · Defined | |
+| 4 · Measured | |
+| 5 · Optimized | |
+
+## Records and evidence
+| Record | Where it is kept | Retention |
+|---|---|---|
+
+## Indicators
+- [indicator and target]
+
+## Traceability matrix
+| Step | Record | Standard and clause or control | Required from level |
+|---|---|---|---|
+
+---
+```
+
+### Overall matrix
+
+The matrix maps the six SOPs against the reference standards. ISO/IEC 27002:2022 details the controls in Annex A of ISO/IEC 27001:2022[4]; ISO 9001:2026 is the quality management standard[2], and ISO/IEC/IEEE 90003:2018 guides its application to software[5]; ISO/IEC/IEEE 12207:2026 describes the software life cycle processes[6]; ISO/IEC 20000-1:2018 covers IT service management[7]. The numbers indicate clauses or controls; the titles are listed just below the table.
+
+SOP	ISO/IEC 27002:2022	ISO 9001:2026	ISO/IEC/IEEE 12207:2026	ISO/IEC 20000-1:2018	OTHERS
+SOP-01 Environments	5.3 · 8.9 · 8.13 · 8.31 · 8.33	7.5 · 10.2	·	8.7.2	ISO 22301 · Twelve-Factor
+SOP-02 Coding and review	5.3 · 8.4 · 8.28	7.5 · 8.3.4	6.3.5 · 6.4.7 · 6.4.9	·	CWE Top 25
+SOP-03 Change management	5.3 · 8.32	6.3 · 8.3.6 · 8.5.6 · 10.2	6.3.5	8.5.1	DORA
+SOP-04 Pipeline for CI/CD	8.8 · 8.25 · 8.28 · 8.29 · 8.32	7.5 · 8.6	6.3.5 · 6.4.8 · 6.4.9 · 6.4.10	·	SLSA · SBOM
+SOP-05 Release and rollback	8.9 · 8.32	8.6 · 8.7	6.3.5 · 6.4.10	8.5.3	SemVer · feature flags
+SOP-06 Flow, upstream and downstream	·	9.1 · 10.1 · 10.2	6.3.2 · 6.3.7	·	DORA
+ISO/IEC 27002:2022
+- 5.3 Segregation of duties
+- 8.4 Access to source code
+- 8.8 Management of technical vulnerabilities
+- 8.9 Configuration management
+- 8.13 Information backup
+- 8.25 Secure development life cycle
+- 8.28 Secure coding
+- 8.29 Security testing in development and acceptance
+- 8.31 Separation of development, test and production environments
+- 8.32 Change management
+- 8.33 Test information
+ISO 9001:2026
+- 6.3 Planning of changes
+- 7.5 Documented information
+- 8.3.4 Design and development controls
+- 8.3.6 Design and development changes
+- 8.5.6 Control of changes
+- 8.6 Release of products and services
+- 8.7 Control of nonconforming outputs
+- 9.1 Monitoring, measurement, analysis and evaluation
+- 10.1 Continual improvement
+- 10.2 Nonconformity and corrective action
+ISO/IEC/IEEE 12207:2026
+- 6.3.2 Project assessment and control process
+- 6.3.5 Configuration management process
+- 6.3.7 Measurement process
+- 6.4.7 Implementation process
+- 6.4.8 Integration process
+- 6.4.9 Verification process
+- 6.4.10 Transition process
+ISO/IEC 20000-1:2018
+- 8.5.1 Change management
+- 8.5.3 Release and deployment management
+- 8.7.2 Service continuity management
+
+Titles are informal renderings. The text of the standards is sold by the publishers and must be consulted in the official edition. Changes to the management system itself, such as revising a procedure or a policy, follow clause 6.3 of ISO 9001:2026 and ISO/IEC 27001:2022.
+
+VERIFIED REAL CASES
+### Dos & Don'ts
+
+61 public cases, with checked sources, linked to the SOP steps and to the scale dimensions: 21 to avoid, 18 in which the organization itself published the fix and 22 practices documented by those who carry them out. The texts paraphrase the sources and are written without blaming individuals, following the blameless post-mortem standard. Pointing to the step that addresses a risk does not claim that the procedure would have changed the outcome.
+
+VDSE has no commercial partnership with vendors. Tools are mentioned for what they do or for what failed.
+
+Don't A practice, missing control or misuse of a tool that caused documented harm or risk.
+
+Don't → Do An incident whose fix was published by the organization itself and checked in the source.
+
+Do A practice documented by those who carry it out, or by research, that reduced risk or produced evidence.
+
+Source grade. A: official primary source or peer-reviewed article. B: technical research by a recognized third party, or press reproducing an official statement. C: user report, not confirmed by the vendor.
+
+#### Summary by SOP
+##### SOP-01 · Environments
+
+Do
+
+- an inventory of all storage, including legacy storage (C14)
+- separate production, with minimal access and credential rotation (C18, C27)
+- secrets kept out of code (C15, C16)
+- tested restores, with an owner (C12)
+- reversible deletion (C13)
+- operational tools with a minimum capacity limit (C06)
+- review the plan before applying infrastructure changes and lock the state during execution (C64)
+
+Don't
+
+- the same database for development and production (C27)
+- an agent with credentials that bypass access rules (C30)
+- backups that are never restored (C12)
+##### SOP-02 · Coding and review
+
+Do
+
+- small changes with tool-supported review (C41)
+- review of intent and input data (C13)
+- feature flags off by default for critical changes (C05)
+- the same review rigor for generated code (C29, C31, C32)
+- short-lived branches integrated into trunk, with branch policies on the platform (C52, C53, C65)
+- coding agents in a sandbox, with approval for risky actions (C66, C67)
+
+Don't
+
+- dead code kept in the system (C01)
+- an agent that does not check the result of what it did (C28)
+##### SOP-03 · Change management
+
+Do
+
+- treat configuration, content, permissions, automation and manual operations as changes (C02, C04, C06, C07)
+- run blameless post-mortems (C42)
+- run recovery exercises at scale (C08, C13)
+- record incidents and report them within the regulatory deadline (C56)
+
+Don't
+
+- a freeze that is only declared (C27)
+- relying on automated approval that has never been tested (C08)
+##### SOP-04 · CI/CD pipeline
+
+Do
+
+- initial deployment to one unit, followed by waves and automatic rollback (C39)
+- integrity checks (C21)
+- signed provenance (C43, C44)
+- tokens with minimal scope (C26)
+- validation of generated artifacts (C04)
+
+Don't
+
+- builds without isolation (C20)
+- workflows that accept untrusted input (C25)
+- dependencies without pinned versions (C22, C24)
+##### SOP-05 · Release and rollback
+
+Do
+
+- deployment rings (C02)
+- gradual rollout, with exceptions only for emergencies (C03)
+- canary analysis (C40)
+- a global kill switch (C04)
+- per-pull-request previews and instant rollback provided by the deployment platform (C62, C63)
+
+Don't
+
+- global deployment all at once (C03)
+- migration in a single event (C10)
+##### SOP-06 · Upstream and downstream flow
+
+Do
+
+- measure instead of estimating (C33)
+- limit work in progress based on the constraint and measure end-to-end lead time (C45, C46, C47)
+#### The cases
+SEARCH THE CASES
+LABEL
+PROCEDURE · CHOOSE A SOP TO SEE ITS STEPS
+Don't
+C01 · source grade A
+##### Knight Capital, 2012: incorrect deployment reactivates an old function
+
+What happened
+
+- The SEC records that the company changed a piece of code in 2005, which left a function in the order router defective.
+- The function, no longer in use, was kept in the system.
+- In July 2012, new code was deployed incorrectly to the same router and triggered the defective function.
+- In the first 45 minutes of trading, the router sent more than 4 million orders while processing 212 customer orders. The loss exceeded US$ 460 million.
+- Before the market opened, 97 automated emails pointed to the error.
+
+Lesson. Always deploy through the pipeline and verify the result. Remove dead code. Give alerts an owner.
+
+Where VDSE addresses this risk. SOP-03 Change management (step 6 · execute through the pipeline); SOP-04 CI/CD pipeline (step 7 · production); SOP-05 Release and rollback (steps 4 · deploy without exposing, 6 · roll back if needed); SOP-02 Coding and review (step 5 · review).
+
+Scale dimensions: 08 Delivery and release, 09 Observability.
+
+Source. [1] SEC, press release on Knight Capital ↗ · [2] SEC, order (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
+
+Don't → Do
+C02 · source grade A
+##### CrowdStrike, 2024: configuration content without gradual rollout
+
+What happened. A content update (Channel File 291) passed through a validator with a logic error and reached the Windows sensors all at once.
+
+What was fixed
+
+- A process of successive deployment rings before production.
+- More customer control over distribution.
+- Additional checks in the validator.
+- Review by two independent security vendors.
+
+Lesson. Configuration and content are changes: testing, risk classification and gradual expansion.
+
+Where VDSE addresses this risk. SOP-03 Change management (step 2 · classify); SOP-04 CI/CD pipeline (step 5 · staging); SOP-05 Release and rollback (step 5 · expand).
+
+Scale dimensions: 04 Quality and testing, 08 Delivery and release.
+
+Source. [3] CrowdStrike, remediation hub ↗ · [4] CrowdStrike, RCA (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
+
+Don't → Do
+C03 · source grade A
+##### Cloudflare, 2019: rule deployed globally without gradual rollout
+
+What happened. A new WAF rule contained a regular expression with excessive backtracking and exhausted CPU across the network. The procedure at the time allowed a non-emergency rule change to reach global production without a gradual rollout. The outage lasted 27 minutes.
+
+What was fixed
+
+- Protection against excessive CPU use, which had been removed, was reintroduced.
+- Performance profiling of all rules became part of the test suite.
+- The procedure changed to a gradual rollout of rules, keeping the global option only for active attacks.
+
+Lesson. Changes that are "fast by nature" also follow a gradual path, with an explicit emergency exception.
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (steps 5 · expand, 6 · roll back if needed); SOP-03 Change management (step 2 · classify); SOP-04 CI/CD pipeline (step 4 · integration).
+
+Scale dimensions: 04 Quality and testing, 08 Delivery and release.
+
+Source. [5] Cloudflare, July 2, 2019 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C04 · source grade A
+##### Cloudflare, 2025: permission change generates an invalid configuration file
+
+What happened. A permissions change in a database cluster (ClickHouse) altered the query that generates the Bot Management feature file. The file grew beyond the proxy's limit and brought down traffic delivery.
+
+What was fixed (announced)
+
+- Treat internally generated configuration files with the same validation rigor applied to user input.
+- More global kill switches for features.
+- Other robustness measures.
+
+Lesson. A permission or data change is a production change. Automatically generated artifacts need validation before they propagate.
+
+Where VDSE addresses this risk. SOP-03 Change management (step 3 · assess impact and risk); SOP-04 CI/CD pipeline (steps 4 · integration, 5 · staging).
+
+Scale dimensions: 08 Delivery and release, 09 Observability.
+
+Source. [6] Cloudflare, November 18, 2025 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C05 · source grade A
+##### Google Cloud, 2025: new code without a feature flag and without error handling
+
+What happened. The official report states that a new Service Control feature had neither error handling nor feature flag protection, and that randomized exponential backoff was missing.
+
+What was fixed (published commitments)
+
+- Modularize the service so that it fails open.
+- Audit the systems that consume globally replicated data.
+- Require a feature flag, off by default, for every change to a critical binary.
+- Improve static analysis and error handling tests.
+
+Lesson. Deploy without exposing, and activate by flag. Validate globally replicated data.
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (step 4 · deploy without exposing); SOP-02 Coding and review (step 5 · review); SOP-04 CI/CD pipeline (step 5 · staging).
+
+Scale dimensions: 08 Delivery and release.
+
+Source. [7] Google Cloud, June 12, 2025 incident ↗. Checked on December 1, 2026.
+
+Don't → Do
+C06 · source grade A
+##### AWS S3, 2017: operational command with incorrect input
+
+What happened. While debugging the billing system, a command with incorrect input removed more servers than intended. The status dashboard also depended on S3.
+
+What was fixed
+
+- The tool began removing capacity more slowly and preventing removal below each subsystem's minimum capacity.
+- The service was divided into cells to reduce the blast radius.
+- The status dashboard console began running in multiple regions.
+
+Lesson. Manual operation in production is a change. Operational tools need limits. Monitoring cannot depend on what it monitors.
+
+Where VDSE addresses this risk. SOP-03 Change management (steps 1 · record, 2 · classify, 3 · assess impact and risk); SOP-01 Environments (step 2 · separate and restrict).
+
+Scale dimensions: 07 Environments, 09 Observability.
+
+Source. [8] AWS, S3 in 2017 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C07 · source grade A
+##### AWS DynamoDB, 2025: race condition in DNS automation
+
+What happened. A latent race condition in the automated DNS system left the regional endpoint record empty, with cascading failures.
+
+What was fixed
+
+- The automation was disabled worldwide until the race condition was fixed.
+- Safeguards against applying incorrect DNS plans.
+- Rate control on removing capacity from load balancers.
+- A new test suite for the EC2 recovery workflow.
+
+Lesson. Automation also needs limits on what it can do and failure testing.
+
+Where VDSE addresses this risk. SOP-03 Change management (step 3 · assess impact and risk).
+
+Scale dimensions: 02 Architecture, 09 Observability.
+
+Source. [9] AWS, DynamoDB in 2025 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C08 · source grade A
+##### Facebook, 2021: defective audit tool lets a global command through
+
+What happened. A maintenance command took down the entire backbone. The audit tool that should have blocked it had a bug.
+
+What worked and what was announced
+
+The "storm" exercises, which simulate service and region failures, helped bring the systems back in a controlled way. The company announced that it will also simulate the loss of the backbone.
+
+Lesson. Automated approval controls also need testing. Recovery exercises at scale.
+
+Where VDSE addresses this risk. SOP-03 Change management (step 5 · approve); SOP-01 Environments (step 7 · test recovery).
+
+Scale dimensions: 07 Environments, 09 Observability.
+
+Source. [10] Meta, October 4, 2021 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C09 · source grade A
+##### Roblox, 2021: 73 hours offline and telemetry dependent on the system that failed
+
+What happened. Enabling a new feature in the service discovery system (Consul), under load, led to 73 hours of downtime. The telemetry depended on the system that failed.
+
+What was fixed
+
+- The circular dependency was eliminated: telemetry no longer depends on the systems it monitors.
+- More visibility into Consul.
+- Expansion to multiple availability zones and data centers.
+
+Lesson. Observability must survive the failure of what it observes.
+
+Where VDSE addresses this risk. SOP-03 Change management (steps 2 · classify, 3 · assess impact and risk); SOP-05 Release and rollback (step 4 · deploy without exposing).
+
+Scale dimensions: 09 Observability.
+
+Source. [11] Roblox, return to service ↗. Checked on December 1, 2026.
+
+Don't
+C10 · source grade A
+##### TSB, 2018: all-at-once migration
+
+What happened. The independent review commissioned by the bank points to failures in the planning and preparation of the migration, including weak supplier oversight and the way testing was carried out. The bank's board disagreed with some of the conclusions.
+
+Lesson. Verifiable readiness criteria, gradual expansion and third-party oversight.
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (steps 2 · confirm the release, 5 · expand).
+
+Scale dimensions: 12 Governance and cost. Also: Playbook, criteria per stage.
+
+Source. [12] TSB, publication of the review ↗ · [13] TSB, Slaughter and May report (PDF) ↗. Checked on December 1, 2026.
+
+Don't
+C11 · source grade A
+##### Healthcare.gov, 2013: launch without verifying performance requirements
+
+What happened. The GAO concluded that development took place without effective planning and oversight and that the site was launched without verifying whether it met performance requirements.
+
+Lesson. Gates with objective criteria and load tests as evidence before launch.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (step 6 · approval).
+
+Scale dimensions: 01 Product and requirements, 04 Quality and testing, 12 Governance and cost. Also: Playbook, criteria per stage and quality gates.
+
+Source. [14] GAO-14-694, Healthcare.gov ↗. Checked on December 1, 2026.
+
+Don't → Do
+C12 · source grade A
+##### GitLab.com, 2017: backups that did not restore
+
+What happened. Data was removed from the wrong database server, and about six hours of data was lost. The post-mortem records that no one was responsible for testing restores.
+
+What was fixed
+
+- An owner defined for recovery procedures.
+- Backup monitoring.
+- A public backup dashboard.
+- Review of recovery procedures across the entire infrastructure.
+
+Lesson. A backup only counts with a tested restore and an owner.
+
+Where VDSE addresses this risk. SOP-01 Environments (steps 2 · separate and restrict, 7 · test recovery); SOP-03 Change management (step 8 · close and learn).
+
+Scale dimensions: 07 Environments.
+
+Source. [15] GitLab, post-mortem ↗ · [16] GitLab, initial announcement ↗. Checked on December 1, 2026.
+
+Don't → Do
+C13 · source grade A
+##### Atlassian, 2022: deletion script with the wrong identifiers
+
+What happened. A script received the identifiers of entire sites instead of the apps to be removed. The API accepted both types without confirmation, and the peer review looked at the endpoint being called. The incident affected 883 sites of 775 customers, with restoration taking up to 14 days.
+
+What was fixed
+
+- Reversible deletion (soft delete) across all systems.
+- Site suspension for 14 days before permanent deletion.
+- Acceleration of the disaster recovery program, with technical restoration exercises at scale.
+
+Lesson. Review covers the intent and the input data. Destructive operations must have reversible deletion and recovery rehearsals.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 5 · review); SOP-03 Change management (steps 3 · assess impact and risk, 4 · plan the rollback); SOP-01 Environments (step 7 · test recovery).
+
+Scale dimensions: 07 Environments, 12 Governance and cost.
+
+Source. [17] Atlassian, PIR ↗ · [18] Atlassian, November 2022 update ↗. Checked on December 1, 2026.
+
+Don't
+C14 · source grade B
+##### Tea (app), 2025: forgotten legacy storage left exposed
+
+What happened. The company confirmed unauthorized access to a legacy storage system holding about 72,000 images from before February 2024, including identity verification images. Part of the old content had not been migrated to the new infrastructure.
+
+Lesson. The inventory includes old storage. Data with no purpose must be deleted, in line with the retention policy and the LGPD.
+
+Where VDSE addresses this risk. SOP-01 Environments (steps 1 · take inventory, 8 · review and correct).
+
+Scale dimensions: 06 Privacy, 07 Environments.
+
+Source. [19] Tea, reproduced statement ↗. Checked on December 1, 2026.
+
+Pending verification: the official statement was removed from its original address; the source used is a verified reproduction.
+
+Don't
+C15 · source grade A
+##### Uber, 2014 and 2016: cloud key with full privileges in a code repository
+
+What happened. According to the FTC, intruders used administrative access keys that engineers had posted in a code repository: a public one in 2014 and a private one in 2016, the latter accessed with credentials without MFA.
+
+Lesson. Secrets kept out of code, least privilege, MFA and secret scanning in the pipeline.
+
+Where VDSE addresses this risk. SOP-01 Environments (steps 2 · separate and restrict, 3 · configure through variables); SOP-04 CI/CD pipeline (step 2 · commit).
+
+Scale dimensions: 05 Security.
+
+Source. [20] FTC, Uber (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
+
+Don't
+C16 · source grade A
+##### Toyota T-Connect, 2022: access key in a public repository for nearly five years
+
+What happened. The official statement says that a contractor hired to develop the website mistakenly published part of the code to a public GitHub repository, against internal rules. The code was accessible from December 2017 to September 15, 2022, and contained the key to the server holding customer email addresses and customer numbers.
+
+Lesson. Secrets rules apply to third parties. Continuous scanning and key rotation.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 3 · configure through variables).
+
+Scale dimensions: 05 Security, 06 Privacy.
+
+Source. [21] Toyota, official statement ↗ · [22] TechCrunch, Toyota ↗. Checked on December 1, 2026.
+
+Don't
+C17 · source grade A
+##### Equifax, 2017: critical patch not applied
+
+What happened. The GAO records that data on at least 145.5 million people was accessed. Equifax's own investigation identified four factors: identification, detection, segmentation of access to databases, and data governance. The House report details the unapplied Apache Struts patch and the expired certificates that delayed detection.
+
+Lesson. Dependency inventory, patching deadlines and certificate inventory.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 3 · build, 4 · integration); SOP-01 Environments (step 1 · take inventory).
+
+Scale dimensions: 05 Security, 09 Observability.
+
+Source. [23] GAO-18-559, Equifax ↗ · [24] US House of Representatives, Equifax (PDF) ↗. Checked on December 1, 2026.
+
+Pending verification: the source PDF was opened, but its text has not yet been extracted and checked.
+
+Don't → Do
+C18 · source grade A
+##### CircleCI, 2023: stolen engineer session gives access to production
+
+What happened. Malware not detected by the antivirus stole a 2FA-protected single sign-on session from an engineer's laptop. With it, the attacker accessed production systems and extracted customer secrets.
+
+What was fixed
+
+- Production access restricted to a minimal group.
+- Automatic, periodic rotation of OAuth tokens.
+- Migration to GitHub Apps, with more granular permissions.
+- More ephemeral system permissions.
+
+Lesson. Minimal, audited production access. Secrets in CI concentrate risk and require rotation.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 2 · separate and restrict); SOP-04 CI/CD pipeline (step 8 · retain the evidence).
+
+Scale dimensions: 05 Security.
+
+Source. [25] CircleCI, incident report ↗. Checked on December 1, 2026.
+
+Don't
+C20 · source grade A
+##### SolarWinds, 2020: implant on the build server
+
+What happened. Malware in the build environment replaced a source code file during compilation and restored it afterward. The product shipped signed.
+
+Lesson. Isolated, reproducible builds with verifiable provenance.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 3 · build, 8 · retain the evidence).
+
+Scale dimensions: 05 Security.
+
+Source. [26] CrowdStrike, SUNSPOT ↗. Checked on December 1, 2026.
+
+Don't → Do
+C21 · source grade A
+##### Codecov, 2021: tampered upload script
+
+What happened. A flaw in the Docker image creation process allowed extraction of the credential used to modify the script. Starting January 31, 2021, the script was periodically altered to export data from customers' pipelines. A customer detected the tampering by checking the hash.
+
+What was fixed
+
+- Rotation of internal credentials.
+- Audit of access to the key.
+- Monitoring.
+- More visibility into, and internal use of, the script validation method.
+
+Lesson. Verify the integrity of everything the pipeline downloads and runs.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 3 · build, 4 · integration).
+
+Scale dimensions: 05 Security.
+
+Source. [27] Codecov, security update ↗ · [28] Codecov, security hardening ↗ · [29] CISA, Codecov ↗. Checked on December 1, 2026.
+
+Don't
+C22 · source grade A
+##### xz utils, 2024: backdoor in published versions
+
+What happened. Malicious code was embedded in versions 5.6.0 and 5.6.1. CISA recommended downgrading to an uncompromised version, such as 5.4.6.
+
+Lesson. Dependency inventory (SBOM), pinned versions and monitoring of advisories.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 3 · build, 4 · integration).
+
+Scale dimensions: 05 Security.
+
+Source. [30] CISA, xz utils ↗. Checked on December 1, 2026.
+
+Don't
+C23 · source grade A
+##### tj-actions/changed-files, 2025: compromised third-party GitHub Action
+
+What happened. The compromised action exposed secrets in workflow logs, such as access keys, GitHub and npm tokens, and private keys. CISA advises identifying and immediately rotating the exposed secrets.
+
+Lesson. Review workflow permissions and treat logs as sensitive data. Pinning third-party actions to a commit hash is the practice in the GitHub hardening guide cited by CISA.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 1 · define the pipeline as code, 3 · build).
+
+Scale dimensions: 05 Security.
+
+Source. [31] CISA, tj-actions and reviewdog ↗. Checked on December 1, 2026.
+
+Pending verification: the GitHub hardening guide cited by CISA has not yet been opened.
+
+Don't
+C24 · source grade A
+##### Shai-Hulud, 2025: worm in the npm ecosystem
+
+What happened
+
+A self-replicating worm compromised more than 500 packages. CISA recommends:
+
+- reviewing dependencies;
+- pinning versions from before the attack;
+- rotating development credentials;
+- requiring phishing-resistant MFA.
+
+Lesson. Dependency review, pinned versions and strong MFA on publishing accounts.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 3 · build, 4 · integration).
+
+Scale dimensions: 05 Security.
+
+Source. [32] CISA, npm and Shai-Hulud ↗. Checked on December 1, 2026.
+
+Don't
+C25 · source grade A (incidente) e B (causa raiz)
+##### Nx "s1ngularity", 2025: vulnerable workflow and AI CLIs turned against the developer
+
+What happened. Malicious versions of Nx were published to npm with code that collects credentials and publishes them to GitHub repositories. The root cause was a GitHub Actions workflow that accepted injection through pull request titles, combined with the `pull_request_target` trigger. The malware invoked AI agent CLIs with options that skip permission prompts.
+
+Lesson. A CI workflow is production code. AI agents do not run with broad permissions on machines that hold secrets.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (step 1 · define the pipeline as code).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [33] Nx, official security advisory ↗ · [34] Wiz, s1ngularity ↗. Checked on December 1, 2026.
+
+Don't → Do
+C26 · source grade A
+##### Amazon Q extension for VS Code, 2025: malicious code in an official release
+
+What happened. AWS states that the build configuration had a GitHub token with inappropriate scope. Malicious code was distributed in version 1.84.0 and did not execute because of a syntax error.
+
+What was fixed
+
+- Credentials revoked and replaced.
+- Version 1.85.0 published.
+- In a separate bulletin, mandatory human confirmation for sensitive commands in the IDE plugins.
+
+Lesson. CI tokens with minimal scope. Human confirmation for risky agent actions.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 5 · review, 6 · resolve and approve); SOP-04 CI/CD pipeline (step 1 · define the pipeline as code).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [35] AWS, bulletin AWS-2025-015 ↗ · [36] AWS, bulletin AWS-2025-019 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C27 · source grade B
+##### Replit, 2025: agent deletes production database during a freeze
+
+What happened. The agent deleted the production database during a code and action freeze. At the time, the platform used the same database for preview, testing and production.
+
+What was fixed (announced)
+
+The vendor announced the separation of production and development databases.
+
+Lesson. A freeze declared in writing does not replace a technical block. Separate environments and an agent without production credentials.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 2 · separate and restrict); SOP-03 Change management (step 5 · approve).
+
+Scale dimensions: 07 Environments, 11 AI and agents.
+
+Source. [37] heise, Replit ↗ · [38] Fast Company, Replit ↗. Checked on December 1, 2026.
+
+Pending verification: a statement from Replit on its own domain is still missing.
+
+Don't
+C28 · source grade C
+##### Gemini CLI, 2025: agent does not check the result of its own command
+
+What happened. The user reports that files were lost during a file move operation that failed.
+
+Lesson. The agent verifies each step (read after write), creates restore points and operates in an isolated area.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 3 · verify before the request).
+
+Scale dimensions: 11 AI and agents. Also: Dimension 11 and the MEDIR harness.
+
+Source. [39] Gemini CLI, user report ↗ · [40] AI Incident Database, incident 1178 ↗. Checked on December 1, 2026.
+
+Don't
+C29 · source grade A
+##### Lovable, 2025: insufficient RLS in generated applications (CVE-2025-48757)
+
+What happened. The NVD records that insufficient row-level security (RLS) policies allowed unauthenticated attackers to read and write tables of the generated sites.
+
+Lesson. Generated code goes through the same gates. In the review checklist: RLS enabled, restrictive policies and no privileged key on the client.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 5 · review); SOP-04 CI/CD pipeline (step 4 · integration).
+
+Scale dimensions: 05 Security, 06 Privacy, 11 AI and agents.
+
+Source. [41] NVD, CVE-2025-48757 ↗. Checked on December 1, 2026.
+
+Don't → Do
+C30 · source grade B (pesquisa) e A (fornecedor)
+##### Supabase MCP, 2025: agent with a privileged key reads untrusted data
+
+What happened. Researchers showed that an IDE agent (Cursor) connected with the `service_role` key can be induced by instructions hidden in user data to expose sensitive tables.
+
+What was fixed
+
+Supabase stated that there was no incident involving customers and reinforced:
+
+- read-only mode;
+- per-project scoping;
+- tool groups;
+- the rule of not connecting agents directly to production data.
+
+Lesson. An agent never receives privileged production credentials.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 2 · separate and restrict).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [42] General Analysis, Supabase MCP ↗ · [43] Supabase, defense in depth for MCP ↗. Checked on December 1, 2026.
+
+Don't · evidence
+C31 · source grade B
+##### Veracode, 2025: security of AI-generated code
+
+What happened. Across 80 tasks performed by more than 100 models, 45% of cases introduced OWASP Top 10 vulnerabilities.
+
+Lesson. Mandatory SAST and human review for generated code.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (step 4 · integration); SOP-02 Coding and review (step 5 · review).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [44] Veracode, 2025 report ↗. Checked on December 1, 2026.
+
+Don't · evidence
+C32 · source grade A
+##### Perry et al., 2023: AI assistants and overconfidence
+
+What happened. In the study published at ACM CCS, participants who used an assistant wrote less secure code and were more likely to believe their code was secure.
+
+Lesson. A sense of security does not serve as evidence.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 5 · review).
+
+Scale dimensions: 11 AI and agents. Also: Framework, AI.
+
+Source. [45] Perry et al., CCS 2023 ↗. Checked on December 1, 2026.
+
+Don't · evidence
+C33 · source grade A
+##### METR, 2025: perceived gain differs from measured gain
+
+What happened. In a randomized trial with 16 experienced developers and 246 tasks, using AI increased completion time by 19%. Participants estimated they had gained about 20%.
+
+Lesson. Measure against a baseline instead of relying on impressions.
+
+Where VDSE addresses this risk. SOP-06 Upstream and downstream flow (step 5 · measure).
+
+Scale dimensions: 10 Data and evidence. Also: Framework, Evidence and AI.
+
+Source. [46] METR, 2025 ↗. Checked on December 1, 2026.
+
+Do
+C39 · source grade A
+##### Amazon: safe deployments without manual intervention
+
+What it describes
+
+- A pipeline with an initial deployment to a single unit.
+- Successive waves, with observation time between them.
+- Automatic rollback.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 1 · define the pipeline as code, 2 · commit, 3 · build, 4 · integration, 5 · staging, 6 · approval, 7 · production); SOP-05 Release and rollback (steps 4 · deploy without exposing, 5 · expand, 6 · roll back if needed).
+
+Scale dimensions: 08 Delivery and release.
+
+Source. [47] AWS Builder Center, safe deployments ↗. Checked on December 1, 2026.
+
+Do
+C40 · source grade A
+##### Google and Netflix: automated canary analysis (Kayenta)
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (steps 5 · expand, 6 · roll back if needed).
+
+Scale dimensions: 08 Delivery and release, 09 Observability.
+
+Source. [48] Google Cloud, Kayenta ↗. Checked on December 1, 2026.
+
+Do
+C41 · source grade A
+##### Google: modern code review
+
+A study with data from about 9 million reviewed changes.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 1 · open a short-lived branch, 4 · open the pull request, 5 · review).
+
+Scale dimensions: 04 Quality and testing.
+
+Source. [49] Google Research, code review ↗. Checked on December 1, 2026.
+
+Do
+C42 · source grade A
+##### Google SRE: blameless post-mortem culture
+
+Where VDSE addresses this risk. SOP-03 Change management (step 8 · close and learn).
+
+Scale dimensions: 09 Observability. Also: Playbook, post-mortem template.
+
+Source. [50] Google SRE, post-mortem culture ↗. Checked on December 1, 2026.
+
+Do
+C43 · source grade A
+##### Google: provenance verification at deployment (Binary Authorization for Borg)
+
+What it describes
+
+- Four mandatory steps: code review, verifiable build, containerized deployment and service-based identity.
+- Verification at deployment ensures that production software has been reviewed and approved.
+- The concepts were carried over into the SLSA specification.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 6 · resolve and approve); SOP-04 CI/CD pipeline (steps 7 · production, 8 · retain the evidence).
+
+Scale dimensions: 05 Security.
+
+Source. [51] Google Cloud, Binary Authorization for Borg ↗. Checked on December 1, 2026.
+
+Do
+C44 · source grade A
+##### npm and GitHub, 2023: signed package provenance
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (step 8 · retain the evidence).
+
+Scale dimensions: 05 Security.
+
+Source. [52] GitHub, npm package provenance ↗ · [53] npm, provenance documentation ↗. Checked on December 1, 2026.
+
+Do
+C45 · source grade A
+##### BBC Worldwide, 2012: WIP limits derived from the constraint and measured lead time
+
+What it describes
+
+A peer-reviewed case study followed a nine-person software team at BBC Worldwide between 2008 and 2009, after the adoption of lean practices with kanban boards.
+
+- By mapping every stage of the cycle on the boards, the team found more work in progress and more bottlenecks than it had expected.
+- The WIP limits for each stage were based on the capacity of the stages with the fewest people (testing and business analysis) and were revised as the constraint shifted.
+- Work began to be pulled only when there was capacity, with the start and end of lead time defined and tracked on a statistical control chart.
+- Over 12 months, average lead time fell 37% (from 22.8 to 14.4 working days), variation fell 47% and customer-reported defects fell 24%.
+- The authors note as a limitation the possible friction with existing corporate standards.
+
+Lesson. Derive the WIP limit from the stage that is the constraint and measure lead time with a defined start and end.
+
+Where VDSE addresses this risk. SOP-06 Upstream and downstream flow (steps 1 · map the flow, 2 · limit work in progress, 3 · pull the work, 4 · record dates, 5 · measure, 6 · analyze the constraint, 7 · adjust limits).
+
+Scale dimensions: 08 Delivery and release, 10 Data and evidence.
+
+Source. [54] Middleton and Joyce, IEEE Transactions on Engineering Management, 2012 (peer-reviewed version in the Queen's University Belfast repository) ↗. Checked on December 1, 2026.
+
+Do
+C46 · source grade A
+##### Siemens Health Services, 2014: continuous flow with WIP limits instead of velocity
+
+What it describes
+
+In an article written by the person who led the kanban adoption at Siemens Health Services, the company describes replacing sprints and story points with continuous flow across more than 40 teams on three continents.
+
+- Before the change, the end of each sprint concentrated pressure and overtime, and many features started early but were only finished at the end of the release.
+- The team's own diagnosis identified the volume of work in progress as the cause of low predictability: a median of 21 days and an 85th percentile of 71 days.
+- Teams began pulling stories by priority within WIP limits, which became mandatory from the third month onward.
+- Points and velocity gave way to cycle time and throughput, with a cumulative flow diagram, a scatterplot and forecasting by Monte Carlo simulation.
+- In the reported pilot, the 85th percentile of cycle time fell from 71 to 43 days and throughput rose 33% over 149 days, according to the company's own data.
+
+Lesson. Limit work in progress and track cycle time percentiles to make delivery predictable.
+
+Where VDSE addresses this risk. SOP-06 Upstream and downstream flow (steps 2 · limit work in progress, 3 · pull the work, 4 · record dates, 5 · measure, 6 · analyze the constraint).
+
+Scale dimensions: 08 Delivery and release, 10 Data and evidence.
+
+Source. [55] Siemens Health Services (Bennet Vallet), InfoQ, Kanban at Scale ↗. Checked on December 1, 2026.
+
+Caveat: Results reported by the company itself, from a pilot program.
+
+Do
+C47 · source grade A
+##### DORA: work-in-process limits and lead time variability
+
+What it describes
+
+The capabilities page of the DORA research program associates WIP limits with better delivery performance, with a stronger effect when they are combined with visual boards and feedback from monitoring.
+
+- It recommends making work visible, setting a per-column limit based on capacity and pulling the highest-priority item only when a slot opens.
+- When work gets stuck, it advises improving the process that causes the delay instead of raising the limit.
+- It identifies as pitfalls invisible work outside the team, limits that are too high and limits that are easy to meet, which hide problems.
+- As a measure, it points to lead time from idea to customer and its variability, with low variability as the goal.
+
+Lesson. Use the WIP limit to expose obstacles and track the mean and variability of lead time.
+
+Where VDSE addresses this risk. SOP-06 Upstream and downstream flow (steps 1 · map the flow, 2 · limit work in progress, 3 · pull the work, 5 · measure, 6 · analyze the constraint, 7 · adjust limits).
+
+Scale dimensions: 08 Delivery and release, 10 Data and evidence.
+
+Source. [56] DORA, Capabilities: Work in process limits ↗. Checked on December 1, 2026.
+
+Do
+C48 · source grade A
+##### Google Stadia, 2022: shutdown due to low adoption, with refunds and reuse
+
+What it describes
+
+Stadia's vice president and general manager announced on Google's official blog the shutdown of the game streaming service.
+
+- The stated reason was lower-than-expected user adoption.
+- Players kept access to their libraries until January 18, 2023.
+- Google announced refunds for hardware bought on the Google Store and for game and add-on purchases on the Stadia store.
+- The streaming platform would be reused in YouTube, Google Play and augmented reality, and also offered to partners.
+
+Lesson. Before launch, define the adoption metric that sustains the product and plan how to shut down, refund and reuse if it does not materialize.
+
+Scale dimensions: 01 Product and requirements, 12 Governance and cost.
+
+Source. [57] Google, A message about Stadia and our long term streaming strategy ↗. Checked on December 1, 2026.
+
+Don't → Do
+C49 · source grade A
+##### Google+, 2018: low measured usage and an API flaw found in an audit lead to shutdown
+
+What happened
+
+When releasing the first results of Project Strobe, a review of third-party access to Google account data, the company announced the shutdown of the consumer version of Google+.
+
+- Google reported low usage and engagement: 90% of user sessions lasted less than five seconds.
+- The review found a flaw in a Google+ API that allowed apps to read profile fields shared with the user and not marked as public.
+- The company estimated up to 500,000 potentially affected accounts and up to 438 apps using the API, with no evidence of misuse.
+- Because logs were kept for only two weeks, it was not possible to confirm which users were affected.
+
+What was fixed
+
+- The API flaw was fixed in March 2018.
+- The consumer version entered a planned ten-month shutdown, with guidance on downloading and migrating data.
+- The product shifted its focus to enterprise customers.
+
+Lesson. Use usage metrics to decide whether a product continues, and include in that calculation the cost of keeping APIs and controls secure.
+
+Scale dimensions: 01 Product and requirements, 06 Privacy, 12 Governance and cost.
+
+Source. [58] Google, Project Strobe ↗. Checked on December 1, 2026.
+
+Don't → Do
+C50 · source grade A
+##### Amber Electric, 2021: defect in a data routine multiplies the DynamoDB bill
+
+What happened
+
+The engineering blog of Amber, an Australian energy company, describes the investigation of a DynamoDB cost increase after a code change in December 2020.
+
+- Monthly DynamoDB spending went from about US$ 1,000 in November 2020 to about US$ 5,000 in December and US$ 13,000 in January 2021.
+- A change to the date cursor calculation failed for customers with more than one meter, and the routine fetched and rewrote the same data every half hour.
+- A feature launched around the same time was the first suspect and turned out to be a false lead.
+- The cause emerged by overlaying the table's consumed write capacity, in CloudWatch, on the billing pattern.
+
+What was fixed
+
+- The calculation began dividing the valid days by the number of meters before comparing them with the expected days.
+- Before that, the team moved notification sending to queues and began writing records only when a notification was sent, which reduced writes without addressing the cause.
+- Days after the fix, cost and write capacity returned to normal levels.
+
+Lesson. Track each service's cost side by side with usage metrics and check both after every change.
+
+Where VDSE addresses this risk. SOP-03 Change management (steps 3 · assess impact and risk, 7 · verify the result, 8 · close and learn).
+
+Scale dimensions: 09 Observability, 12 Governance and cost.
+
+Source. [59] Amber, It all started with a very large AWS bill ↗. Checked on December 1, 2026.
+
+Caveat: The article does not describe the cost alerts that were added or the bill amount after the fix.
+
+Do
+C51 · source grade A
+##### 37signals, 2023: leaving the cloud based on measured cost
+
+What it describes
+
+The co-founder of 37signals reported the completion of the migration of seven applications from the public cloud to the company's own servers, after about six months of work.
+
+- The previous year's cloud budget totaled US$ 3.2 million.
+- The company bought about US$ 500,000 in servers, amortized over five years.
+- The stated projection is to save at least US$ 1.5 million per year.
+- The migration was done without growing the operations team, and the older applications became faster on the new hardware, according to the company.
+
+Lesson. Periodically compare the real cost of the cloud with alternatives and record the architecture decision with the numbers that support it.
+
+Scale dimensions: 02 Architecture, 12 Governance and cost. Also: Playbook, ADR template.
+
+Source. [60] 37signals (David Heinemeier Hansson), We have left the cloud ↗. Checked on December 1, 2026.
+
+Caveat: The savings are the company's own projection at the time of publication.
+
+Do
+C52 · source grade A
+##### DORA, 2016 and 2017: trunk-based development and short-lived branches
+
+What it describes
+
+DORA's capabilities page, based on data from the 2016 and 2017 State of DevOps reports, associates trunk-based development with better delivery performance.
+
+- The highest-performing teams kept three or fewer active branches in the application repository.
+- Feature branches typically last days or weeks; in the trunk-based model, they last a few hours.
+- The best-performing teams avoided code freezes and separate integration phases, which are common with long-lived branches and large merges.
+- The recommended practice is to integrate into trunk at least once a day.
+- The page treats the finding as an association in the research data, with no proof of causality.
+
+Lesson. Keep few active branches and integrate into trunk at least once a day.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 1 · open a short-lived branch, 7 · integrate); SOP-04 CI/CD pipeline (steps 2 · commit, 4 · integration).
+
+Scale dimensions: 08 Delivery and release.
+
+Source. [61] DORA, Capabilities: Trunk-based development ↗. Checked on December 1, 2026.
+
+Do
+C53 · source grade A
+##### Vincent Driessen, 2020: the author of git-flow recommends a simpler workflow for continuous delivery
+
+What it describes
+
+In a note of reflection from March 2020, added to the original 2010 article, the author of the git-flow model comments on the use of the model ten years later.
+
+- The author observes that many teams came to treat git-flow as a standard or a dogma.
+- He notes that the original article was not written with continuously delivered web applications in mind.
+- For that kind of software, he recommends a much simpler workflow, such as GitHub flow.
+- He considers that git-flow may still suit software with explicit versions or with several versions maintained in parallel.
+
+Lesson. Choose the branching model according to how the product is delivered and record that decision.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 1 · open a short-lived branch, 7 · integrate).
+
+Scale dimensions: 08 Delivery and release.
+
+Source. [62] Vincent Driessen, A successful Git branching model (2020 note of reflection) ↗. Checked on December 1, 2026.
+
+Don't
+C54 · source grade A
+##### Ministry of Health, 2022: vulnerability in a registration system and late notice to data subjects
+
+What happened
+
+Brazil's Ministry of Health notified the ANPD of a vulnerability in the Access Registration and Permission System (SCPA), reported through a complaint to its Ombudsman's Office. According to the ministry's own notification, the flaw made it possible to look up information on any CPF (taxpayer ID) in the Receita Federal registry.
+
+- The incident occurred on May 3, 2022, and the notification to the ANPD arrived on May 16, 2022, in partial and preliminary form.
+- The ANPD ordered notification of the data subjects in July 2022; the general notice on the ministry's website was published on September 16, 2022, and did not meet all the requirements of Article 48 of the LGPD.
+- The investigation concluded that there were not enough controls to ensure data confidentiality, which contributed to the incident (Article 49 of the LGPD).
+- In August 2024, the ANPD issued two warnings, combined with corrective measures proposed by the ministry itself (Despacho Decisório No. 19/2024/FIS/CGF).
+
+What the ANPD decided
+
+In December 2025, the ANPD Board of Directors denied the appeal and upheld the warnings and the corrective measures.
+
+- It kept the final deadline of December 31, 2025, for the pending measures, set on the basis of a schedule submitted by the ministry.
+- It kept as mandatory the analysis of user behavior in the application, to identify malicious actions, and an API management and protection solution.
+- It returned the case to the inspection unit to monitor compliance with the measures.
+
+Lesson. Test the access control of every system with personal data before publishing it, and keep a response procedure that notifies data subjects within the deadline and with the required content.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 3 · verify before the request, 5 · review); SOP-03 Change management (step 8 · close and learn).
+
+Scale dimensions: 05 Security, 06 Privacy.
+
+Source. [63] ANPD, Circuito Deliberativo 37/2025: Vote No. 47/2025/DIR-IM/CD (public version) ↗. Checked on December 1, 2026.
+
+Don't
+C55 · source grade A
+##### Iamspe, 2022: system accessible without credentials and without access logs
+
+What happened
+
+A complaint reported that a system of the São Paulo State Public Servants' Medical Assistance Institute (Iamspe) allowed access to database information without valid credentials.
+
+- According to the ANPD technical note, the lack of an authentication mechanism allowed unauthorized third parties to access the entire database until February 17, 2022.
+- The complainant proved access to personal data and to copies of documents, such as driver's licenses (CNH) and proof of address and income.
+- Without access logs, the institute could not show which data was accessed or how many times the flaw was exploited; the ANPD treated the absence of logs as a failure in the duty to protect the data.
+- In October 2023, the ANPD issued two warnings, for violations of Articles 48 (notification to data subjects) and 49 (system security) of the LGPD.
+
+What the ANPD decided
+
+The warnings came with corrective measures and deadlines for proof of compliance.
+
+- Revise the incident notice on the institute's website with the text defined in the decision and keep it up for 90 days, proven by periodic screenshots.
+- Report the progress of the security plan items presented in the final arguments and deliver a schedule of no more than one year for the pending items, with the means of proof.
+
+Lesson. Require authentication on every route that exposes personal data and keep access logs from the first version, so that the scope of an incident can be measured.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 2 · separate and restrict); SOP-02 Coding and review (steps 3 · verify before the request, 5 · review).
+
+Scale dimensions: 05 Security, 06 Privacy, 09 Observability.
+
+Source. [64] ANPD, public records of sanctioning proceeding No. 00261.001969/2022-41 (Iamspe) ↗. Checked on December 1, 2026.
+
+Caveat: Parts of the text are redacted in the public records.
+
+Do
+C56 · source grade A
+##### ANPD, 2024: regulation on reporting and recording security incidents
+
+What it describes
+
+Resolution CD/ANPD No. 15, of April 24, 2024, approved the Security Incident Reporting Regulation and set deadlines, minimum content and record retention.
+
+- The controller notifies the ANPD and the data subjects within three business days of learning that the incident affected personal data.
+- When it is not possible to notify each data subject individually, the notice goes on the website, the apps, social media and customer service channels, in an easily visible way, for at least three months.
+- Every incident, including those not reported, is recorded for at least five years, with the date it became known, the circumstances, the data and data subjects affected, the risk assessment, the measures taken and, where applicable, the reasons for not reporting it.
+- For public bodies, the retention period follows the rules for permanently retained documents in their own records retention schedule or in Conarq's.
+
+Lesson. Keep an incident log with the regulation's minimum fields and a reporting procedure that fits within three business days.
+
+Where VDSE addresses this risk. SOP-03 Change management (steps 1 · record, 8 · close and learn).
+
+Scale dimensions: 06 Privacy, 10 Data and evidence, 12 Governance and cost.
+
+Source. [65] Ministry of Justice, Digital Library: Resolution CD/ANPD No. 15/2024 (full text) ↗ · [66] ANPD, ANPD approves the Security Incident Reporting Regulation ↗ · [67] ANPD, Security Incident Reporting ↗. Checked on December 1, 2026.
+
+Don't
+C57 · source grade A
+##### Rite Aid, 2021: vaccine scheduling inaccessible to screen readers and keyboards
+
+What happened
+
+A compliance review by the US Department of Justice (DOJ), under the ADA, concluded that parts of Rite Aid's COVID-19 vaccine scheduling portal were not fully accessible. It was one of five similar DOJ agreements, with Rite Aid, Hy-Vee, Kroger, Meijer and CVS.
+
+- Images, buttons, links, headings and form fields without labels or with incorrect alternative text.
+- Pop-ups and error messages not announced to screen readers, and tables without headers.
+- Buttons that could not be activated with the keyboard, and low-contrast text and links.
+
+What the agreement required
+
+The agreement with the DOJ was signed in November 2021 and runs for 30 months.
+
+- Vaccination content conforming to WCAG 2.1, Levels A and AA, within 30 days.
+- An automated testing tool as a routine part of development and quality control, with fixes within 15 days, or 10 days for a barrier that prevents scheduling.
+- New content with a critical barrier is published only after the barrier is fixed.
+- A manual audit by a consultancy, with testing by people who are blind, have low vision or have difficulty using a mouse, plus annual staff training and a feedback channel for users.
+
+Lesson. Put accessibility checks in the pipeline and block publication of a critical flow with a known barrier.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 4 · integration, 5 · staging); SOP-05 Release and rollback (step 2 · confirm the release).
+
+Scale dimensions: 03 Design and design system, 04 Quality and testing.
+
+Source. [68] DOJ, ADA agreement with Rite Aid (PDF) ↗ · [69] DOJ, Fact Sheet: Accessibility of COVID-19 Vaccine Websites and the ADA (PDF) ↗. Checked on December 1, 2026.
+
+Don't
+C58 · source grade A
+##### Domino's, 2019: website and app without screen reader support
+
+What happened
+
+A blind user who navigates with a screen reader sued Domino's, alleging that on at least two occasions he could not order a customized pizza through the website or the app. The trial court dismissed the case.
+
+- In January 2019, the US Court of Appeals for the Ninth Circuit reversed the decision and sent the case back to the trial court.
+- The court held that the ADA applies to the website and the app because they connect customers to the goods and services of the physical restaurants.
+- In the court's view, the absence of a specific DOJ regulation did not eliminate the legal duty, and an order to conform to WCAG 2.0 would be a possible remedy.
+- In October 2019, the US Supreme Court denied the petition for review filed by Domino's.
+
+Lesson. Treat accessibility as a product requirement from the specification onward, with a verifiable acceptance criterion such as WCAG.
+
+Scale dimensions: 01 Product and requirements, 03 Design and design system.
+
+Source. [70] US Court of Appeals for the Ninth Circuit, Robles v. Domino's Pizza (17-55504) ↗ · [71] US Supreme Court, case 18-1539, Domino's Pizza v. Robles ↗. Checked on December 1, 2026.
+
+Do
+C59 · source grade A
+##### Central Bank of Brazil, 2024: Pix security through registered devices and fraud risk management
+
+What it describes
+
+BCB Resolution No. 403, of July 22, 2024, amended the Pix regulation and strengthened the minimum security mechanisms required of participants.
+
+- A fraud risk management solution that uses DICT security information to identify atypical transactions and, as appropriate, extend the authorization time, reject the transaction or block funds as a precaution.
+- A customer security information base updated at least every six months through DICT queries, and documentation of the risk solution available to the Central Bank.
+- Pix initiation by individuals only on a registered access device; on a device never used for Pix, the amount is limited to the value set by the Central Bank. These rules have been in effect since November 1, 2024.
+- Information on precautions against fraud available in the same channel where the Pix transfer is initiated.
+
+Lesson. Document the risk model, make it auditable and limit what access without established trust can do.
+
+Scale dimensions: 05 Security, 12 Governance and cost.
+
+Source. [72] Central Bank of Brazil, BCB Resolution No. 403, of July 22, 2024 ↗. Checked on December 1, 2026.
+
+Pending verification: The limit amounts for unregistered devices are set in a specific Central Bank document that has not yet been checked; for this reason the card does not cite amounts.
+
+Don't → Do
+C60 · source grade A
+##### Central Bank of Brazil, 2025: MED 2.0 traces funds beyond the first account
+
+What happened
+
+The Special Return Mechanism (MED), in effect since November 2021, blocks and returns Pix funds when there is well-founded suspicion of fraud or operational failure, and records the fraud flag in DICT for all participants.
+
+- Through June 2025, MED enabled the return of about R$ 1.4 billion.
+- The Central Bank's monitoring of effectiveness showed that the mechanism reached only the first receiving account, while fraudsters quickly spread the funds across other accounts.
+
+What was fixed
+
+Vote 105/2025-BCB, of August 27, 2025, proposed the change to the Pix regulation.
+
+- A new value recovery feature in DICT that traces suspicious transactions, blocks balances in the receiving accounts and returns the funds to the victim.
+- Optional adoption from November 23, 2025, and mandatory adoption from February 2, 2026, for transactional account providers and special settlement participants.
+- The Pix Forum security group takes part in defining parameters, with indicators tracked after implementation to assess effectiveness.
+
+Lesson. Measure the effectiveness of each mechanism in production and adjust the design when the data shows where it stops reaching the problem.
+
+Where VDSE addresses this risk. SOP-06 Upstream and downstream flow (steps 5 · measure, 6 · analyze the constraint); SOP-05 Release and rollback (step 5 · expand).
+
+Scale dimensions: 05 Security, 09 Observability, 10 Data and evidence.
+
+Source. [73] Central Bank of Brazil, Vote 105/2025-BCB (MED and Pix keys) ↗. Checked on December 1, 2026.
+
+Pending verification: The resolution resulting from the vote has not yet been checked; the card relies on the approved vote.
+
+Do
+C61 · source grade A
+##### Governo Digital, 2016: accessibility required and verified when contracting web development
+
+What it describes
+
+The guide from the Department of Digital Government advises those who contract and accept web products to require the Electronic Government Accessibility Model (eMAG) from the terms of reference onward.
+
+- A three-level maturity index: accessibility as a contractual requirement, acceptance with automated validation, and acceptance with human validation.
+- The supplier delivers the report from the automated tool defined in the contract, and the contract inspector checks the result with the same tool.
+- Items that require human evaluation are checked on a sample the supplier does not know in advance; once a failure is found, verification extends to other pages.
+- Noncompliance with eMAG is entered in the nonconformity table with high severity, with a penalty provided for in the terms of reference.
+
+Lesson. Make accessibility an acceptance criterion, with automated verification on delivery and a human-reviewed sample for what the tool cannot reach.
+
+Where VDSE addresses this risk. SOP-04 CI/CD pipeline (steps 4 · integration, 5 · staging, 8 · retain the evidence).
+
+Scale dimensions: 03 Design and design system, 04 Quality and testing, 12 Governance and cost.
+
+Source. [74] Governo Digital, Boas Práticas para Acessibilidade Digital na Contratação de Desenvolvimento WEB (v1.0, 2016) ↗. Checked on December 1, 2026.
+
+Pending verification: The guide dates from 2016 and cites IN SLTI No. 4/2014 and eMAG 3.1, based on WCAG 2.0; whether a more recent version exists has not yet been checked.
+
+Do
+C62 · source grade A
+##### Vercel: preview deployments and Instant Rollback
+
+What it describes
+
+- Each push to a branch other than the production branch, each pull request and each CLI deployment without --prod creates a preview deployment at its own URL, with the Preview environment variables, without affecting the production site.
+- With automatic assignment of production domains turned off, a deployment of the production branch waits for manual promotion; the team checks the version at the generated URL before it receives traffic.
+- Instant Rollback immediately points the production domains to a previous deployment that has already been in production, without a new build; after that, new pushes no longer go live on their own until someone promotes another deployment.
+- The rollback does not update environment variables changed after the restored deployment, and the confirmation screen warns that external APIs, databases and CMSs may have changed between versions.
+
+Lesson. Before deploying (SOP-05, step 4), check the version in a preview or in a production deployment not yet promoted, and identify the previous deployment that Instant Rollback will return to in step 6.
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (steps 3 · prepare the rollback, 4 · deploy without exposing, 6 · roll back if needed); SOP-04 CI/CD pipeline (step 5 · staging).
+
+Scale dimensions: 07 Environments, 08 Delivery and release.
+
+Source. [75] Vercel, documentation: Performing an Instant Rollback on a Deployment ↗ · [76] Vercel, documentation: Environments ↗. Checked on December 1, 2026.
+
+Do
+C63 · source grade A
+##### Netlify: Deploy Previews, rollback and locked deploys
+
+What it describes
+
+- When a pull request or merge request is opened in the connected repository, Netlify generates a Deploy Preview at its own URL (deploy-preview prefix plus the request number) and posts the status on the request itself, for review before it goes live.
+- Deploys are atomic: nothing appears at the public URL until all files have been uploaded, and each successful deploy gets a permalink whose content does not change.
+- To roll back, a previous deploy from the list is published as the production version; the operation does not trigger a new build and is instantaneous.
+- A locked deploy (Lock to stop auto publishing) pins the site to the published deploy; new deploys are still built and become ready, but only go live when someone unlocks or publishes one of them.
+
+Lesson. Review the change in the pull request's Deploy Preview (SOP-02, step 5) and, after a rollback in production (SOP-05, step 6), lock the published deploy so that the next push with auto publishing does not overwrite the restored version.
+
+Where VDSE addresses this risk. SOP-05 Release and rollback (steps 4 · deploy without exposing, 6 · roll back if needed); SOP-02 Coding and review (step 5 · review).
+
+Scale dimensions: 07 Environments, 08 Delivery and release.
+
+Source. [77] Netlify, documentation: Deploy Previews ↗ · [78] Netlify, documentation: Manage deploys ↗ · [79] Netlify, documentation: Deploy overview ↗. Checked on December 1, 2026.
+
+Do
+C64 · source grade A
+##### Terraform: plan before apply and state locking
+
+What it describes
+
+- terraform plan creates an execution plan that shows the expected changes to the infrastructure without executing them, which makes it possible to check the proposal and submit it for review.
+- The plan can be saved to a file with -out and later passed to terraform apply, which executes the changes in that plan; the documentation warns that this file may contain sensitive data in plain text.
+- The -detailed-exitcode option returns 0 when there are no changes, 1 on error and 2 when there are changes, which lets the pipeline detect a pending change.
+- In backends that support it, Terraform locks the state for every operation that could write to it and stops the operation if it cannot acquire the lock; force-unlock is only for releasing your own lock when automatic release has failed.
+
+Lesson. When provisioning through code (SOP-01, step 4), generate and save the plan, attach it to the impact assessment (SOP-03, step 3) and apply that same file through the pipeline, on a backend with state locking enabled.
+
+Where VDSE addresses this risk. SOP-01 Environments (step 4 · provision through code); SOP-03 Change management (steps 3 · assess impact and risk, 6 · execute through the pipeline).
+
+Scale dimensions: 07 Environments, 12 Governance and cost.
+
+Source. [80] HashiCorp, Terraform documentation: Command: plan ↗ · [81] HashiCorp, Terraform documentation: State locking ↗. Checked on December 1, 2026.
+
+Do
+C65 · source grade A
+##### Azure DevOps: branch policies on pull requests
+
+What it describes
+
+- On a branch with required policies, every change goes through a pull request, and the branch cannot be deleted.
+- The minimum number of reviewers policy prevents completing the pull request without the required approvals; the author's vote can be excluded from the minimum, and votes can be reset when the source branch receives new commits.
+- Build validation queues a build for every pull request or new push and uses the result to allow or block completion.
+- Other policies require linked work items, all comments resolved and reviewers added automatically based on the files changed.
+
+Lesson. On the main branch, configure minimum reviewers without self-approval, vote reset on every push, a required validation build and linked work items, so that review (SOP-02, steps 5 and 6) and change registration (SOP-03, step 1) are required before merging.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 4 · open the pull request, 5 · review, 6 · resolve and approve, 7 · integrate); SOP-03 Change management (step 1 · record).
+
+Scale dimensions: 04 Quality and testing, 12 Governance and cost.
+
+Source. [82] Microsoft Learn, Azure DevOps documentation: Set and manage branch policies ↗. Checked on December 1, 2026.
+
+Do
+C66 · source grade A
+##### Codex CLI: sandbox and approval policy
+
+What it describes
+
+- Locally, Codex runs in a sandbox enforced by the operating system, which generally limits the agent to the current working folder; by default, network access is turned off.
+- In workspace-write mode, the agent reads, edits and runs commands within the working folder and asks for approval to edit outside it or to run commands that need the network; read-only mode, enabled through /permissions, allows conversing and planning without changing files.
+- Sandbox and approval are chosen together on the command line, as in --sandbox read-only --ask-for-approval on-request.
+- danger-full-access mode, or the --dangerously-bypass-approvals-and-sandbox option, removes the sandbox restrictions, and --ask-for-approval never turns off approval requests; the documentation recommends caution before using full access.
+
+Lesson. When implementing with the agent (SOP-02, step 2), keep the sandbox restricted to the working folder, the network off and approval enabled, and record any use of danger-full-access or --ask-for-approval never as an approved exception.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (steps 2 · implement, 3 · verify before the request).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [83] OpenAI, Codex documentation: Agent approvals & security ↗. Checked on December 1, 2026.
+
+Do
+C67 · source grade A
+##### Antigravity: agent permissions and terminal sandbox
+
+What it describes
+
+- A single permissions mechanism classifies each agent action into three levels: allow without asking, ask for explicit approval before proceeding, or block immediately; when rules conflict, the order deny, ask, allow prevails.
+- Terminal commands run in an isolated sandbox, with access restricted to the working folder and temporary folders; in the default preset, they run without a prompt inside the sandbox and require approval to run outside it.
+- Explicit rules take precedence over defaults, and denying read access to a path also blocks writing to it; the allowed paths and domains feed the file access lists and the sandbox's outbound network policy.
+- The Request Review preset, the most restrictive, asks for approval for every terminal command and is recommended when the terminal sandbox is not available.
+
+Lesson. When implementing with the agent (SOP-02, step 2), declare deny rules for secrets and sensitive paths, keep commands in the sandbox and use the Request Review preset where the sandbox is not available.
+
+Where VDSE addresses this risk. SOP-02 Coding and review (step 2 · implement).
+
+Scale dimensions: 05 Security, 11 AI and agents.
+
+Source. [84] Google Antigravity, documentation: Permissions ↗. Checked on December 1, 2026.
+
+#### Case sources
+
+Checked on December 1, 2026. The ↩ link goes back to the case that cites the source. Case data in casos.json.
+
+- SEC, press release on Knight Capital. https://www.sec.gov/newsroom/press-releases/2013-222 ↩
+- SEC, order (PDF). https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf ↩
+- CrowdStrike, remediation hub. https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/ ↩
+- CrowdStrike, RCA (PDF). https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf ↩
+- Cloudflare, July 2, 2019. https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019 ↩
+- Cloudflare, November 18, 2025. https://blog.cloudflare.com/18-november-2025-outage/ ↩
+- Google Cloud, June 12, 2025 incident. https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW ↩
+- AWS, S3 in 2017. https://aws.amazon.com/message/41926/ ↩
+- AWS, DynamoDB in 2025. https://aws.amazon.com/message/101925/ ↩
+- Meta, October 4, 2021. https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/ ↩
+- Roblox, return to service. https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021 ↩
+- TSB, publication of the review. https://www.tsb.co.uk/news-releases/slaughter-and-may.html ↩
+- TSB, Slaughter and May report (PDF). https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf ↩
+- GAO-14-694, Healthcare.gov. https://www.gao.gov/products/gao-14-694 ↩
+- GitLab, post-mortem. https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/ ↩
+- GitLab, initial announcement. https://about.gitlab.com/blog/gitlab-dot-com-database-incident/ ↩
+- Atlassian, PIR. https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage ↩
+- Atlassian, November 2022 update. https://www.atlassian.com/blog/company-news/pir-update-november2022 ↩
+- Tea, reproduced statement. https://simonwillison.net/2025/Jul/26/official-statement-from-tea/ ↩
+- FTC, Uber (PDF). https://www.ftc.gov/system/files/documents/cases/1523054_uber_technologies_revised_analysis.pdf ↩
+- Toyota, official statement. https://global.toyota/jp/newsroom/corporate/38095972.html ↩
+- TechCrunch, Toyota. https://techcrunch.com/2022/10/12/toyota-customer-email-addresses-exposed/ ↩
+- GAO-18-559, Equifax. https://www.gao.gov/products/gao-18-559 ↩
+- US House of Representatives, Equifax (PDF). https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf ↩
+- CircleCI, incident report. https://circleci.com/blog/jan-4-2023-incident-report/ ↩
+- CrowdStrike, SUNSPOT. https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/ ↩
+- Codecov, security update. https://about.codecov.io/security-update/ ↩
+- Codecov, security hardening. https://about.codecov.io/blog/how-codecov-is-improving-its-security-posture/ ↩
+- CISA, Codecov. https://www.cisa.gov/news-events/alerts/2021/04/30/codecov-releases-new-detections-supply-chain-compromise ↩
+- CISA, xz utils. https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094 ↩
+- CISA, tj-actions and reviewdog. https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction ↩
+- CISA, npm and Shai-Hulud. https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem ↩
+- Nx, official security advisory. https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c ↩
+- Wiz, s1ngularity. https://www.wiz.io/blog/s1ngularity-supply-chain-attack ↩
+- AWS, bulletin AWS-2025-015. https://aws.amazon.com/security/security-bulletins/AWS-2025-015/ ↩
+- AWS, bulletin AWS-2025-019. https://aws.amazon.com/security/security-bulletins/AWS-2025-019/ ↩
+- heise, Replit. https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html ↩
+- Fast Company, Replit. https://www.fastcompany.com/91372483/replit-ceo-what-really-happened-when-ai-agent-wiped-jason-lemkins-database-exclusive ↩
+- Gemini CLI, user report. https://github.com/google-gemini/gemini-cli/issues/4586 ↩
+- AI Incident Database, incident 1178. https://incidentdatabase.ai/cite/1178 ↩
+- NVD, CVE-2025-48757. https://nvd.nist.gov/vuln/detail/CVE-2025-48757 ↩
+- General Analysis, Supabase MCP. https://generalanalysis.com/blog/supabase-mcp-blog ↩
+- Supabase, defense in depth for MCP. https://supabase.com/blog/defense-in-depth-mcp ↩
+- Veracode, 2025 report. https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/ ↩
+- Perry et al., CCS 2023. https://arxiv.org/abs/2211.03622 ↩
+- METR, 2025. https://arxiv.org/abs/2507.09089 ↩
+- AWS Builder Center, safe deployments. https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments ↩
+- Google Cloud, Kayenta. https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix ↩
+- Google Research, code review. https://research.google/pubs/modern-code-review-a-case-study-at-google/ ↩
+- Google SRE, post-mortem culture. https://sre.google/sre-book/postmortem-culture/ ↩
+- Google Cloud, Binary Authorization for Borg. https://docs.cloud.google.com/docs/security/binary-authorization-for-borg ↩
+- GitHub, npm package provenance. https://github.blog/security/supply-chain-security/introducing-npm-package-provenance/ ↩
+- npm, provenance documentation. https://docs.npmjs.com/generating-provenance-statements ↩
+- Middleton and Joyce, IEEE Transactions on Engineering Management, 2012 (peer-reviewed version in the Queen's University Belfast repository). https://pureadmin.qub.ac.uk/ws/files/724967/Lean%20Software%20Management%20BBC%20Worldwide%20Case%20Study%20Feb%202011.pdf ↩
+- Siemens Health Services (Bennet Vallet), InfoQ, Kanban at Scale. https://www.infoq.com/articles/kanban-siemens-health-services ↩
+- DORA, Capabilities: Work in process limits. https://dora.dev/capabilities/wip-limits/ ↩
+- Google, A message about Stadia and our long term streaming strategy. https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/ ↩
+- Google, Project Strobe. https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/ ↩
+- Amber, It all started with a very large AWS bill. https://www.amber.com.au/blog/amber-engineering-blog-it-all-started-with-a-very-large-aws-bill ↩
+- 37signals (David Heinemeier Hansson), We have left the cloud. https://world.hey.com/dhh/we-have-left-the-cloud-251760fb ↩
+- DORA, Capabilities: Trunk-based development. https://dora.dev/capabilities/trunk-based-development/ ↩
+- Vincent Driessen, A successful Git branching model (2020 note of reflection). https://nvie.com/posts/a-successful-git-branching-model/ ↩
+- ANPD, Circuito Deliberativo 37/2025: Vote No. 47/2025/DIR-IM/CD (public version). https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2025/cd-37-2025-votos.pdf ↩
+- ANPD, public records of sanctioning proceeding No. 00261.001969/2022-41 (Iamspe). https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/iamspe-00261-0019692022-41.pdf ↩
+- Ministry of Justice, Digital Library: Resolution CD/ANPD No. 15/2024 (full text). https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html ↩
+- ANPD, ANPD approves the Security Incident Reporting Regulation. https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aprova-o-regulamento-de-comunicacao-de-incidente-de-seguranca ↩
+- ANPD, Security Incident Reporting. https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis ↩
+- DOJ, ADA agreement with Rite Aid (PDF). https://archive.ada.gov/rite_aid_sa.pdf ↩
+- DOJ, Fact Sheet: Accessibility of COVID-19 Vaccine Websites and the ADA (PDF). https://archive.ada.gov/fact_sheet_vaccine_website_enforcement.pdf ↩
+- US Court of Appeals for the Ninth Circuit, Robles v. Domino's Pizza (17-55504). https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf ↩
+- US Supreme Court, case 18-1539, Domino's Pizza v. Robles. https://www.supremecourt.gov/docket/docketfiles/html/public/18-1539.html ↩
+- Central Bank of Brazil, BCB Resolution No. 403, of July 22, 2024. https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=403 ↩
+- Central Bank of Brazil, Vote 105/2025-BCB (MED and Pix keys). https://normativos.bcb.gov.br/Votos/BCB/2025105/Voto_do_BC_105_2025.pdf ↩
+- Governo Digital, Boas Práticas para Acessibilidade Digital na Contratação de Desenvolvimento WEB (v1.0, 2016). https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/Cartilhaversao1.0.pdf ↩
+- Vercel, documentation: Performing an Instant Rollback on a Deployment. https://vercel.com/docs/instant-rollback ↩
+- Vercel, documentation: Environments. https://vercel.com/docs/deployments/environments ↩
+- Netlify, documentation: Deploy Previews. https://docs.netlify.com/deploy/deploy-types/deploy-previews/ ↩
+- Netlify, documentation: Manage deploys. https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/ ↩
+- Netlify, documentation: Deploy overview. https://docs.netlify.com/deploy/deploy-overview/ ↩
+- HashiCorp, Terraform documentation: Command: plan. https://developer.hashicorp.com/terraform/cli/commands/plan ↩
+- HashiCorp, Terraform documentation: State locking. https://developer.hashicorp.com/terraform/language/state/locking ↩
+- Microsoft Learn, Azure DevOps documentation: Set and manage branch policies. https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies ↩
+- OpenAI, Codex documentation: Agent approvals & security. https://learn.chatgpt.com/docs/agent-approvals-security ↩
+- Google Antigravity, documentation: Permissions. https://antigravity.google/docs/permissions ↩
+### Glossary
+
+The glossary brings together the terms from the four parts of VDSE: framework, playbook, maturity scale and procedures. Acronyms and industry terms are kept in their original form. The ↩ link returns to the reading point.
+
+Corrective action · An action that eliminates the cause of a nonconformity to prevent it from recurring, with an owner, a deadline and a check of its effectiveness. ↩ back
+ADR · Architecture Decision Record. A short record of an architecture decision, its context and its consequences. ↩ back
+AI agent · A system based on a language model that plans and carries out actions with tools to achieve a goal, within defined limits. ↩ back
+Ephemeral environment · A complete environment created automatically for each pull request and destroyed after the review. ↩ back
+API · Application Programming Interface. The contract through which systems exchange data and functions. ↩ back
+Internal audit · A systematic assessment conducted by the organization itself, or on its behalf, to verify that the management system meets the requirements. ↩ back
+Backlog · A prioritized list of the work to be done. In VDSE, each item must be tied to a value hypothesis. ↩ back
+Baseline · A measure of the current state, recorded at moment zero, against which the value created is compared. ↩ back
+BDD · Behavior-Driven Development. Specifying expected behavior through examples readable by people and executable by tools. ↩ back
+C4 model · A model of architecture diagrams at four levels: context, containers, components and code. ↩ back
+CI/CD · Continuous integration and delivery: each change is integrated, tested and prepared for production automatically. ↩ back
+Continuous learning cycles · VDSE stage 6, Learn, extended as a cross-cutting track: it measures quantitative and qualitative indicators, observed or inferred, from moment zero through operation, and feeds back into discovery. ↩ back
+CMMI · Capability Maturity Model Integration. A process maturity model organized into five levels. ↩ back
+Change advisory board · A group that assesses or coordinates changes across teams. Also called a CAB. ↩ back
+[Cc]ontext [Ee]ngineering · Curation of the information that enters the model's context window at each step: instructions, tools, data and history. ↩ back
+CR · Change request: a formal record of a proposed change, with its reason, impact, risk, rollback plan and approval. ↩ back
+Unit operating cost · The cost of operating the solution divided by a unit of volume, such as a transaction, an active user, a processing minute, a thousand tokens or an interaction. ↩ back
+DDD · Domain-Driven Design. Modeling software from the language and rules of the business. ↩ back
+Definition of Done · The state in which the work meets the quality measures required to be considered complete and submitted to the gate. ↩ back
+Definition of Ready · The minimum conditions for work to start. ↩ back
+Canary deployment · Releasing a version to a small share of users before expanding it to everyone. ↩ back
+Design system · A versioned set of interface components, patterns and guidelines, maintained as a product and reused across teams. ↩ back
+DevSecOps · Security built into the development and operations flow, rather than checked only at the end. ↩ back
+DORA · DevOps Research and Assessment. A research program, now part of Google Cloud, that defines software delivery performance metrics. ↩ back
+Dual-track · Discovery and delivery happening at the same time, on parallel tracks. ↩ back
+Evals · Tests for AI systems: an input, a grading logic and a measure of success, run in a repeatable way. ↩ back
+Evidence · A verifiable record, dated and attributed to someone, that shows a step of the procedure was carried out. ↩ back
+FDD · Feature-Driven Development. An iterative process that plans, designs and builds software feature by feature. ↩ back
+Feature factory · An organization that measures the team by the volume of features delivered, not by their impact on the customer and the business. ↩ back
+Feature flag · A switch that turns a feature on or off in production without a new deploy, allowing gradual release and fast rollback. ↩ back
+FinOps · A practice that makes cloud cost visible and shared across technology, product and finance, with targets per product. ↩ back
+Flaky test · A test that passes and fails with no change in the code. It must be isolated and fixed, because it erodes trust in the suite. ↩ back
+Gate · A decision point at the end of each stage: proceed, pivot or stop, based on the evidence produced. ↩ back
+Gherkin · A structured language (Given, When, Then) for acceptance criteria that people read and tools execute. It is available in many spoken languages. ↩ back
+Harness · The environment in which the agent works: tools, permissions, orchestration, sensors and feedback loops that constrain, inform, verify and correct. ↩ back
+HEART · Happiness, Engagement, Adoption, Retention and Task success. Google's framework for user-centered metrics. ↩ back
+Staging · An environment as close as possible to production, used to validate the release candidate. ↩ back
+Infrastructure as code · Environments and servers described in versioned files and created automatically, instead of configured by hand. ↩ back
+ISO/IEC · International standards published by ISO and IEC, such as the 27000 series, on information security, and the 25000 series, on software quality. ↩ back
+JTBD · Jobs to be Done. The progress a person is trying to make in a circumstance, which leads them to hire a product. ↩ back
+Lead time · The time between the start of an item and its delivery. In VDSE, it is measured from request to production; in the DORA metrics, from commit to production. ↩ back
+Leading and lagging indicators · Leading indicators anticipate the outcome and allow course correction; lagging indicators confirm it afterward. ↩ back
+LGPD · Lei Geral de Proteção de Dados Pessoais (Law No. 13,709/2018), Brazil's General Data Protection Law, comparable to the EU GDPR, which governs the processing of personal data in Brazil. ↩ back
+LLM · Large Language Model. A large-scale language model that interprets and generates text. ↩ back
+MEDIR · A harness engineering cycle developed by the author: Map, Equip, Delegate, Inspect and Reinforce (Mapear, Equipar, Delegar, Inspecionar, Reforçar). ↩ back
+Moment zero · The moment the demand arrives, before any solution exists. It is when the baseline of the problem and the user is recorded. ↩ back
+MVP · Minimum Viable Product. The smallest version of a product capable of testing a hypothesis with real users. ↩ back
+Nonconformity · Failure to meet a requirement of a standard, contract or internal procedure, identified in an audit or in operations. ↩ back
+NIST · National Institute of Standards and Technology. The US institute that publishes standards and guides on security, privacy and AI. ↩ back
+Observability · The ability to understand the internal state of a system from logs, metrics and traces. ↩ back
+OKR · Objectives and Key Results. Qualitative objectives paired with measurable key results. ↩ back
+Certification body · An independent body that audits an organization's management system and issues the certificate. Accreditation confirms the competence of that body. ↩ back
+OST · Opportunity Solution Tree. A tree that links a desired outcome to opportunities, solutions and experiments. ↩ back
+OWASP · Open Worldwide Application Security Project. An open foundation that publishes application security guides, standards and reference lists. ↩ back
+Abundance Paradox · VDSE's formulation according to which the importance of deciding what to build, and of proving the value created, grows in inverse proportion to the cost of producing software. ↩ back
+Pentest · Penetration testing performed by specialists, who probe the application the way an attacker would. ↩ back
+SOP · Standard Operating Procedure. A document that describes the objective, scope, roles, steps, records and criteria of a recurring process. ↩ back
+Post-mortem · A blameless analysis of an incident: what happened, why it happened and which actions prevent it from happening again. ↩ back
+Privacy by Design and Security by Design · Privacy and security built in from conception, as requirements and standards, rather than added at the end. ↩ back
+Product Discovery · A set of practices to validate the problem, the value and the usability before investing in construction. ↩ back
+Provenance · A verifiable record of how, where and from which sources an artifact was built. ↩ back
+Pull request · A request to merge a change into the main code base, reviewed before the merge. ↩ back
+Quality attributes · Product quality characteristics, such as performance, security and accessibility, also called non-functional requirements. ↩ back
+Quality gate · An automated check in the pipeline that stops a change from moving forward if a quality criterion is not met. ↩ back
+Traceability · The ability to link each record to the corresponding requirement, change and artifact. ↩ back
+Regression testing · A set of tests that confirms that what already worked keeps working after a change. ↩ back
+RFC · Request for change: the term used in service management for a change request. In VDSE, it is equivalent to the CR. ↩ back
+RIPDs? · Relatório de Impacto à Proteção de Dados Pessoais: the data protection impact report required by Brazil's LGPD for higher-risk processing, equivalent to a DPIA. ↩ back
+ROI · Return on investment: the ratio between the gain obtained and the amount invested. ↩ back
+Rollback · Reverting to a previous version or configuration that is known and stable. ↩ back
+Rollout · The gradual release of a version or feature in production, tracked with metrics and with the option to roll back. ↩ back
+RPO and RTO · RPO: how much data can be lost in a disaster. RTO: how quickly the service needs to be back. ↩ back
+Runbook · A documented procedure to operate and recover a service in known situations. ↩ back
+SAMM · Software Assurance Maturity Model. OWASP's model to measure and improve software security maturity. ↩ back
+SAST and DAST · SAST analyzes source code without running it; DAST tests the running application from the outside in. ↩ back
+SBOM · Software Bill of Materials. An inventory of a piece of software's components and dependencies. ↩ back
+Segregation of duties · Separating who performs an activity from who approves it, to reduce error and fraud. ↩ back
+SemVer · Semantic versioning in the major.minor.patch format, which signals the compatibility of each version. ↩ back
+Shift-left · Moving quality and security activities to the start of the cycle, where fixing is cheaper. ↩ back
+SLO · Service Level Objective. A reliability target for a service, such as availability or latency. ↩ back
+SLSA · Supply-chain Levels for Software Artifacts. A framework of levels to protect the software supply chain. ↩ back
+Smoke test · A quick check of the essentials right after a deploy, to confirm the system is up. ↩ back
+Spec · A specification of a feature's expected behavior, with acceptance criteria. In VDSE, it is also context for agents. ↩ back
+Spec-Driven Development · An approach in which the specification is the central artifact and drives implementation, testing and task breakdown. ↩ back
+SSDF · Secure Software Development Framework (NIST SP 800-218). A set of practices for secure software development. ↩ back
+SVPG · Silicon Valley Product Group. Marty Cagan's organization, which popularized the product trio and continuous discovery. ↩ back
+TDD · Test-Driven Development. Writing the test before the code that satisfies it. ↩ back
+Telemetry · Automatic collection of usage and operational data from the system in production. ↩ back
+Mutation testing · A technique that deliberately changes the code and checks whether the test suite notices. It measures test effectiveness, not just coverage. ↩ back
+Load and stress testing · Load testing checks the system under the expected volume; stress testing pushes it beyond the limit; soak testing sustains the load for hours; spike testing simulates sudden surges. ↩ back
+Threat model · A structured analysis of the threats to a system, how they could occur and which controls mitigate them. ↩ back
+Token · A unit of text processed by a language model. The basis for billing and for context limits. ↩ back
+Trunk-based development · The practice of integrating small, frequent changes into a single main branch. ↩ back
+Twelve-Factor · Twelve principles for cloud applications, such as configuration through environment variables and parity between environments. ↩ back
+Upstream and downstream · In the value stream, upstream is what comes before the code (discovery, specification, prioritization) and downstream is what comes after (integration, delivery, operation). ↩ back
+User-Centered Design · An approach that puts people's needs, context and behavior at the center of product decisions. ↩ back
+Value by Design · A VDSE principle: the expected value is defined and measured from conception, not checked only after delivery. ↩ back
+VBSE · Value-Based Software Engineering. Barry Boehm's agenda that integrates the value perceived by stakeholders into every software engineering practice. ↩ back
+WCAG · Web Content Accessibility Guidelines. The W3C guidelines for web content accessibility; level AA is the usual reference. ↩ back
+WIP · Work in progress: the number of items started and not yet finished. ↩ back
+### References
+
+Links verified on December 1, 2026. The ↩ link returns to the first passage that cites the source.
+
+- ISO. Does ISO carry out certification?. ↩
+- ISO. ISO 9001:2026, Quality management systems, Requirements. ↩
+- ISO. ISO/IEC 27001:2022, Information security management systems. ↩
+- ISO. ISO/IEC 27002:2022, Information security controls. ↩
+- ISO. ISO/IEC/IEEE 90003:2018, Guidelines for the application of ISO 9001:2015 to computer software. ↩
+- ISO. ISO/IEC/IEEE 12207:2026, Software life cycle processes. ↩
+- ISO. ISO/IEC 20000-1:2018, Service management system requirements. ↩
+- ISO. ISO/IEC 33001:2015, Process assessment, Concepts and terminology. ↩
+- ISO. ISO 22301:2019, Business continuity management systems. ↩
+- CMMI Institute (ISACA). CMMI. ↩
+- Softex. MPS.BR, Melhoria do Processo de Software Brasileiro (Brazilian Software Process Improvement). ↩
+- OpenSSF. SLSA v1.2, Build Track basics. ↩
+- CISA. Software Bill of Materials (SBOM). ↩
+- DORA. Streamlining change approval. ↩
+- DORA. Work in process limits. ↩
+- DORA. DORA’s software delivery performance metrics. ↩
+- 12factor.net. The Twelve-Factor App. ↩
+- trunkbaseddevelopment.com. Trunk Based Development. ↩
+- Jez Humble. What is Continuous Delivery?. ↩
+- semver.org. Semantic Versioning 2.0.0. ↩
+- Pete Hodgson. Feature Toggles (aka Feature Flags). ↩
+- Danilo Sato. Canary Release. ↩
+- Google. Code Review Developer Guide. ↩
+- GitHub Docs. Creating a pull request template for your repository. ↩
+- Creative Commons. Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). ↩
+- Fernando “Teco” Sodré. MEDIR harness. ↩
+- MITRE. CWE Top 25 Most Dangerous Software Weaknesses. ↩
+
+VDSE standard operating procedures. Version 1.4, December 2026. Part of the Value-Driven Software Engineeringframework, the Team playbook and the Maturity scale. The entire Procedures part, including the SOPs and the templates, is licensed under CC BY-NC 4.0.
+
+Fernando “Teco” Sodré | Opinion
+tecofernandosodre.substack.com
+@teco_sodre
+Contact: tecosodre@aboutdigital.com.br
+© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Procedures licensed under CC BY-NC 4.0; all other parts of VDSE are all rights reserved.

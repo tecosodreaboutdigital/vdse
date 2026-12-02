@@ -5,8 +5,9 @@ import sys, os, re, json, posixpath, html
 BASE = 'https://vdse.aboutdigital.com.br'
 root = sys.argv[1]
 PAGES = ['index.html','playbook.html','maturidade.html']
-SO_PT = ['procedimentos.html']  # partes que ainda existem só em português
-VERSAO = {'': '1.4', 'en/': '1.3', 'es/': '1.3'}
+SO_PT = []  # partes só em português (vazia desde dezembro de 2026: os Procedimentos estão nos três idiomas)
+VERSAO = {'': '1.4', 'en/': '1.4', 'es/': '1.4'}
+PAGES = PAGES + ['procedimentos.html']
 ALT = {'': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: duas curvas que se cruzam sobre fundo escuro.',
        'en/': 'VDSE · Value-Driven Software Engineering, by Fernando “Teco” Sodré · About Digital: two crossing curves on a dark background.',
        'es/': 'VDSE · Value-Driven Software Engineering, de Fernando “Teco” Sodré · About Digital: dos curvas que se cruzan sobre fondo oscuro.'}

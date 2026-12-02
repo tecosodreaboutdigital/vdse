@@ -3,9 +3,10 @@
 Passo 1, só quando o arquivo de pesquisa mudar:
   python tools/faca_evite.py --md "<caminho>/VDSE-casos-reais-faca-evite.md"
   Lê o catálogo (seções 5, 6.3, 7, 10 e 11 do arquivo) e grava site/procedimentos/casos.json.
+Casos de pesquisa posterior (lacunas): python tools/faca_evite.py --lacunas tools/casos/lacunas-dez26.json
 Passo 2, sempre (idempotente):
   python tools/faca_evite.py
-  A partir do casos.json, injeta em português:
+  A partir do casos.json, injeta em português, inglês e espanhol (nomes dos POPs em tools/pops/nomes_i18n.json):
   - procedimentos.html: seção #faca-evite (síntese por POP, filtros, 38 cards, fontes), item no menu,
     bloco "Casos relacionados" em cada POP e entradas "Caso" na busca;
   - maturidade.html: linha "Por que importa" em cada dimensão;
@@ -41,11 +42,12 @@ PENDENCIAS = {  # só as que o próprio arquivo de pesquisa lista (seção 10, "
 }
 for _c in ['C01', 'C02', 'C15', 'C17', 'C19', 'C34']:
     PENDENCIAS[_c] = 'o PDF da fonte foi aberto, mas o texto ainda não foi extraído e conferido.'
-# "Por que importa" na Maturidade: 1 a 3 casos por dimensão, a partir da matriz 6.2 do arquivo
-PORQUE = {'produto': ['C11', 'C36'], 'arquitetura': ['C07', 'C37'], 'design': ['C38'], 'qualidade': ['C02', 'C03', 'C41'],
-          'seguranca': ['C15', 'C17', 'C20'], 'privacidade': ['C14', 'C16', 'C29'], 'ambientes': ['C12', 'C13', 'C27'],
-          'entrega': ['C01', 'C02', 'C39'], 'observabilidade': ['C06', 'C09', 'C42'], 'dados': ['C33', 'C35', 'C36'],
-          'ia': ['C27', 'C30', 'C34'], 'governanca': ['C10', 'C19', 'C37']}
+# "Por que importa" na Maturidade: 1 a 3 casos por dimensão, a partir da matriz 6.2 do arquivo,
+# com os casos das lacunas de dezembro de 2026 onde a dimensão era fraca (C45 em diante)
+PORQUE = {'produto': ['C11', 'C36', 'C48'], 'arquitetura': ['C07', 'C37', 'C51'], 'design': ['C38', 'C57', 'C58'], 'qualidade': ['C02', 'C03', 'C41'],
+          'seguranca': ['C15', 'C17', 'C20'], 'privacidade': ['C14', 'C54', 'C56'], 'ambientes': ['C12', 'C13', 'C27'],
+          'entrega': ['C01', 'C02', 'C39'], 'observabilidade': ['C06', 'C09', 'C42'], 'dados': ['C33', 'C35', 'C45'],
+          'ia': ['C27', 'C30', 'C34'], 'governanca': ['C10', 'C19', 'C50']}
 FRAMEWORK = {'evidencias': ['C36', 'C35'], 'ia': ['C34', 'C33'], 'confianca': ['C19']}
 NEUTRO = 'O VDSE não tem parceria comercial com fornecedores. Ferramentas são citadas pelo que fazem ou pelo que falhou.'
 
@@ -121,66 +123,6 @@ def ler_md(path):
     return {'versao': '1.4', 'gerado_de': 'VDSE · Faça e Evite: casos reais verificados (2ª revisão, 1º de dezembro de 2026)',
             'licenca': 'CC BY-NC 4.0 · https://creativecommons.org/licenses/by-nc/4.0/',
             'aviso': NEUTRO, 'casos': casos, 'sintese_por_pop': sint}
-
-# ---------------------------------------------------------------- passo 2: páginas
-def cab_titulo(c):
-    return c['titulo']['pt']
-
-def chip(c, escuro=False):
-    cor = {'evite': 'background: #F2E8DC; color: #8A4416', 'faca': 'background: #3B4045; color: #FFFFFF', 'evite-faca': 'background: #E9E4DC; color: #24282C'}[c['rotulo']]
-    ev = ' · evidência' if c['evidencia'] else ''
-    return f'<span class="fe-chip" style="{cor}">{ROT[c["rotulo"]]}{ev}</span>'
-
-def nz(t):
-    import unicodedata
-    t = unicodedata.normalize('NFD', str(t).lower())
-    return re.sub(r'\s+', ' ', ''.join(ch for ch in t if unicodedata.category(ch) != 'Mn')).strip()
-
-def card(c, num):
-    pops = ' '.join(p['pop'] for p in c['pops'])
-    passos = ' '.join(f'{p["pop"]}-{n}' for p in c['pops'] for n in p['passos'])
-    dims = ' '.join('d' + d for d in c['dimensoes'])
-    ferr = ' '.join(re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-') for f in c['ferramentas'])
-    busca = E(nz(' '.join([c['id'], c['titulo']['pt'], c['resumo']['pt'], c['correcao']['pt'], c['licao']['pt'], ' '.join(c['ferramentas']), ' '.join(f['rotulo'] for f in c['fontes'])])))
-    H = [f'<article class="caso" id="caso-{c["id"].lower()}" data-rot="{c["rotulo"]}" data-pops="{pops}" data-passos="{passos}" data-dims="{dims}" data-ferr="{ferr}" data-busca="{busca}">',
-         f'<div class="fe-topo">{chip(c)}<span class="fe-id">{c["id"]} · fonte grau {E(c["confianca"])}</span></div>',
-         f'<h4>{E(cab_titulo(c))}</h4>']
-    rot_res = 'O que descreve' if c['rotulo'] == 'faca' else 'O que aconteceu'
-    if c['resumo_itens']:
-        H.append(f'<p class="fe-rot">{rot_res}</p>')
-        if c['resumo_intro']:
-            H.append(f'<p>{E(c["resumo_intro"])}</p>')
-        H.append('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in c['resumo_itens']) + '</ul>')
-    elif c['resumo_intro']:
-        H.append(f'<p><b>O que aconteceu.</b> {E(c["resumo_intro"])}</p>' if c['rotulo'] != 'faca' else f'<p>{E(c["resumo_intro"])}</p>')
-    if c['correcao_titulo']:
-        H.append(f'<p class="fe-rot">{E(c["correcao_titulo"])}</p>')
-        if c['correcao_intro']:
-            H.append(f'<p>{E(c["correcao_intro"])}</p>')
-        if c['correcao_itens']:
-            H.append('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in c['correcao_itens']) + '</ul>')
-    if c['licao']['pt']:
-        H.append(f'<p class="fe-licao"><b>Lição.</b> {E(c["licao"]["pt"])}</p>')
-    if c['pops']:
-        lig = []
-        for p in c['pops']:
-            pid, nome, passos = POPS[p['pop']]
-            ps = ', '.join(f'{n} · {passos[n - 1].lower() if n <= len(passos) else ""}'.rstrip(' ·') for n in p['passos'])
-            lig.append(f'<a href="#{pid}">{p["pop"]} {E(nome)}</a>' + (f' (passo{"s" if len(p["passos"]) > 1 else ""} {E(ps)})' if p['passos'] else ''))
-        H.append(f'<p class="fe-onde"><b>Onde o VDSE trata deste risco.</b> ' + '; '.join(lig) + '.</p>')
-    extra = []
-    if c['dimensoes']:
-        extra.append('Dimensões da escala: ' + ', '.join(f'<a href="maturidade.html#md-{DIMS[d][0]}">{d} {E(DIMS[d][1])}</a>' for d in c['dimensoes']))
-    if c['outros_lugares']:
-        extra.append('Também: ' + E('; '.join(c['outros_lugares'])))
-    if extra:
-        H.append('<p class="fe-meta">' + '. '.join(extra) + '.</p>')
-    fs = ' · '.join(f'<a class="cite" href="#fe-f-{num[f["url"]]}">[{num[f["url"]]}]</a> <a href="{E(f["url"])}" target="_blank" rel="noopener">{E(f["rotulo"])} ↗</a>' for f in c['fontes'])
-    H.append(f'<p class="fe-fonte"><b>Fonte.</b> {fs}. Conferida em 1º de dezembro de 2026.</p>')
-    if c['pendencia']:
-        H.append(f'<p class="fe-pend"><b>Pendência de verificação:</b> {E(c["pendencia"])}</p>')
-    H.append('</article>')
-    return ''.join(H)
 
 CSS = """<style id="vdse-fe-css">
 #faca-evite .fe-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:14px;margin-top:18px}
@@ -274,6 +216,7 @@ function casa(c,ex){
   return true;}
 function esc(t){return String(t).replace(/\\/g,'\\\\').replace(/"/g,'\\"');}
 function aplicar(rolar){
+  var FE=document.getElementById('faca-evite'),L=(FE&&FE.dataset)||{};
   var r=[],sel='#faca-evite .caso';
   if(S.rot)sel+='[data-rot="'+S.rot+'"]';if(S.pop)sel+='[data-pops~="'+S.pop+'"]';if(S.passo)sel+='[data-passos~="'+S.passo+'"]';
   for(var k in MULTI){if(S[k].length)sel+=':is('+S[k].map(function(v){return '['+MULTI[k]+'~="'+v+'"]';}).join(',')+')';}
@@ -287,11 +230,11 @@ function aplicar(rolar){
   for(var m in MULTI){S[m].forEach(function(v){r.push('#faca-evite .fx-chk[data-fv="'+m+':'+v+'"] .cb{background:#24282C;color:#FFFFFF}',
     '#faca-evite .fx-chk[data-fv="'+m+':'+v+'"]{background:#ECE8E1}','#faca-evite .fx-on[data-fv="'+m+':'+v+'"]{display:inline-flex}');});}
   if(S.pop)r.push('#faca-evite .fx-passos[data-pop="'+S.pop+'"]{display:flex}');
-  if(S.q)r.push('#faca-evite #fx-q-on{display:inline-flex}','#fx-q-on .t::after{content:"Busca: \\201C'+esc(S.q)+'\\201D"}');
-  var nm=S.dim.length+S.ferr.length;r.push('#fx-mais-n::after{content:"'+(nm?' · '+nm+' selecionado'+(nm>1?'s':''):'')+'"}');
+  if(S.q)r.push('#faca-evite #fx-q-on{display:inline-flex}','#fx-q-on .t::after{content:"'+esc(L.busca||'Busca')+': \\201C'+esc(S.q)+'\\201D"}');
+  var nm=S.dim.length+S.ferr.length;r.push('#fx-mais-n::after{content:"'+(nm?' · '+nm+' '+(nm>1?(L.sels||'selecionados'):(L.sel||'selecionado')):'')+'"}');
   var cs=[].slice.call(document.querySelectorAll('#faca-evite .caso')),n=0,prim=null;
   cs.forEach(function(c){if(casa(c,'')){n++;if(!prim)prim=c;}});
-  r.push('#fe-n::after{content:"'+n+' de '+cs.length+' casos"}');
+  r.push('#fe-n::after{content:"'+n+' '+(L.de||'de')+' '+cs.length+' '+(L.casos||'casos')+'"}');
   if(!n)r.push('#faca-evite #fe-vazio{display:block}');
   [].forEach.call(document.querySelectorAll('#faca-evite [data-n]'),function(el){
     var p=el.getAttribute('data-n').split(':'),k=p[0],v=p.slice(1).join(':'),q=0;
@@ -301,7 +244,7 @@ function aplicar(rolar){
       else if(k==='pop'){if(tem(c,'data-pops',v))q++;}
       else if(k==='passo'){if(tem(c,'data-pops',v.slice(0,6))&&tem(c,'data-passos',v))q++;}
       else if(tem(c,MULTI[k],v))q++;});
-    r.push('#faca-evite [data-n="'+k+':'+v+'"]::after{content:"'+q+(el.classList.contains('lg')?(q===1?' caso':' casos'):'')+'"}');
+    r.push('#faca-evite [data-n="'+k+':'+v+'"]::after{content:"'+q+(el.classList.contains('lg')?' '+(q===1?(L.caso||'caso'):(L.casos||'casos')):'')+'"}');
     if(!q&&v)r.push('#faca-evite [data-fv="'+k+':'+v+'"]{opacity:.45}');});
   var e=document.getElementById('fe-estado');if(e)e.textContent=r.join('\n');
   if(rolar&&prim){var b=prim.getBoundingClientRect();if(b.top>innerHeight-80){var h=document.querySelector('header');var t=h?h.getBoundingClientRect().bottom:0;
@@ -329,127 +272,297 @@ iniciar();
 </script>
 """
 
+LANGS = {'': 'pt', 'en/': 'en', 'es/': 'es'}
+
+# códigos e nomes dos POPs e passos por idioma (EN usa SOP; nomes de EN e ES vêm da página traduzida, ver carregar_nomes)
+POPS_PT = POPS
+POP_COD = {'pt': lambda p: p, 'es': lambda p: p, 'en': lambda p: p.replace('POP', 'SOP')}
+DIMS_I18N = {
+    'pt': {k: v[1] for k, v in DIMS.items()},
+    'en': {'01': 'Product and requirements', '02': 'Architecture', '03': 'Design and design system', '04': 'Quality and testing',
+           '05': 'Security', '06': 'Privacy', '07': 'Environments', '08': 'Delivery and release', '09': 'Observability',
+           '10': 'Data and evidence', '11': 'AI and agents', '12': 'Governance and cost'},
+    'es': {'01': 'Producto y requisitos', '02': 'Arquitectura', '03': 'Diseño y design system', '04': 'Calidad y pruebas',
+           '05': 'Seguridad', '06': 'Privacidad', '07': 'Ambientes', '08': 'Entrega y release', '09': 'Observabilidad',
+           '10': 'Datos y evidencias', '11': 'IA y agentes', '12': 'Gobernanza y costo'},
+}
+U = {
+ 'pt': dict(rot={'evite': 'Evite', 'faca': 'Faça', 'evite-faca': 'Evite → Faça'}, evid='evidência', grau='fonte grau', aconteceu='O que aconteceu', descreve='O que descreve',
+            licao='Lição', onde='Onde o VDSE trata deste risco', passo='passo', passos='passos', dims='Dimensões da escala', tambem='Também', fonte='Fonte',
+            conferida='Conferida em 1º de dezembro de 2026', pend='Pendência de verificação', ressalva='Ressalva', todos='Todos', todos_pops='Todos os POPs', todas='Todas',
+            buscar='BUSCAR NOS CASOS', ph='Empresa, ferramenta ou termo: Cloudflare, segredo, canário...', rotulo='RÓTULO',
+            proc='PROCEDIMENTO · ESCOLHA UM POP PARA VER OS PASSOS', passos_de='Passos do', mais='Dimensões da escala e ferramentas',
+            dims_m='DIMENSÕES DA ESCALA · SELEÇÃO MÚLTIPLA', ferr_m='FERRAMENTAS · SELEÇÃO MÚLTIPLA', remover='Remover filtro', remover_q='Remover busca',
+            limpar='Limpar filtros', filtros='Filtros dos casos', de='de', casos='casos', caso='caso', busca='Busca', sel='selecionado', sels='selecionados',
+            eyebrow='CASOS REAIS VERIFICADOS', titulo='Faça e Evite',
+            intro='{n} casos públicos, com fonte conferida, ligados aos passos dos POPs e às dimensões da escala: {e} para evitar, {ef} em que a própria organização publicou a correção e {f} práticas documentadas por quem as executa. Os textos são paráfrases das fontes, escritos sem atribuir culpa a pessoas, no padrão de post-mortem sem culpa. Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.',
+            neutro=NEUTRO,
+            leg_e='Prática, ausência de controle ou mau uso de ferramenta que gerou dano ou risco documentado.',
+            leg_ef='Incidente cuja correção foi publicada pela própria organização e conferida na fonte.',
+            leg_f='Prática documentada por quem a executa ou por pesquisa, que reduziu risco ou gerou evidência.',
+            leg_g='<b>Grau da fonte.</b> A: fonte primária oficial ou artigo revisado por pares. B: pesquisa técnica de terceiro reconhecido ou imprensa que reproduz comunicado oficial. C: relato de usuário, sem confirmação do fornecedor.',
+            sintese='Síntese por POP', os_casos='Os casos', vazio='Nenhum caso com esta combinação de filtros. Use "Limpar filtros" para ver todos.',
+            fontes_t='Fontes dos casos', fontes_p='Conferidas em 1º de dezembro de 2026. O link ↩ volta ao caso que cita a fonte. Dados dos casos em',
+            voltar='Voltar ao caso', relacionados='CASOS RELACIONADOS', ver_todos='Ver os {n} casos deste POP em Faça e Evite',
+            porque='POR QUE IMPORTA · CASOS REAIS', fw='CASOS REAIS', fw_ver='Ver o caso em Faça e Evite, nos Procedimentos', fw_fonte='Fonte, grau',
+            sint_rot={'Faça': 'Faça', 'Evite': 'Evite', 'Lacuna': 'Lacuna'}, idx_kind='Caso', menu='Faça e Evite'),
+ 'en': dict(rot={'evite': "Don't", 'faca': 'Do', 'evite-faca': "Don't → Do"}, evid='evidence', grau='source grade', aconteceu='What happened', descreve='What it describes',
+            licao='Lesson', onde='Where VDSE addresses this risk', passo='step', passos='steps', dims='Scale dimensions', tambem='Also', fonte='Source',
+            conferida='Checked on December 1, 2026', pend='Pending verification', ressalva='Caveat', todos='All', todos_pops='All SOPs', todas='All',
+            buscar='SEARCH THE CASES', ph='Company, tool or term: Cloudflare, secret, canary...', rotulo='LABEL',
+            proc='PROCEDURE · CHOOSE A SOP TO SEE ITS STEPS', passos_de='Steps of', mais='Scale dimensions and tools',
+            dims_m='SCALE DIMENSIONS · MULTIPLE SELECTION', ferr_m='TOOLS · MULTIPLE SELECTION', remover='Remove filter', remover_q='Remove search',
+            limpar='Clear filters', filtros='Case filters', de='of', casos='cases', caso='case', busca='Search', sel='selected', sels='selected',
+            eyebrow='VERIFIED REAL CASES', titulo="Dos & Don'ts",
+            intro="{n} public cases, with checked sources, linked to the SOP steps and to the scale dimensions: {e} to avoid, {ef} in which the organization itself published the fix and {f} practices documented by those who carry them out. The texts paraphrase the sources and are written without blaming individuals, following the blameless post-mortem standard. Pointing to the step that addresses a risk does not claim that the procedure would have changed the outcome.",
+            neutro='VDSE has no commercial partnership with vendors. Tools are mentioned for what they do or for what failed.',
+            leg_e='A practice, missing control or misuse of a tool that caused documented harm or risk.',
+            leg_ef='An incident whose fix was published by the organization itself and checked in the source.',
+            leg_f='A practice documented by those who carry it out, or by research, that reduced risk or produced evidence.',
+            leg_g='<b>Source grade.</b> A: official primary source or peer-reviewed article. B: technical research by a recognized third party, or press reproducing an official statement. C: user report, not confirmed by the vendor.',
+            sintese='Summary by SOP', os_casos='The cases', vazio='No case matches this combination of filters. Use "Clear filters" to see them all.',
+            fontes_t='Case sources', fontes_p='Checked on December 1, 2026. The ↩ link goes back to the case that cites the source. Case data in',
+            voltar='Back to case', relacionados='RELATED CASES', ver_todos="See the {n} cases for this SOP in Dos & Don'ts",
+            porque='WHY IT MATTERS · REAL CASES', fw='REAL CASES', fw_ver="See the case in Dos & Don'ts, in the Procedures", fw_fonte='Source, grade',
+            sint_rot={'Faça': 'Do', 'Evite': "Don't", 'Lacuna': 'Gap'}, idx_kind='Case', menu="Dos & Don'ts"),
+ 'es': dict(rot={'evite': 'Evita', 'faca': 'Haz', 'evite-faca': 'Evita → Haz'}, evid='evidencia', grau='fuente grado', aconteceu='Qué ocurrió', descreve='Qué describe',
+            licao='Lección', onde='Dónde el VDSE aborda este riesgo', passo='paso', passos='pasos', dims='Dimensiones de la escala', tambem='También', fonte='Fuente',
+            conferida='Verificada el 1 de diciembre de 2026', pend='Verificación pendiente', ressalva='Salvedad', todos='Todos', todos_pops='Todos los POP', todas='Todas',
+            buscar='BUSCAR EN LOS CASOS', ph='Empresa, herramienta o término: Cloudflare, secreto, canary...', rotulo='ETIQUETA',
+            proc='PROCEDIMIENTO · ELIJA UN POP PARA VER LOS PASOS', passos_de='Pasos del', mais='Dimensiones de la escala y herramientas',
+            dims_m='DIMENSIONES DE LA ESCALA · SELECCIÓN MÚLTIPLE', ferr_m='HERRAMIENTAS · SELECCIÓN MÚLTIPLE', remover='Quitar filtro', remover_q='Quitar búsqueda',
+            limpar='Limpiar filtros', filtros='Filtros de los casos', de='de', casos='casos', caso='caso', busca='Búsqueda', sel='seleccionado', sels='seleccionados',
+            eyebrow='CASOS REALES VERIFICADOS', titulo='Qué hacer y qué evitar',
+            intro='{n} casos públicos, con fuente verificada, vinculados a los pasos de los POP y a las dimensiones de la escala: {e} para evitar, {ef} en los que la propia organización publicó la corrección y {f} prácticas documentadas por quienes las ejecutan. Los textos son paráfrasis de las fuentes, escritos sin atribuir culpa a personas, según el estándar de post-mortem sin culpa. Señalar el paso que aborda un riesgo no significa afirmar que el procedimiento habría cambiado el desenlace.',
+            neutro='El VDSE no tiene alianzas comerciales con proveedores. Las herramientas se citan por lo que hacen o por lo que falló.',
+            leg_e='Práctica, ausencia de control o mal uso de una herramienta que causó daño o riesgo documentado.',
+            leg_ef='Incidente cuya corrección fue publicada por la propia organización y verificada en la fuente.',
+            leg_f='Práctica documentada por quienes la ejecutan o por investigación, que redujo el riesgo o generó evidencia.',
+            leg_g='<b>Grado de la fuente.</b> A: fuente primaria oficial o artículo revisado por pares. B: investigación técnica de un tercero reconocido o prensa que reproduce un comunicado oficial. C: relato de usuario, sin confirmación del proveedor.',
+            sintese='Síntesis por POP', os_casos='Los casos', vazio='Ningún caso con esta combinación de filtros. Use "Limpiar filtros" para ver todos.',
+            fontes_t='Fuentes de los casos', fontes_p='Verificadas el 1 de diciembre de 2026. El enlace ↩ vuelve al caso que cita la fuente. Datos de los casos en',
+            voltar='Volver al caso', relacionados='CASOS RELACIONADOS', ver_todos='Ver los {n} casos de este POP en Qué hacer y qué evitar',
+            porque='POR QUÉ IMPORTA · CASOS REALES', fw='CASOS REALES', fw_ver='Ver el caso en Qué hacer y qué evitar, en los Procedimientos', fw_fonte='Fuente, grado',
+            sint_rot={'Faça': 'Haz', 'Evite': 'Evita', 'Lacuna': 'Brecha'}, idx_kind='Caso', menu='Qué hacer y qué evitar'),
+}
+NOMES = {'pt': {p: (POPS[p][1], POPS[p][2]) for p in POPS}}  # en/es preenchidos por carregar_nomes()
+
+def carregar_nomes():
+    p = os.path.join(RAIZ, 'tools', 'pops', 'nomes_i18n.json')
+    if os.path.exists(p):
+        NOMES.update(json.load(open(p, encoding='utf-8')))
+
+def T(c, campo, lg):
+    """Texto de um caso no idioma: pt nos campos do topo; en/es em c['i18n'][lg], com o pt como reserva."""
+    pt = {'titulo': c['titulo']['pt'], 'licao': c['licao']['pt'], 'resumo': c['resumo']['pt'], 'correcao': c['correcao']['pt']}.get(campo, c.get(campo))
+    if lg == 'pt':
+        return pt
+    v = c.get('i18n', {}).get(lg, {}).get(campo)
+    return v if v not in (None, '', []) else pt
+
+def rot_fonte(c, i, lg):
+    if lg != 'pt':
+        r = c.get('i18n', {}).get(lg, {}).get('fontes_rotulos')
+        if r and i < len(r) and r[i]:
+            return r[i]
+    return c['fontes'][i]['rotulo']
+
+def chip(c, lg='pt'):
+    cor = {'evite': 'background: #F2E8DC; color: #8A4416', 'faca': 'background: #3B4045; color: #FFFFFF', 'evite-faca': 'background: #E9E4DC; color: #24282C'}[c['rotulo']]
+    ev = ' · ' + U[lg]['evid'] if c['evidencia'] else ''
+    return f'<span class="fe-chip" style="{cor}">{E(U[lg]["rot"][c["rotulo"]])}{ev}</span>'
+
+def nz(t):
+    import unicodedata
+    t = unicodedata.normalize('NFD', str(t).lower())
+    return re.sub(r'\s+', ' ', ''.join(ch for ch in t if unicodedata.category(ch) != 'Mn')).strip()
+
+def card(c, num, lg):
+    u = U[lg]
+    pops = ' '.join(p['pop'] for p in c['pops'])
+    passos = ' '.join(f'{p["pop"]}-{n}' for p in c['pops'] for n in p['passos'])
+    dims = ' '.join('d' + d for d in c['dimensoes'])
+    ferr = ' '.join(re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-') for f in c['ferramentas'])
+    titulo = T(c, 'titulo', lg)
+    busca = E(nz(' '.join([c['id'], titulo, T(c, 'resumo', lg), T(c, 'correcao', lg), T(c, 'licao', lg), ' '.join(c['ferramentas']),
+                            ' '.join(rot_fonte(c, i, lg) for i in range(len(c['fontes'])))])))
+    H = [f'<article class="caso" id="caso-{c["id"].lower()}" data-rot="{c["rotulo"]}" data-pops="{pops}" data-passos="{passos}" data-dims="{dims}" data-ferr="{ferr}" data-busca="{busca}">',
+         f'<div class="fe-topo">{chip(c, lg)}<span class="fe-id">{c["id"]} · {u["grau"]} {E(c["confianca"])}</span></div>',
+         f'<h4>{E(titulo)}</h4>']
+    rot_res = u['descreve'] if c['rotulo'] == 'faca' else u['aconteceu']
+    intro, itens = T(c, 'resumo_intro', lg), T(c, 'resumo_itens', lg)
+    if itens:
+        H.append(f'<p class="fe-rot">{rot_res}</p>')
+        if intro:
+            H.append(f'<p>{E(intro)}</p>')
+        H.append('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in itens) + '</ul>')
+    elif intro:
+        H.append(f'<p><b>{rot_res}.</b> {E(intro)}</p>' if c['rotulo'] != 'faca' else f'<p>{E(intro)}</p>')
+    ct = T(c, 'correcao_titulo', lg)
+    if ct:
+        H.append(f'<p class="fe-rot">{E(ct)}</p>')
+        if T(c, 'correcao_intro', lg):
+            H.append(f'<p>{E(T(c, "correcao_intro", lg))}</p>')
+        if T(c, 'correcao_itens', lg):
+            H.append('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in T(c, 'correcao_itens', lg)) + '</ul>')
+    if T(c, 'licao', lg):
+        H.append(f'<p class="fe-licao"><b>{u["licao"]}.</b> {E(T(c, "licao", lg))}</p>')
+    if c['pops']:
+        lig = []
+        for p in c['pops']:
+            pid = POPS[p['pop']][0]; nome, nps = NOMES[lg][p['pop']]
+            ps = ', '.join(f'{n} · {nps[n - 1].lower() if n <= len(nps) else ""}'.rstrip(' ·') for n in p['passos'])
+            lig.append(f'<a href="#{pid}">{POP_COD[lg](p["pop"])} {E(nome)}</a>' + (f' ({u["passos"] if len(p["passos"]) > 1 else u["passo"]} {E(ps)})' if p['passos'] else ''))
+        H.append(f'<p class="fe-onde"><b>{u["onde"]}.</b> ' + '; '.join(lig) + '.</p>')
+    extra = []
+    if c['dimensoes']:
+        extra.append(f'{u["dims"]}: ' + ', '.join(f'<a href="maturidade.html#md-{DIMS[d][0]}">{d} {E(DIMS_I18N[lg][d])}</a>' for d in c['dimensoes']))
+    ol = T(c, 'outros_lugares', lg)
+    if ol:
+        extra.append(f'{u["tambem"]}: ' + E('; '.join(ol)))
+    if extra:
+        H.append('<p class="fe-meta">' + '. '.join(extra) + '.</p>')
+    fs = ' · '.join(f'<a class="cite" href="#fe-f-{num[f["url"]]}">[{num[f["url"]]}]</a> <a href="{E(f["url"])}" target="_blank" rel="noopener">{E(rot_fonte(c, i, lg))} ↗</a>' for i, f in enumerate(c['fontes']))
+    H.append(f'<p class="fe-fonte"><b>{u["fonte"]}.</b> {fs}. {u["conferida"]}.</p>')
+    if T(c, 'pendencia', lg):
+        H.append(f'<p class="fe-pend"><b>{u["pend"]}:</b> {E(T(c, "pendencia", lg))}</p>')
+    if T(c, 'ressalva', lg):
+        H.append(f'<p class="fe-pend"><b>{u["ressalva"]}:</b> {E(T(c, "ressalva", lg))}</p>')
+    H.append('</article>')
+    return ''.join(H)
+
 def numerar_fontes(casos):
     num, ordem = {}, []
     for c in casos:
-        for f in c['fontes']:
+        for i, f in enumerate(c['fontes']):
             if f['url'] not in num:
-                num[f['url']] = len(num) + 1; ordem.append((f, c['id']))
+                num[f['url']] = len(num) + 1; ordem.append((c, i))
     return num, ordem
 
-def secao(dados):
+def secao(dados, lg):
+    u = U[lg]
     casos = [c for c in dados['casos'] if c['local'] == 'procedimentos']
     num, ordem = numerar_fontes(casos)
     porid = {c['id']: c for c in dados['casos']}
     def linka(txt):
         return re.sub(r'C\d\d', lambda m: f'<a class="cid" href="#caso-{m.group(0).lower()}">{m.group(0)}</a>' if m.group(0) in porid and porid[m.group(0)]['local'] == 'procedimentos' else m.group(0), E(txt))
+    sintese = dados['sintese_por_pop'] if lg == 'pt' else dados.get('sintese_i18n', {}).get(lg, dados['sintese_por_pop'])
     sint = []
-    for pop, d in dados['sintese_por_pop'].items():
-        pid, nome, _ = POPS[pop]
-        blocos = ''.join(f'<p><b>{k}</b></p><ul>' + ''.join(f'<li>{linka(x)}</li>' for x in v) + '</ul>' for k, v in d.items())
-        sint.append(f'<div><h4><a href="#{pid}">{pop} · {E(nome)}</a></h4>{blocos}</div>')
+    for pop, d in sintese.items():
+        pid = POPS[pop][0]; nome = NOMES[lg][pop][0]
+        blocos = ''.join(f'<p><b>{E(u["sint_rot"].get(k, k))}</b></p><ul>' + ''.join(f'<li>{linka(x)}</li>' for x in v) + '</ul>' for k, v in d.items())
+        sint.append(f'<div><h4><a href="#{pid}">{POP_COD[lg](pop)} · {E(nome)}</a></h4>{blocos}</div>')
     ferrs = sorted({f for c in casos for f in c['ferramentas']}, key=str.lower)
     slug = lambda f: re.sub(r'[^a-z0-9]+', '-', f.lower()).strip('-')
     cor = {'evite': '#A9541F', 'evite-faca': '#7A5A3A', 'faca': '#3B4045'}
     tabs = ''.join(f'<button type="button" class="fx-tab" data-fv="rot:{v}">' + (f'<span class="dot" style="background: {cor[v]}"></span>' if v else '')
                    + f'{E(r)} <span class="fx-n" data-n="rot:{v}"></span></button>'
-                   for v, r in [('', 'Todos'), ('evite', 'Evite'), ('evite-faca', 'Evite → Faça'), ('faca', 'Faça')])
-    pops = (f'<button type="button" class="fx-pop" data-fv="pop:"><span class="cod">TODOS</span><span class="nome">Todos os POPs</span><span class="fx-n lg" data-n="pop:"></span></button>'
-            + ''.join(f'<button type="button" class="fx-pop" data-fv="pop:{p}"><span class="cod">{p}</span><span class="nome">{E(POPS[p][1])}</span><span class="fx-n lg" data-n="pop:{p}"></span></button>' for p in POPS))
-    passos = ''.join(f'<div class="fx-passos" data-pop="{pop}" role="group" aria-label="Passos do {pop}">'
+                   for v, r in [('', u['todos'])] + [(k, u['rot'][k]) for k in ('evite', 'evite-faca', 'faca')])
+    pops = (f'<button type="button" class="fx-pop" data-fv="pop:"><span class="cod">{E(u["todos"].upper())}</span><span class="nome">{E(u["todos_pops"])}</span><span class="fx-n lg" data-n="pop:"></span></button>'
+            + ''.join(f'<button type="button" class="fx-pop" data-fv="pop:{p}"><span class="cod">{POP_COD[lg](p)}</span><span class="nome">{E(NOMES[lg][p][0])}</span><span class="fx-n lg" data-n="pop:{p}"></span></button>' for p in POPS))
+    passos = ''.join(f'<div class="fx-passos" data-pop="{pop}" role="group" aria-label="{u["passos_de"]} {POP_COD[lg](pop)}">'
                      + ''.join(f'<button type="button" class="fx-passo" data-fv="passo:{pop}-{i}"><span class="num">{i}</span>{E(n)} <span class="fx-n" data-n="passo:{pop}-{i}"></span></button>'
-                               for i, n in enumerate(POPS[pop][2], 1)) + '</div>' for pop in POPS)
+                               for i, n in enumerate(NOMES[lg][pop][1], 1)) + '</div>' for pop in POPS)
     chk = lambda k, itens: ''.join(f'<button type="button" class="fx-chk" data-fv="{k}:{v}"><span class="cb">✓</span>{E(r)} <span class="fx-n" data-n="{k}:{v}"></span></button>' for v, r in itens)
-    dims_it = [(f'd{d}', f'{d} {n}') for d, (_, n) in DIMS.items() if any(d in c['dimensoes'] for c in casos)]
+    dims_it = [(f'd{d}', f'{d} {DIMS_I18N[lg][d]}') for d in DIMS if any(d in c['dimensoes'] for c in casos)]
     ferr_it = [(slug(f), f) for f in ferrs]
-    on = lambda k, itens: ''.join(f'<button type="button" class="fx-on" data-fv="{k}:{v}" aria-label="Remover filtro {E(r)}">{E(r)} <span class="x">×</span></button>' for v, r in itens)
-    filtros = ('<div class="fe-filtros" role="search" aria-label="Filtros dos casos">'
-               '<div class="fx-topo"><div><label class="fx-lab" for="fe-q">BUSCAR NOS CASOS</label>'
-               '<input id="fe-q" class="fx-busca" type="search" autocomplete="off" placeholder="Empresa, ferramenta ou termo: Cloudflare, segredo, canário..."></div>'
-               '<div><span class="fx-lab">RÓTULO</span><div class="fx-tabs" role="group" aria-label="Rótulo">' + tabs + '</div></div></div>'
-               '<div><span class="fx-lab">PROCEDIMENTO · ESCOLHA UM POP PARA VER OS PASSOS</span><div class="fx-pops" role="group" aria-label="POP">' + pops + '</div></div>'
+    on = lambda k, itens: ''.join(f'<button type="button" class="fx-on" data-fv="{k}:{v}" aria-label="{u["remover"]} {E(r)}">{E(r)} <span class="x">×</span></button>' for v, r in itens)
+    filtros = (f'<div class="fe-filtros" role="search" aria-label="{u["filtros"]}">'
+               f'<div class="fx-topo"><div><label class="fx-lab" for="fe-q">{u["buscar"]}</label>'
+               f'<input id="fe-q" class="fx-busca" type="search" autocomplete="off" placeholder="{E(u["ph"])}"></div>'
+               f'<div><span class="fx-lab">{u["rotulo"]}</span><div class="fx-tabs" role="group" aria-label="{u["rotulo"].capitalize()}">' + tabs + '</div></div></div>'
+               f'<div><span class="fx-lab">{u["proc"]}</span><div class="fx-pops" role="group" aria-label="{POP_COD[lg]("POP")}">' + pops + '</div></div>'
                + passos +
-               '<button type="button" class="fx-abrir" data-fv="mais:"><span>Dimensões da escala e ferramentas</span><span id="fx-mais-n"></span><span class="seta">▾</span></button>'
-               '<div class="fx-mais"><div><span class="fx-lab">DIMENSÕES DA ESCALA · SELEÇÃO MÚLTIPLA</span><div class="fx-chks">' + chk('dim', dims_it) + '</div></div>'
-               '<div><span class="fx-lab">FERRAMENTAS · SELEÇÃO MÚLTIPLA</span><div class="fx-chks">' + chk('ferr', ferr_it) + '</div></div></div>'
+               f'<button type="button" class="fx-abrir" data-fv="mais:"><span>{u["mais"]}</span><span id="fx-mais-n"></span><span class="seta">▾</span></button>'
+               f'<div class="fx-mais"><div><span class="fx-lab">{u["dims_m"]}</span><div class="fx-chks">' + chk('dim', dims_it) + '</div></div>'
+               f'<div><span class="fx-lab">{u["ferr_m"]}</span><div class="fx-chks">' + chk('ferr', ferr_it) + '</div></div></div>'
                '<div class="fx-resumo" aria-live="polite"><span id="fe-n"></span>'
-               + on('rot', [('evite', 'Evite'), ('evite-faca', 'Evite → Faça'), ('faca', 'Faça')])
-               + on('pop', [(p, f'{p} {POPS[p][1]}') for p in POPS])
-               + on('passo', [(f'{p}-{i}', f'{p} · passo {i}') for p in POPS for i in range(1, len(POPS[p][2]) + 1)])
+               + on('rot', [(k, u['rot'][k]) for k in ('evite', 'evite-faca', 'faca')])
+               + on('pop', [(p, f'{POP_COD[lg](p)} {NOMES[lg][p][0]}') for p in POPS])
+               + on('passo', [(f'{p}-{i}', f'{POP_COD[lg](p)} · {u["passo"]} {i}') for p in POPS for i in range(1, len(NOMES[lg][p][1]) + 1)])
                + on('dim', dims_it) + on('ferr', ferr_it)
-               + '<button type="button" class="fx-on" id="fx-q-on" data-fv="q:" aria-label="Remover busca"><span class="t"></span> <span class="x">×</span></button>'
-               '<button type="button" class="fe-txt" data-fv="limpar:">Limpar filtros</button></div></div>')
-    cards = '<div class="fe-grid">' + ''.join(card(c, num) for c in casos) + '</div>'
-    fontes = '<ol class="fe-fontes">' + ''.join(f'<li id="fe-f-{num[f["url"]]}">{E(f["rotulo"])}. <a href="{E(f["url"])}" target="_blank" rel="noopener">{E(f["url"])}</a> <a href="#caso-{cid.lower()}" aria-label="Voltar ao caso {cid}">↩</a></li>' for f, cid in ordem) + '</ol>'
+               + f'<button type="button" class="fx-on" id="fx-q-on" data-fv="q:" aria-label="{u["remover_q"]}"><span class="t"></span> <span class="x">×</span></button>'
+               f'<button type="button" class="fe-txt" data-fv="limpar:">{u["limpar"]}</button></div></div>')
+    cards = '<div class="fe-grid">' + ''.join(card(c, num, lg) for c in casos) + '</div>'
+    fontes = '<ol class="fe-fontes">' + ''.join(
+        f'<li id="fe-f-{num[c["fontes"][i]["url"]]}">{E(rot_fonte(c, i, lg))}. <a href="{E(c["fontes"][i]["url"])}" target="_blank" rel="noopener">{E(c["fontes"][i]["url"])}</a> '
+        f'<a href="#caso-{c["id"].lower()}" aria-label="{u["voltar"]} {c["id"]}">↩</a></li>' for c, i in ordem) + '</ol>'
     n = {k: sum(1 for c in casos if c['rotulo'] == k) for k in ROT}
-    return ('<section id="faca-evite" style="background: #F6F4F0"><div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">'
+    json_rel = 'procedimentos/casos.json' if lg == 'pt' else '../procedimentos/casos.json'
+    dados_l = f'data-de="{u["de"]}" data-casos="{u["casos"]}" data-caso="{u["caso"]}" data-busca="{u["busca"]}" data-sel="{u["sel"]}" data-sels="{u["sels"]}"'
+    return (f'<section id="faca-evite" {dados_l} style="background: #F6F4F0"><div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">'
             '<div style="display: flex; flex-direction: column; gap: 14px; max-width: 860px">'
-            '<span style="font-size: 13px; font-weight: 600; letter-spacing: .1em; color: #A9541F">CASOS REAIS VERIFICADOS</span>'
-            '<h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Faça e Evite</h2>'
-            f'<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #3B4045">{len(casos)} casos públicos, com fonte conferida, ligados aos passos dos POPs que tratam de cada risco: '
-            f'{n["evite"]} para evitar, {n["evite-faca"]} em que a própria organização publicou a correção e {n["faca"]} práticas documentadas por quem as executa. '
-            'Os textos são paráfrases das fontes, escritos sem atribuir culpa a pessoas, no padrão de post-mortem sem culpa. Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.</p>'
-            f'<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4045"><b>{E(NEUTRO)}</b></p>'
-            '</div>'
-            '<div class="fe-legenda">'
-            '<p><span class="fe-chip" style="background: #F2E8DC; color: #8A4416">Evite</span> Prática, ausência de controle ou mau uso de ferramenta que gerou dano ou risco documentado.</p>'
-            '<p><span class="fe-chip" style="background: #E9E4DC; color: #24282C">Evite → Faça</span> Incidente cuja correção foi publicada pela própria organização e conferida na fonte.</p>'
-            '<p><span class="fe-chip" style="background: #3B4045; color: #FFFFFF">Faça</span> Prática documentada por quem a executa ou por pesquisa, que reduziu risco ou gerou evidência.</p>'
-            '<p><b>Grau da fonte.</b> A: fonte primária oficial ou artigo revisado por pares. B: pesquisa técnica de terceiro reconhecido ou imprensa que reproduz comunicado oficial. C: relato de usuário, sem confirmação do fornecedor.</p>'
-            '</div>'
-            '<h3 style="margin: 40px 0 0; font-size: 22px">Síntese por POP</h3><div class="fe-sint">' + ''.join(sint) + '</div>'
-            '<h3 style="margin: 40px 0 0; font-size: 22px">Os casos</h3>' + filtros + cards +
-            '<div id="fe-vazio"><p style="margin: 0; font-size: 15px; color: #3B4045">Nenhum caso com esta combinação de filtros. Use "Limpar filtros" para ver todos.</p></div>'
-            '<h3 style="margin: 40px 0 0; font-size: 22px">Fontes dos casos</h3>'
-            '<p style="margin: 8px 0 0; font-size: 14px; color: #686C6F">Conferidas em 1º de dezembro de 2026. O link ↩ volta ao caso que cita a fonte. Dados dos casos em <a href="procedimentos/casos.json" style="color: #A9541F">casos.json</a>.</p>'
+            f'<span style="font-size: 13px; font-weight: 600; letter-spacing: .1em; color: #A9541F">{u["eyebrow"]}</span>'
+            f'<h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">{E(u["titulo"])}</h2>'
+            f'<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #3B4045">{E(u["intro"].format(n=len(casos), e=n["evite"], ef=n["evite-faca"], f=n["faca"]))}</p>'
+            f'<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4045"><b>{E(u["neutro"])}</b></p>'
+            '</div><div class="fe-legenda">'
+            f'<p><span class="fe-chip" style="background: #F2E8DC; color: #8A4416">{E(u["rot"]["evite"])}</span> {u["leg_e"]}</p>'
+            f'<p><span class="fe-chip" style="background: #E9E4DC; color: #24282C">{E(u["rot"]["evite-faca"])}</span> {u["leg_ef"]}</p>'
+            f'<p><span class="fe-chip" style="background: #3B4045; color: #FFFFFF">{E(u["rot"]["faca"])}</span> {u["leg_f"]}</p>'
+            f'<p>{u["leg_g"]}</p></div>'
+            f'<h3 style="margin: 40px 0 0; font-size: 22px">{u["sintese"]}</h3><div class="fe-sint">' + ''.join(sint) + '</div>'
+            f'<h3 style="margin: 40px 0 0; font-size: 22px">{u["os_casos"]}</h3>' + filtros + cards +
+            f'<div id="fe-vazio"><p style="margin: 0; font-size: 15px; color: #3B4045">{E(u["vazio"])}</p></div>'
+            f'<h3 style="margin: 40px 0 0; font-size: 22px">{u["fontes_t"]}</h3>'
+            f'<p style="margin: 8px 0 0; font-size: 14px; color: #686C6F">{u["fontes_p"]} <a href="{json_rel}" style="color: #A9541F">casos.json</a>.</p>'
             + fontes + '</div></section>\n\n')
 
-def relacionados(dados, pop):
+def relacionados(dados, pop, lg):
+    u = U[lg]
     pri = {'evite-faca': 0, 'evite': 1, 'faca': 2}
     cs = [c for c in dados['casos'] if c['local'] == 'procedimentos' and any(p['pop'] == pop for p in c['pops'])]
     cs.sort(key=lambda c: (0 if c['pops'][0]['pop'] == pop else 1, pri[c['rotulo']], c['id']))
-    itens = ''.join(f'<li>{chip(c)}<a href="#caso-{c["id"].lower()}">{E(cab_titulo(c))}</a></li>' for c in cs[:4])
-    return (f'<div class="fe-rel" data-ferel="{pop}"><span>CASOS RELACIONADOS</span><ul>{itens}</ul>'
-            f'<a href="#faca-evite" style="font-size: 13.5px; font-weight: 600; color: #A9541F">Ver os {len(cs)} casos deste POP em Faça e Evite</a></div>')
+    itens = ''.join(f'<li>{chip(c, lg)}<a href="#caso-{c["id"].lower()}">{E(T(c, "titulo", lg))}</a></li>' for c in cs[:4])
+    return (f'<div class="fe-rel" data-ferel="{pop}"><span>{u["relacionados"]}</span><ul>{itens}</ul>'
+            f'<a href="#faca-evite" style="font-size: 13.5px; font-weight: 600; color: #A9541F">{E(u["ver_todos"].format(n=len(cs)))}</a></div>')
 
-def entrada_busca(c, pagina):
-    txt = ' '.join([c['resumo']['pt'], c['licao']['pt']]).strip()
-    return [pagina, f'caso-{c["id"].lower()}', 'Caso', cab_titulo(c), txt[:400]]
+def entrada_busca(c, pagina, lg):
+    txt = ' '.join([T(c, 'resumo', lg) or '', T(c, 'licao', lg) or '']).strip()
+    return [pagina, f'caso-{c["id"].lower()}', U[lg]['idx_kind'], T(c, 'titulo', lg), txt[:400]]
 
-def atualizar_busca(s, dados):
+def atualizar_busca(s, dados, lg):
     m = re.search(r'const VDSE_IDX = /\*IDX\*/', s)
     arr, fim = json.JSONDecoder().raw_decode(s[m.end():])
-    arr = [x for x in arr if x[2] != 'Caso']
-    arr += [entrada_busca(c, 3) for c in dados['casos'] if c['local'] == 'procedimentos']
-    arr += [entrada_busca(c, 0) for sec in FRAMEWORK.values() for c in dados['casos'] if c['id'] in sec and c['local'] != 'procedimentos']
+    kinds = {U[k]['idx_kind'] for k in U}
+    arr = [x for x in arr if not (x[2] in kinds and str(x[1]).startswith('caso-'))]
+    arr += [entrada_busca(c, 3, lg) for c in dados['casos'] if c['local'] == 'procedimentos']
+    arr += [entrada_busca(c, 0, lg) for sec in FRAMEWORK.values() for c in dados['casos'] if c['id'] in sec and c['local'] != 'procedimentos']
     novo = json.dumps(arr, ensure_ascii=False, separators=(',', ':'))
     return s[:m.end()] + novo + s[m.end() + fim:]
 
 def tirar(s, padrao):
     return re.sub(padrao, '', s, flags=re.S)
 
-def pagina_proc(dados):
-    p = os.path.join(SITE, 'procedimentos.html'); s = open(p, encoding='utf-8', newline='').read()
+def caminho(d, pg):
+    return os.path.join(SITE, d, pg)
+
+def pagina_proc(dados, d, lg):
+    p = caminho(d, 'procedimentos.html')
+    if not os.path.exists(p):
+        return
+    s = open(p, encoding='utf-8', newline='').read()
     s = tirar(s, r'<style id="vdse-fe-css">.*?</style>\n<style id="fe-estado"></style>\n')
     s = tirar(s, r'<script id="vdse-fe-js">.*?</script>\n')
     s = tirar(s, r'<section id="faca-evite".*?</section>\n\n')
     s = tirar(s, r'<div class="fe-rel" data-ferel="[^"]+">.*?</ul><a [^>]*>[^<]*</a></div>')
     s = s.replace('</head>', CSS + '</head>', 1).replace('</body>', JS + '</body>', 1)
     i = s.find('<section id="glossario"'); assert i > 0
-    s = s[:i] + secao(dados) + s[i:]
+    s = s[:i] + secao(dados, lg) + s[i:]
     for pop, (pid, _, _) in POPS.items():
         a = s.find(f'<article id="{pid}"'); b = s.find('</article>', a); assert a > 0 and b > 0
-        s = s[:b] + relacionados(dados, pop) + s[b:]
-    if '["faca-evite", "Faça e Evite"]' not in s:
-        s = s.replace('["matriz", "Matriz"]];', '["matriz", "Matriz"], ["faca-evite", "Faça e Evite"]];', 1)
+        s = s[:b] + relacionados(dados, pop, lg) + s[b:]
+    s = re.sub(r', \["faca-evite", "[^"]*"\]\];', '];', s)
+    s, k = re.subn(r'(\["matriz", "[^"]*"\])\];', lambda m: m.group(1) + f', ["faca-evite", "{U[lg]["menu"]}"]];', s, count=1)
+    assert k == 1, 'nav da página dos Procedimentos não encontrado'
+    if '"matriz", "faca-evite", "glossario"' not in s:
         s = s.replace('const ids = ["aviso", "como", "pops", "modelos", "matriz", "glossario", "fontes"]',
                       'const ids = ["aviso", "como", "pops", "modelos", "matriz", "faca-evite", "glossario", "fontes"]', 1)
-    assert '["faca-evite", "Faça e Evite"]' in s and '"matriz", "faca-evite", "glossario"' in s
-    s = atualizar_busca(s, dados)
+    s = atualizar_busca(s, dados, lg)
     open(p, 'w', encoding='utf-8', newline='').write(s)
 
-def pagina_mat(dados):
-    p = os.path.join(SITE, 'maturidade.html'); s = open(p, encoding='utf-8', newline='').read()
+def pagina_mat(dados, d, lg):
+    p = caminho(d, 'maturidade.html'); s = open(p, encoding='utf-8', newline='').read()
     porid = {c['id']: c for c in dados['casos']}
     def alvo(c):
         if c['local'] == 'procedimentos':
@@ -457,27 +570,30 @@ def pagina_mat(dados):
         if any(c['id'] in v for v in FRAMEWORK.values()):
             return f'index.html#caso-{c["id"].lower()}'
         return c['fontes'][0]['url']
-    fe = {k: [[ROT[porid[i]['rotulo']], cab_titulo(porid[i]), alvo(porid[i])] for i in v] for k, v in PORQUE.items()}
+    fe = {k: [[U[lg]['rot'][porid[i]['rotulo']], T(porid[i], 'titulo', lg), alvo(porid[i])] for i in v if i in porid] for k, v in PORQUE.items()}
     linha = '    const FECASOS = ' + json.dumps(fe, ensure_ascii=False) + ';  // Faça e Evite: "Por que importa" por dimensão\n'
     s = re.sub(r'    const FECASOS = .*?;  // Faça e Evite: "Por que importa" por dimensão\n', '', s)
     INJ = 'hasCasos: !!FECASOS[x[0]], casos: (FECASOS[x[0]] || []).map((q) => ({ rot: q[0], label: q[1], href: q[2], ext: /^https?:/.test(q[2]) ? "_blank" : "_self" })), '
     s = s.replace(INJ, '')
     alvo_l = '    v.dimCards = d.D.map((x, i) => ({ hasPop: !!POPL[x[0]],'
-    assert s.count(alvo_l) == 1, 'dimCards não encontrado'
+    if s.count(alvo_l) != 1:
+        print('  aviso:', d + 'maturidade.html', 'ainda sem os links dos POPs; rode tools/integrar_idiomas.py antes')
+        return
     s = s.replace(alvo_l, linha + alvo_l.replace('({ hasPop', '({ ' + INJ + 'hasPop'), 1)
     tpl = ('<sc-if value="{{d.hasCasos}}" hint-placeholder-val="{{ false }}"><div data-feporque style="display: flex; flex-direction: column; gap: 5px; margin-top: 4px">'
-           '<span style="font-size: 11px; font-weight: 600; letter-spacing: .06em; color: #686C6F">POR QUE IMPORTA · CASOS REAIS</span>'
+           f'<span style="font-size: 11px; font-weight: 600; letter-spacing: .06em; color: #686C6F">{U[lg]["porque"]}</span>'
            '<sc-for list="{{d.casos}}" as="cc" hint-placeholder-count="2"><a href="{{cc.href}}" target="{{cc.ext}}" style="font-size: 13px; line-height: 1.45; color: #24282C">'
            '<b style="color: #A9541F">{{cc.rot}}</b> · {{cc.label}}</a></sc-for></div></sc-if>')
     s = tirar(s, r'<sc-if value="\{\{d\.hasCasos\}\}".*?</sc-for></div></sc-if>')
     ancora = '<sc-if value="{{d.hasPop}}" hint-placeholder-val="{{ false }}">'
     assert s.count(ancora) == 1
     s = s.replace(ancora, tpl + ancora, 1)
-    s = atualizar_busca(s, dados)
+    s = atualizar_busca(s, dados, lg)
     open(p, 'w', encoding='utf-8', newline='').write(s)
 
-def pagina_index(dados):
-    p = os.path.join(SITE, 'index.html'); s = open(p, encoding='utf-8', newline='').read()
+def pagina_index(dados, d, lg):
+    u = U[lg]
+    p = caminho(d, 'index.html'); s = open(p, encoding='utf-8', newline='').read()
     porid = {c['id']: c for c in dados['casos']}
     s = tirar(s, r'<div class="fe-fw" data-fefw="[^"]+">.*?</div></div>\n')
     s = tirar(s, r'<style id="vdse-fe-css">.*?</style>\n<style id="fe-estado"></style>\n')
@@ -488,30 +604,77 @@ def pagina_index(dados):
         for i in ids:
             c = porid[i]
             if c['local'] == 'procedimentos':
-                cards.append(f'<div class="fwc">{chip(c)}<h4>{E(cab_titulo(c))}</h4><p>{E(c["licao"]["pt"] or c["resumo"]["pt"])}</p>'
-                             f'<p><a href="procedimentos.html#caso-{i.lower()}">Ver o caso em Faça e Evite, nos Procedimentos</a></p></div>')
+                cards.append(f'<div class="fwc">{chip(c, lg)}<h4>{E(T(c, "titulo", lg))}</h4><p>{E(T(c, "licao", lg) or T(c, "resumo", lg))}</p>'
+                             f'<p><a href="procedimentos.html#caso-{i.lower()}">{E(u["fw_ver"])}</a></p></div>')
             else:
-                fs = ' · '.join(f'<a href="{E(f["url"])}" target="_blank" rel="noopener">{E(f["rotulo"])} ↗</a>' for f in c['fontes'])
-                pend = f'<p style="font-size: 13px">Pendência de verificação: {E(c["pendencia"])}</p>' if c['pendencia'] else ''
-                cards.append(f'<div class="fwc" id="caso-{i.lower()}">{chip(c)}<h4>{E(cab_titulo(c))}</h4><p>{E(c["resumo"]["pt"])}</p>'
-                             + (f'<p><b>Lição.</b> {E(c["licao"]["pt"])}</p>' if c['licao']['pt'] else '')
-                             + f'<p style="font-size: 13px">Fonte, grau {E(c["confianca"])}: {fs}. Conferida em 1º de dezembro de 2026.</p>{pend}</div>')
-        bloco = f'<div class="fe-fw" data-fefw="{sec}"><span>CASOS REAIS</span><div>' + ''.join(cards) + '</div></div>\n'
+                fs = ' · '.join(f'<a href="{E(f["url"])}" target="_blank" rel="noopener">{E(rot_fonte(c, k, lg))} ↗</a>' for k, f in enumerate(c['fontes']))
+                pend = f'<p style="font-size: 13px">{u["pend"]}: {E(T(c, "pendencia", lg))}</p>' if T(c, 'pendencia', lg) else ''
+                cards.append(f'<div class="fwc" id="caso-{i.lower()}">{chip(c, lg)}<h4>{E(T(c, "titulo", lg))}</h4><p>{E(T(c, "resumo", lg))}</p>'
+                             + (f'<p><b>{u["licao"]}.</b> {E(T(c, "licao", lg))}</p>' if T(c, 'licao', lg) else '')
+                             + f'<p style="font-size: 13px">{u["fw_fonte"]} {E(c["confianca"])}: {fs}. {u["conferida"]}.</p>{pend}</div>')
+        bloco = f'<div class="fe-fw" data-fefw="{sec}"><span>{u["fw"]}</span><div>' + ''.join(cards) + '</div></div>\n'
         s = s[:b] + bloco + s[b:]
-    s = atualizar_busca(s, dados)
+    s = atualizar_busca(s, dados, lg)
     open(p, 'w', encoding='utf-8', newline='').write(s)
 
-def pagina_playbook(dados):
-    p = os.path.join(SITE, 'playbook.html'); s = open(p, encoding='utf-8', newline='').read()
-    s = atualizar_busca(s, dados)
+def pagina_playbook(dados, d, lg):
+    p = caminho(d, 'playbook.html'); s = open(p, encoding='utf-8', newline='').read()
+    s = atualizar_busca(s, dados, lg)
     open(p, 'w', encoding='utf-8', newline='').write(s)
+
+# ---------------------------------------------------------------- casos novos (lacunas L1 a L8)
+def incorporar_lacunas(dados, arquivos):
+    """Acrescenta casos de pesquisa nova (lista no formato das lacunas) com ids a partir do último."""
+    existentes = {(c['titulo']['pt']) for c in dados['casos']}
+    prox = max(int(c['id'][1:]) for c in dados['casos']) + 1
+    novos = 0
+    for arq in arquivos:
+        for x in json.load(open(arq, encoding='utf-8')):
+            if x['titulo'] in existentes:
+                continue
+            cid = f'C{prox:02d}'; prox += 1; novos += 1
+            dados['casos'].append({
+                'id': cid, 'rotulo': x['rotulo'], 'evidencia': False, 'local': 'procedimentos', 'lacuna': x.get('lacuna', ''),
+                'titulo': {'pt': x['titulo'], 'en': '', 'es': ''}, 'ano': x.get('ano'), 'confianca': x['confianca'],
+                'resumo': {'pt': ' '.join([x.get('resumo_intro', '')] + x.get('resumo_itens', [])).strip(), 'en': '', 'es': ''},
+                'resumo_itens': x.get('resumo_itens', []), 'resumo_intro': x.get('resumo_intro', ''),
+                'correcao': {'pt': ' '.join([x.get('correcao_intro', '')] + x.get('correcao_itens', [])).strip(), 'en': '', 'es': ''},
+                'correcao_titulo': x.get('correcao_titulo', ''), 'correcao_itens': x.get('correcao_itens', []), 'correcao_intro': x.get('correcao_intro', ''),
+                'licao': {'pt': x.get('licao', ''), 'en': '', 'es': ''}, 'pops': x.get('pops', []), 'dimensoes': sorted(x.get('dimensoes', [])),
+                'outros_lugares': x.get('outros_lugares', []), 'ferramentas': x.get('ferramentas', []),
+                'fontes': [{'url': f['url'], 'rotulo': f['rotulo'], 'verificado_em': DATA_VERIF, 'papel': 'principal' if k == 0 else 'apoio'} for k, f in enumerate(x['fontes'])],
+                'pendencia': x.get('pendencia', ''), 'ressalva': x.get('ressalva', ''),
+            })
+    return novos
 
 if __name__ == '__main__':
+    carregar_nomes()
+    antigo = json.load(open(JSONP, encoding='utf-8')) if os.path.exists(JSONP) else None
     if '--md' in sys.argv:
         d = ler_md(sys.argv[sys.argv.index('--md') + 1])
-        os.makedirs(os.path.dirname(JSONP), exist_ok=True)
-        json.dump(d, open(JSONP, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
-        print('casos.json:', len(d['casos']), 'casos;', sum(1 for c in d['casos'] if c['local'] == 'procedimentos'), 'nos Procedimentos')
+        if antigo:  # preserva traduções, sínteses traduzidas e casos de pesquisa posterior ao arquivo
+            velhos = {c['id']: c for c in antigo['casos']}
+            for c in d['casos']:
+                if 'i18n' in velhos.get(c['id'], {}):
+                    c['i18n'] = velhos[c['id']]['i18n']
+            ids = {c['id'] for c in d['casos']}
+            d['casos'] += [c for c in antigo['casos'] if c['id'] not in ids]
+            for k in ('sintese_i18n',):
+                if k in antigo:
+                    d[k] = antigo[k]
+            if 'sintese_por_pop' in antigo:
+                d['sintese_por_pop'] = antigo['sintese_por_pop']
+        antigo = d
+    if '--lacunas' in sys.argv:
+        arqs = sys.argv[sys.argv.index('--lacunas') + 1:]
+        print('casos novos:', incorporar_lacunas(antigo, arqs))
+    if '--md' in sys.argv or '--lacunas' in sys.argv:
+        json.dump(antigo, open(JSONP, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     dados = json.load(open(JSONP, encoding='utf-8'))
-    pagina_proc(dados); pagina_mat(dados); pagina_index(dados); pagina_playbook(dados)
-    print('páginas atualizadas')
+    print('casos.json:', len(dados['casos']), 'casos;', sum(1 for c in dados['casos'] if c['local'] == 'procedimentos'), 'na seção')
+    for d, lg in LANGS.items():
+        if lg != 'pt' and lg not in NOMES:
+            print('  sem nomes traduzidos para', lg, '(tools/pops/nomes_i18n.json); pulando')
+            continue
+        pagina_proc(dados, d, lg); pagina_mat(dados, d, lg); pagina_index(dados, d, lg); pagina_playbook(dados, d, lg)
+        print('  páginas atualizadas:', lg)

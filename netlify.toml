@@ -40,6 +40,16 @@
     Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
 
 [[headers]]
+  for = "/en/procedimentos.html"
+  [headers.values]
+    Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
+
+[[headers]]
+  for = "/es/procedimentos.html"
+  [headers.values]
+    Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
+
+[[headers]]
   for = "/procedimentos/*"
   [headers.values]
     Link = "<https://creativecommons.org/licenses/by-nc/4.0/>; rel=\"license\""
@@ -47,5 +57,15 @@
 
 [[headers]]
   for = "/procedimentos/downloads/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+[[headers]]
+  for = "/procedimentos/downloads/en/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+[[headers]]
+  for = "/procedimentos/downloads/es/*.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"

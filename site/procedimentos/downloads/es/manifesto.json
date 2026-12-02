@@ -1,0 +1,29 @@
+{
+ "pops": {
+  "pop-ambientes": {
+   "md": "VDSE-POP-01-Ambientes-v1.4-es.md",
+   "pdf": "VDSE-POP-01-Ambientes-v1.4-es.pdf"
+  },
+  "pop-codificacao": {
+   "md": "VDSE-POP-02-Codificacion-y-revision-v1.4-es.md",
+   "pdf": "VDSE-POP-02-Codificacion-y-revision-v1.4-es.pdf"
+  },
+  "pop-mudancas": {
+   "md": "VDSE-POP-03-Gestion-de-cambios-v1.4-es.md",
+   "pdf": "VDSE-POP-03-Gestion-de-cambios-v1.4-es.pdf"
+  },
+  "pop-pipeline": {
+   "md": "VDSE-POP-04-Pipeline-de-CI-CD-v1.4-es.md",
+   "pdf": "VDSE-POP-04-Pipeline-de-CI-CD-v1.4-es.pdf"
+  },
+  "pop-release": {
+   "md": "VDSE-POP-05-Release-y-reversion-v1.4-es.md",
+   "pdf": "VDSE-POP-05-Release-y-reversion-v1.4-es.pdf"
+  },
+  "pop-fluxo": {
+   "md": "VDSE-POP-06-Flujo-upstream-y-downstream-v1.4-es.md",
+   "pdf": "VDSE-POP-06-Flujo-upstream-y-downstream-v1.4-es.pdf"
+  }
+ },
+ "zip": "VDSE-Procedimientos-v1.4-es.zip"
+}

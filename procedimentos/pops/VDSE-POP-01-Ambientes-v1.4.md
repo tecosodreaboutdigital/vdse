@@ -114,7 +114,7 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 - [ ] Desenvolvimento, homologação e produção separados
 - [ ] Configuração por variáveis de ambiente
 - [ ] Acesso a produção por papel, nominal e registrado
-- [ ] Inventário de ambientes com responsável *(recomendado)*
+- [ ] Inventário de ambientes com responsável
 
 ### Nível 3 · Definido
 
@@ -135,8 +135,6 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 - [ ] Plataforma interna de autoatendimento
 - [ ] Redundância por zonas ou regiões conforme a criticidade
 - [ ] Sandbox isolado para agentes, com permissões e registros próprios
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
 
 ## 9. Registros e evidências
 
@@ -194,6 +192,8 @@ Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.abou
 - **Evite → Faça · CircleCI, 2023: sessão roubada de engenheiro dá acesso a produção** (C18, passo 2). Lição: Acesso a produção mínimo e auditado. Segredos em CI concentram risco e exigem rotação. Fonte: CircleCI, relatório de incidente https://circleci.com/blog/jan-4-2023-incident-report/
 - **Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento** (C27, passo 2). Lição: Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção. Fonte: heise, Replit https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html
 - **Evite → Faça · Supabase MCP, 2025: agente com chave privilegiada lê dado não confiável** (C30, passo 2). Lição: Agente nunca recebe credencial privilegiada de produção. Fonte: General Analysis, Supabase MCP https://generalanalysis.com/blog/supabase-mcp-blog
+- **Evite · Iamspe, 2022: sistema acessível sem credenciais e sem registros de acesso** (C55, passo 2). Lição: Exija autenticação em toda rota que expõe dados pessoais e guarde registros de acesso desde a primeira versão, para conseguir medir o alcance de um incidente. Fonte: ANPD, autos públicos do processo sancionador nº 00261.001969/2022-41 (Iamspe) https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/iamspe-00261-0019692022-41.pdf
+- **Faça · Terraform: plano antes do apply e travamento do estado** (C64, passo 4). Lição: Ao provisionar por código (POP-01, passo 4), gere e salve o plano, anexe-o à avaliação de impacto (POP-03, passo 3) e aplique esse mesmo arquivo pelo pipeline, num backend com travamento de estado ativo. Fonte: HashiCorp, documentação do Terraform: Command: plan https://developer.hashicorp.com/terraform/cli/commands/plan
 
 ## 14. Aviso sobre certificação
 

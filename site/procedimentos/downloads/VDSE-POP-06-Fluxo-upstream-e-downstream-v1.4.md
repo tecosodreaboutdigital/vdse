@@ -99,24 +99,22 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 ### Nível 2 · Gerenciado
 
 - [ ] Backlog único
-- [ ] Datas de início e fim registradas por item *(recomendado)*
+- [ ] Datas de início e fim registradas por item
 
 ### Nível 3 · Definido
 
 - [ ] Gates registrados
-- [ ] Fluxo visível do pedido à produção, com limites de WIP por etapa *(recomendado)*
+- [ ] Fluxo visível do pedido à produção, com limites de WIP por etapa
 
 ### Nível 4 · Medido
 
 - [ ] Métricas DORA acompanhadas
-- [ ] Lead time e variabilidade medidos de ponta a ponta *(recomendado)*
+- [ ] Lead time e variabilidade medidos de ponta a ponta
 
 ### Nível 5 · Otimizado
 
 - [ ] Decisões de portfólio alimentadas por evidência contínua
-- [ ] Experimentos de melhoria do fluxo com resultado registrado *(recomendado)*
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
+- [ ] Experimentos de melhoria do fluxo com resultado registrado
 
 ## 9. Registros e evidências
 
@@ -161,6 +159,10 @@ Títulos de cláusulas em tradução livre. O texto das normas é pago e deve se
 Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.aboutdigital.com.br/procedimentos.html#faca-evite). Indicar o passo que trata de um risco não significa afirmar que o procedimento teria mudado o desfecho.
 
 - **Evite · METR, 2025: percepção de ganho diferente do ganho medido** (C33, passo 5). Lição: Medir com linha de base no lugar de confiar na impressão. Fonte: METR, 2025 https://arxiv.org/abs/2507.09089
+- **Faça · BBC Worldwide, 2012: limites de WIP a partir da restrição e lead time medido** (C45, passos 1, 2, 3, 4, 5, 6, 7). Lição: Derive o limite de WIP da etapa que é restrição e meça o lead time com início e fim definidos. Fonte: Middleton e Joyce, IEEE Transactions on Engineering Management, 2012 (versão revisada por pares no repositório da Queen's University Belfast) https://pureadmin.qub.ac.uk/ws/files/724967/Lean%20Software%20Management%20BBC%20Worldwide%20Case%20Study%20Feb%202011.pdf
+- **Faça · Siemens Health Services, 2014: fluxo contínuo com limite de WIP no lugar de velocidade** (C46, passos 2, 3, 4, 5, 6). Lição: Limite o trabalho em andamento e acompanhe percentis do tempo de ciclo para tornar a entrega previsível. Fonte: Siemens Health Services (Bennet Vallet), InfoQ, Kanban at Scale https://www.infoq.com/articles/kanban-siemens-health-services
+- **Faça · DORA: limites de trabalho em andamento e variabilidade do lead time** (C47, passos 1, 2, 3, 5, 6, 7). Lição: Use o limite de WIP para expor obstáculos e acompanhe a média e a variabilidade do lead time. Fonte: DORA, Capabilities: Work in process limits https://dora.dev/capabilities/wip-limits/
+- **Evite → Faça · Banco Central do Brasil, 2025: MED 2.0 rastreia recursos além da primeira conta** (C60, passos 5, 6). Lição: Meça a efetividade de cada mecanismo em produção e ajuste o desenho quando os dados mostrarem onde ele deixa de alcançar o problema. Fonte: Banco Central do Brasil, Voto 105/2025-BCB (MED e chaves Pix) https://normativos.bcb.gov.br/Votos/BCB/2025105/Voto_do_BC_105_2025.pdf
 
 ## 14. Aviso sobre certificação
 

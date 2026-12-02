@@ -107,27 +107,25 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 - [ ] Controle de versão com revisão de código
 - [ ] Guia de revisão escrito
 - [ ] Segredos fora do código
-- [ ] Aprovação de pessoa diferente do autor antes do merge *(recomendado)*
+- [ ] Aprovação de pessoa diferente do autor antes do merge
 
 ### Nível 3 · Definido
 
 - [ ] Trunk-based development, com branches de vida curta
 - [ ] Análise estática no pipeline, com regras que cobrem a CWE Top 25
 - [ ] Revisão humana obrigatória para código de agentes
-- [ ] Modelo de pull request padrão da organização e proteção de branch *(recomendado)*
+- [ ] Modelo de pull request padrão da organização e proteção de branch
 
 ### Nível 4 · Medido
 
 - [ ] Medidas de qualidade de código segundo a ISO/IEC 5055
 - [ ] Testes de mutação nos módulos críticos
-- [ ] Tempo de revisão e tamanho de pull request acompanhados *(recomendado)*
+- [ ] Tempo de revisão e tamanho de pull request acompanhados
 
 ### Nível 5 · Otimizado
 
 - [ ] Testes e evals mantidos com apoio de agentes, sob revisão
-- [ ] Regras do guia de codificação verificadas automaticamente no pipeline *(recomendado)*
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
+- [ ] Regras do guia de codificação verificadas automaticamente no pipeline
 
 ## 9. Registros e evidências
 
@@ -182,6 +180,14 @@ Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.abou
 - **Evite · Perry et al., 2023: assistentes de IA e excesso de confiança** (C32, passo 5). Lição: Sensação de segurança não serve como evidência. Fonte: Perry et al., CCS 2023 https://arxiv.org/abs/2211.03622
 - **Faça · Google: revisão de código moderna** (C41, passos 1, 4, 5). Fonte: Google Research, revisão de código https://research.google/pubs/modern-code-review-a-case-study-at-google/
 - **Faça · Google: verificação de proveniência na implantação (Binary Authorization for Borg)** (C43, passo 6). Fonte: Google Cloud, Binary Authorization for Borg https://docs.cloud.google.com/docs/security/binary-authorization-for-borg
+- **Faça · DORA, 2016 e 2017: desenvolvimento baseado em trunk e branches de vida curta** (C52, passos 1, 7). Lição: Mantenha poucos branches ativos e integre ao trunk pelo menos uma vez por dia. Fonte: DORA, Capabilities: Trunk-based development https://dora.dev/capabilities/trunk-based-development/
+- **Faça · Vincent Driessen, 2020: o autor do git-flow recomenda fluxo mais simples para entrega contínua** (C53, passos 1, 7). Lição: Escolha o modelo de branches pelo tipo de entrega do produto e registre essa decisão. Fonte: Vincent Driessen, A successful Git branching model (nota de reflexão de 2020) https://nvie.com/posts/a-successful-git-branching-model/
+- **Evite · Ministério da Saúde, 2022: vulnerabilidade em sistema de cadastro e aviso tardio aos titulares** (C54, passos 3, 5). Lição: Teste o controle de acesso de todo sistema com dados pessoais antes de publicar e mantenha um rito de resposta que comunique os titulares no prazo e com o conteúdo exigidos. Fonte: ANPD, Circuito Deliberativo 37/2025: Voto nº 47/2025/DIR-IM/CD (versão pública) https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2025/cd-37-2025-votos.pdf
+- **Evite · Iamspe, 2022: sistema acessível sem credenciais e sem registros de acesso** (C55, passos 3, 5). Lição: Exija autenticação em toda rota que expõe dados pessoais e guarde registros de acesso desde a primeira versão, para conseguir medir o alcance de um incidente. Fonte: ANPD, autos públicos do processo sancionador nº 00261.001969/2022-41 (Iamspe) https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/iamspe-00261-0019692022-41.pdf
+- **Faça · Netlify: Deploy Previews, reversão e deploy travado** (C63, passo 5). Lição: Revise a mudança no Deploy Preview do pull request (POP-02, passo 5) e, depois de uma reversão em produção (POP-05, passo 6), trave o deploy publicado para que o próximo push com publicação automática não sobrescreva a versão restaurada. Fonte: Netlify, documentação: Deploy Previews https://docs.netlify.com/deploy/deploy-types/deploy-previews/
+- **Faça · Azure DevOps: políticas de branch no pull request** (C65, passos 4, 5, 6, 7). Lição: Configure na branch principal revisores mínimos sem autoaprovação, reinício dos votos a cada push, build de validação obrigatório e item de trabalho vinculado, para que a revisão (POP-02, passos 5 e 6) e o registro da mudança (POP-03, passo 1) sejam exigidos antes de integrar. Fonte: Microsoft Learn, documentação do Azure DevOps: Set and manage branch policies https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies
+- **Faça · Codex CLI: sandbox e política de aprovação** (C66, passos 2, 3). Lição: Ao implementar com o agente (POP-02, passo 2), mantenha o sandbox restrito à pasta de trabalho, a rede desligada e a aprovação ativa, e registre como exceção aprovada qualquer uso de danger-full-access ou de --ask-for-approval never. Fonte: OpenAI, documentação do Codex: Agent approvals & security https://learn.chatgpt.com/docs/agent-approvals-security
+- **Faça · Antigravity: permissões do agente e sandbox de terminal** (C67, passo 2). Lição: Ao implementar com o agente (POP-02, passo 2), declare regras de negação para segredos e caminhos sensíveis, mantenha os comandos no sandbox e use o preset Request Review onde o sandbox não estiver disponível. Fonte: Google Antigravity, documentação: Permissions https://antigravity.google/docs/permissions
 
 ## 14. Aviso sobre certificação
 

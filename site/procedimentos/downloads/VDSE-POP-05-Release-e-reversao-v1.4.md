@@ -102,26 +102,24 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 
 - [ ] Versionamento semântico
 - [ ] Build automatizado
-- [ ] Registro da versão implantada em cada ambiente *(recomendado)*
+- [ ] Registro da versão implantada em cada ambiente
 
 ### Nível 3 · Definido
 
 - [ ] Changelog
 - [ ] Rollback documentado
-- [ ] Rollback ensaiado em homologação *(recomendado)*
+- [ ] Rollback ensaiado em homologação
 
 ### Nível 4 · Medido
 
 - [ ] Feature flags e canário
 - [ ] Deploy sem janela de manutenção
-- [ ] Critérios de reversão monitorados durante a ampliação *(recomendado)*
+- [ ] Critérios de reversão monitorados durante a ampliação
 
 ### Nível 5 · Otimizado
 
 - [ ] Releases progressivas automatizadas
 - [ ] Ampliação e reversão automáticas baseadas em evidência
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
 
 ## 9. Registros e evidências
 
@@ -174,6 +172,10 @@ Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.abou
 - **Evite · TSB, 2018: migração de uma só vez** (C10, passos 2, 5). Lição: Critério de prontidão verificável, ampliação gradual e supervisão de terceiros. Fonte: TSB, publicação da revisão https://www.tsb.co.uk/news-releases/slaughter-and-may.html
 - **Faça · Amazon: implantações seguras sem intervenção manual** (C39, passos 4, 5, 6). Fonte: AWS Builder Center, implantações seguras https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments
 - **Faça · Google e Netflix: análise automatizada de canário (Kayenta)** (C40, passos 5, 6). Fonte: Google Cloud, Kayenta https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix
+- **Evite · Rite Aid, 2021: agendamento de vacina inacessível a leitor de tela e teclado** (C57, passo 2). Lição: Coloque a verificação de acessibilidade no pipeline e bloqueie a publicação de fluxo crítico com barreira conhecida. Fonte: DOJ, acordo com a Rite Aid sob o ADA (PDF) https://archive.ada.gov/rite_aid_sa.pdf
+- **Evite → Faça · Banco Central do Brasil, 2025: MED 2.0 rastreia recursos além da primeira conta** (C60, passo 5). Lição: Meça a efetividade de cada mecanismo em produção e ajuste o desenho quando os dados mostrarem onde ele deixa de alcançar o problema. Fonte: Banco Central do Brasil, Voto 105/2025-BCB (MED e chaves Pix) https://normativos.bcb.gov.br/Votos/BCB/2025105/Voto_do_BC_105_2025.pdf
+- **Faça · Vercel: implantação de prévia e Instant Rollback** (C62, passos 3, 4, 6). Lição: Antes de implantar (POP-05, passo 4), confira a versão numa prévia ou numa implantação de produção ainda não promovida e deixe identificada a implantação anterior para a qual o Instant Rollback vai voltar no passo 6. Fonte: Vercel, documentação: Performing an Instant Rollback on a Deployment https://vercel.com/docs/instant-rollback
+- **Faça · Netlify: Deploy Previews, reversão e deploy travado** (C63, passos 4, 6). Lição: Revise a mudança no Deploy Preview do pull request (POP-02, passo 5) e, depois de uma reversão em produção (POP-05, passo 6), trave o deploy publicado para que o próximo push com publicação automática não sobrescreva a versão restaurada. Fonte: Netlify, documentação: Deploy Previews https://docs.netlify.com/deploy/deploy-types/deploy-previews/
 
 ## 14. Aviso sobre certificação
 

@@ -26,23 +26,23 @@ small{font-size:13px;color:#686C6F}
 <main>
 <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><small>VDSE · Value-Driven Software Engineering</small><span class="lsw" id="lsw"></span></div>
 <h1 id="t">Página não encontrada</h1>
-<p id="d">O endereço solicitado não existe neste site. Escolha uma das três partes do VDSE.</p>
+<p id="d">O endereço solicitado não existe neste site. Escolha uma das quatro partes do VDSE.</p>
 <nav id="n"><a class="primary" href="/">Framework</a><a href="/playbook.html">Playbook para equipes</a><a href="/maturidade.html">Escala de maturidade</a><a href="/procedimentos.html">Procedimentos</a></nav>
 <small id="c">© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios</small>
 </main>
 <script>
 (function(){
 var T={
- pt:{lang:'pt-BR',p:'/',title:'Página não encontrada · VDSE',h:'Página não encontrada',d:'O endereço solicitado não existe neste site. Escolha uma das três partes do VDSE.',a:['Framework','Playbook para equipes','Escala de maturidade'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios'},
- en:{lang:'en',p:'/en/',title:'Page not found · VDSE',h:'Page not found',d:'The requested address does not exist on this site. Choose one of the three parts of VDSE.',a:['Framework','Team playbook','Maturity scale'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. All rights reserved.'},
- es:{lang:'es-419',p:'/es/',title:'Página no encontrada · VDSE',h:'Página no encontrada',d:'La dirección solicitada no existe en este sitio. Elija una de las tres partes del VDSE.',a:['Framework','Playbook para equipos','Escala de madurez'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Todos los derechos reservados.'}
+ pt:{lang:'pt-BR',p:'/',title:'Página não encontrada · VDSE',h:'Página não encontrada',d:'O endereço solicitado não existe neste site. Escolha uma das quatro partes do VDSE.',a:['Framework','Playbook para equipes','Escala de maturidade','Procedimentos'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios'},
+ en:{lang:'en',p:'/en/',title:'Page not found · VDSE',h:'Page not found',d:'The requested address does not exist on this site. Choose one of the four parts of VDSE.',a:['Framework','Team playbook','Maturity scale','Procedures'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. All rights reserved.'},
+ es:{lang:'es-419',p:'/es/',title:'Página no encontrada · VDSE',h:'Página no encontrada',d:'La dirección solicitada no existe en este sitio. Elija una de las cuatro partes del VDSE.',a:['Framework','Playbook para equipos','Escala de madurez','Procedimientos'],c:'© 2026 Fernando “Teco” Sodré · About Digital Inovação em Negócios. Todos los derechos reservados.'}
 };
 var path=location.pathname||'/',L='pt';
 if(/^\/en(\/|$)/.test(path))L='en';else if(/^\/es(\/|$)/.test(path))L='es';
 else{var n=(navigator.language||'').toLowerCase();if(path==='/404.html'||path==='/'){if(n.indexOf('en')===0)L='en';else if(n.indexOf('es')===0)L='es';}}
 function set(l){var t=T[l];document.documentElement.lang=t.lang;document.title=t.title;
  document.getElementById('t').textContent=t.h;document.getElementById('d').textContent=t.d;document.getElementById('c').textContent=t.c;
- var nav=document.getElementById('n');nav.innerHTML='';[['index.html',0],['playbook.html',1],['maturidade.html',2]].forEach(function(x,i){var a=document.createElement('a');a.href=t.p+(i?x[0]:'');a.textContent=t.a[x[1]];if(!i)a.className='primary';nav.appendChild(a);});if(l==='pt'){var a4=document.createElement('a');a4.href='/procedimentos.html';a4.textContent='Procedimentos';nav.appendChild(a4);}
+ var nav=document.getElementById('n');nav.innerHTML='';[['index.html',0],['playbook.html',1],['maturidade.html',2],['procedimentos.html',3]].forEach(function(x,i){var a=document.createElement('a');a.href=t.p+(i?x[0]:'');a.textContent=t.a[x[1]];if(!i)a.className='primary';nav.appendChild(a);});
  var s=document.getElementById('lsw');s.innerHTML='';['pt','en','es'].forEach(function(k){var a=document.createElement('a');a.href='#';a.textContent=k.toUpperCase();a.lang=T[k].lang;if(k===l)a.setAttribute('aria-current','true');a.onclick=function(e){e.preventDefault();set(k);};s.appendChild(a);});}
 set(L);
 })();

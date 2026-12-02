@@ -1,0 +1,29 @@
+{
+ "pops": {
+  "pop-ambientes": {
+   "md": "VDSE-SOP-01-Environments-v1.4-en.md",
+   "pdf": "VDSE-SOP-01-Environments-v1.4-en.pdf"
+  },
+  "pop-codificacao": {
+   "md": "VDSE-SOP-02-Coding-and-review-v1.4-en.md",
+   "pdf": "VDSE-SOP-02-Coding-and-review-v1.4-en.pdf"
+  },
+  "pop-mudancas": {
+   "md": "VDSE-SOP-03-Change-management-v1.4-en.md",
+   "pdf": "VDSE-SOP-03-Change-management-v1.4-en.pdf"
+  },
+  "pop-pipeline": {
+   "md": "VDSE-SOP-04-CI-CD-pipeline-v1.4-en.md",
+   "pdf": "VDSE-SOP-04-CI-CD-pipeline-v1.4-en.pdf"
+  },
+  "pop-release": {
+   "md": "VDSE-SOP-05-Release-and-rollback-v1.4-en.md",
+   "pdf": "VDSE-SOP-05-Release-and-rollback-v1.4-en.pdf"
+  },
+  "pop-fluxo": {
+   "md": "VDSE-SOP-06-Upstream-and-downstream-flow-v1.4-en.md",
+   "pdf": "VDSE-SOP-06-Upstream-and-downstream-flow-v1.4-en.pdf"
+  }
+ },
+ "zip": "VDSE-Procedures-v1.4-en.zip"
+}

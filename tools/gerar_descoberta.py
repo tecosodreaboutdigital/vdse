@@ -4,12 +4,11 @@ import os, re, html, datetime
 BASE = 'https://vdse.aboutdigital.com.br'
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
 PAGES = ['index.html', 'playbook.html', 'maturidade.html']
-SO_PT = ['procedimentos.html']  # partes que ainda existem só em português
-def paginas(d): return PAGES + (SO_PT if d == '' else [])
+def paginas(d): return PAGES + ['procedimentos.html']  # os Procedimentos estão nos três idiomas desde dezembro de 2026
 LANGS = [('', 'pt-BR', 'Português'), ('en/', 'en', 'English'), ('es/', 'es-419', 'Español')]
 INTEGRAL = {'': ('Texto integral em português', 'as quatro partes em texto, com todas as abas expandidas'),
-            'en/': ('Full text in English', 'the three parts as plain text, with every tab expanded'),
-            'es/': ('Texto completo en español', 'las tres partes en texto, con todas las pestañas expandidas')}
+            'en/': ('Full text in English', 'the four parts as plain text, with every tab expanded'),
+            'es/': ('Texto completo en español', 'las cuatro partes en texto, con todas las pestañas expandidas')}
 HOJE = datetime.date.today().isoformat()
 def url(d, p): return f'{BASE}/{d}' + ('' if p == 'index.html' else p)
 def meta(d, p):
@@ -22,8 +21,8 @@ def meta(d, p):
 L = ['# VDSE · Value-Driven Software Engineering', '',
      '> Método para conceber, desenvolver e comprovar o valor de produtos e serviços digitais baseados em software, '
      'com equipes humanas e agentes de IA sob o mesmo padrão de qualidade. Quatro partes (Framework, Playbook para equipes, '
-     'Escala de maturidade e Procedimentos), em português do Brasil; as três primeiras também em inglês e espanhol da América Latina. '
-     'Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4 (português), dezembro de 2026; inglês e espanhol na versão 1.3. '
+     'Escala de maturidade e Procedimentos), em português do Brasil, inglês e espanhol da América Latina. '
+     'Autor: Fernando “Teco” Sodré, About Digital Inovação em Negócios. Versão 1.4, dezembro de 2026. '
      'Licenças: toda a parte Procedimentos (página, POPs e modelos, inclusive os arquivos Markdown e PDF) é licenciada sob CC BY-NC 4.0; o Framework, o Playbook e a Escala de maturidade têm todos os direitos reservados. Detalhes na seção Licenças, abaixo.', '',
      'As páginas são interativas e parte do conteúdo é montada no navegador. Para leitura por modelos de linguagem, '
      'prefira as versões integrais em texto (llms-full.txt), que trazem o conteúdo de todas as abas.', '',
@@ -39,7 +38,9 @@ POPS_DL = [('01', 'Ambientes', 'Ambientes'), ('02', 'Codificacao-e-revisao', 'Co
 L += ['## Procedimentos para download (CC BY-NC 4.0)', '',
       'Os seis POPs em Markdown, no formato de documento controlado (controle do documento, procedimento, exigências por nível, registros, matriz de rastreabilidade, histórico de revisões e aprovação). Há também versão em PDF com o mesmo nome e o pacote completo.', '']
 L += [f'- [VDSE-POP-{n} · {nome}]({BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.md): Markdown; PDF em {BASE}/procedimentos/downloads/VDSE-POP-{n}-{t}-v1.4.pdf' for n, t, nome in POPS_DL]
-L += [f'- [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos]({BASE}/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)', '']
+L += [f'- [Pacote completo (.zip), com os POPs em Markdown e PDF e os oito modelos]({BASE}/procedimentos/downloads/VDSE-Procedimentos-v1.4-pt-BR.zip)',
+      f'- [Procedures in English: the six SOPs in Markdown and PDF and the eight templates (.zip)]({BASE}/procedimentos/downloads/en/VDSE-Procedures-v1.4-en.zip)',
+      f'- [Procedimientos en español: los seis POP en Markdown y PDF y las ocho plantillas (.zip)]({BASE}/procedimentos/downloads/es/VDSE-Procedimientos-v1.4-es.zip)', '']
 L += ['## Faça e Evite: casos reais verificados (CC BY-NC 4.0)', '',
       'Casos públicos com fonte conferida (incidentes, correções publicadas e boas práticas), ligados aos passos dos POPs e às dimensões da escala. O VDSE não tem parceria comercial com fornecedores.', '',
       f'- [Seção Faça e Evite]({BASE}/procedimentos.html#faca-evite): síntese por POP, cards e fontes',

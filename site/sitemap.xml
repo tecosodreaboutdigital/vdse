@@ -30,6 +30,8 @@
     <loc>https://vdse.aboutdigital.com.br/procedimentos.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vdse.aboutdigital.com.br/en/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://vdse.aboutdigital.com.br/es/procedimentos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
   </url>
   <url>
@@ -57,6 +59,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/maturidade.html"/>
   </url>
   <url>
+    <loc>https://vdse.aboutdigital.com.br/en/procedimentos.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vdse.aboutdigital.com.br/en/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://vdse.aboutdigital.com.br/es/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
+  </url>
+  <url>
     <loc>https://vdse.aboutdigital.com.br/es/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vdse.aboutdigital.com.br/"/>
@@ -79,5 +89,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://vdse.aboutdigital.com.br/en/maturidade.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://vdse.aboutdigital.com.br/es/maturidade.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/maturidade.html"/>
+  </url>
+  <url>
+    <loc>https://vdse.aboutdigital.com.br/es/procedimentos.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vdse.aboutdigital.com.br/en/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://vdse.aboutdigital.com.br/es/procedimentos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vdse.aboutdigital.com.br/procedimentos.html"/>
   </url>
 </urlset>

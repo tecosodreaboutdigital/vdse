@@ -1,0 +1,158 @@
+{
+ "en": {
+  "POP-01": [
+   "Environments",
+   [
+    "Take inventory",
+    "Separate and restrict",
+    "Configure through variables",
+    "Provision through code",
+    "Prepare test data",
+    "Verify parity",
+    "Test recovery",
+    "Review and correct"
+   ]
+  ],
+  "POP-02": [
+   "Coding and review",
+   [
+    "Open a short-lived branch",
+    "Implement",
+    "Verify before the request",
+    "Open the pull request",
+    "Review",
+    "Resolve and approve",
+    "Integrate"
+   ]
+  ],
+  "POP-03": [
+   "Change management",
+   [
+    "Record",
+    "Classify",
+    "Assess impact and risk",
+    "Plan the rollback",
+    "Approve",
+    "Execute through the pipeline",
+    "Verify the result",
+    "Close and learn"
+   ]
+  ],
+  "POP-04": [
+   "CI/CD pipeline",
+   [
+    "Define the pipeline as code",
+    "Commit",
+    "Build",
+    "Integration",
+    "Staging",
+    "Approval",
+    "Production",
+    "Retain the evidence"
+   ]
+  ],
+  "POP-05": [
+   "Release and rollback",
+   [
+    "Define version and content",
+    "Confirm the release",
+    "Prepare the rollback",
+    "Deploy without exposing",
+    "Expand",
+    "Roll back if needed",
+    "Communicate",
+    "Clean up"
+   ]
+  ],
+  "POP-06": [
+   "Upstream and downstream flow",
+   [
+    "Map the flow",
+    "Limit work in progress",
+    "Pull the work",
+    "Record dates",
+    "Measure",
+    "Analyze the constraint",
+    "Adjust limits"
+   ]
+  ]
+ },
+ "es": {
+  "POP-01": [
+   "Ambientes",
+   [
+    "Inventariar",
+    "Separar y restringir",
+    "Configurar por variables",
+    "Aprovisionar por código",
+    "Preparar datos de prueba",
+    "Verificar la paridad",
+    "Probar la recuperación",
+    "Revisar y corregir"
+   ]
+  ],
+  "POP-02": [
+   "Codificación y revisión",
+   [
+    "Abrir una rama corta",
+    "Implementar",
+    "Verificar antes de la solicitud",
+    "Abrir el pull request",
+    "Revisar",
+    "Resolver y aprobar",
+    "Integrar"
+   ]
+  ],
+  "POP-03": [
+   "Gestión de cambios",
+   [
+    "Registrar",
+    "Clasificar",
+    "Evaluar impacto y riesgo",
+    "Planificar la reversión",
+    "Aprobar",
+    "Ejecutar mediante el pipeline",
+    "Verificar el resultado",
+    "Cerrar y aprender"
+   ]
+  ],
+  "POP-04": [
+   "Pipeline de CI/CD",
+   [
+    "Definir el pipeline como código",
+    "Commit",
+    "Build",
+    "Integración",
+    "Staging",
+    "Aprobación",
+    "Producción",
+    "Guardar las evidencias"
+   ]
+  ],
+  "POP-05": [
+   "Release y reversión",
+   [
+    "Definir la versión y el contenido",
+    "Confirmar la liberación",
+    "Preparar la reversión",
+    "Desplegar sin exponer",
+    "Ampliar",
+    "Revertir si es necesario",
+    "Comunicar",
+    "Limpiar"
+   ]
+  ],
+  "POP-06": [
+   "Flujo upstream y downstream",
+   [
+    "Mapear el flujo",
+    "Limitar el trabajo en curso",
+    "Tirar del trabajo",
+    "Registrar fechas",
+    "Medir",
+    "Analizar la restricción",
+    "Ajustar los límites"
+   ]
+  ]
+ }
+}

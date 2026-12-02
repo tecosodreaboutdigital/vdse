@@ -9,7 +9,7 @@ import sys, os, re
 
 root = sys.argv[1]
 PAGES = ['index.html', 'playbook.html', 'maturidade.html']
-SO_PT = ['procedimentos.html']  # partes que ainda existem só em português
+SO_PT = ['procedimentos.html']  # Procedimentos: nos três idiomas desde dezembro de 2026
 CONJ = {'': 'e', 'en/': 'and', 'es/': 'y'}
 MARCA = 'data-refm'
 
@@ -48,7 +48,7 @@ LIVRO = ('<svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><pa
          '<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 for d, conj in CONJ.items():
-    for p in PAGES + (SO_PT if d == '' else []):
+    for p in PAGES + SO_PT:
         path = os.path.join(root, d, p)
         if not os.path.exists(path):
             continue
@@ -66,8 +66,12 @@ for d, conj in CONJ.items():
         rot = {}
         for chave in ('glossario', 'fontes'):
             mm = re.search(r',\s*\[([\'"])%s\1,\s*([\'"])(.*?)\2\]' % chave, linha)
-            rot[chave] = mm.group(3)
-            linha = linha.replace(mm.group(0), '', 1)
+            if mm:
+                rot[chave] = mm.group(3)
+                linha = linha.replace(mm.group(0), '', 1)
+            else:  # página montada de uma base que já tinha o submenu (versões traduzidas dos Procedimentos)
+                rot[chave] = {'': {'glossario': 'Glossário', 'fontes': 'Fontes'}, 'en/': {'glossario': 'Glossary', 'fontes': 'Sources'},
+                              'es/': {'glossario': 'Glosario', 'fontes': 'Fuentes'}}[d][chave]
         s = s.replace(m.group(0), linha, 1)
         rotulo = f"{rot['glossario']} {conj} {rot['fontes'].lower()}"
         # estado ativo (a rolagem marca glossario ou fontes) para o botão e os dois links

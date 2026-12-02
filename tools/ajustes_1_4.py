@@ -17,17 +17,13 @@ GERAIS = [
      'O glossário é comum às quatro partes do VDSE: framework, playbook, escala de maturidade e procedimentos.'),
 ]
 DO_PROC = [
-    # itens com ◇ passam a recomendados (decisão do Teco, opção b)
-    ('<span title="Complemento operacional, proposto para a próxima revisão da escala" style="color: #A9541F">◇</span>',
-     '<span title="Recomendado: ainda não consta da escala de maturidade e será proposto na próxima revisão" '
-     'style="color: #A9541F; white-space: nowrap; font-size: 12.5px; font-weight: 600">◇ recomendado</span>'),
+    # os 18 itens com ◇ entraram na escala na revisão de dezembro de 2026 (tools/escala_dez26.py):
+    # numa exportação antiga do Claude Design, a marcação some e a legenda passa ao texto final
+    ('<span title="Complemento operacional, proposto para a próxima revisão da escala" style="color: #A9541F">◇</span>', ''),
     ('Os itens marcados com ◇ detalham, em nível operacional, o que a escala de maturidade exige e serão propostos '
      'para a próxima revisão da escala. Os demais itens repetem a escala.',
-     'Os itens marcados com “◇ recomendado” detalham, em nível operacional, o que a escala de maturidade pede, mas '
-     'ainda não constam dela: são recomendações, que serão propostas na próxima revisão da escala. Os demais itens '
-     'repetem a escala e são exigidos no nível indicado. Na matriz de cada POP, o nível dos passos ligados a esses '
-     'itens também é recomendado.'),
-    ('<th style="padding: 12px 16px">EXIGIDO A PARTIR DO</th>', '<th style="padding: 12px 16px">A PARTIR DO NÍVEL</th>'),
+     'Desde a revisão de dezembro de 2026, a escala de maturidade incorpora os detalhamentos operacionais dos POPs. '
+     'Todos os itens dos POPs repetem a escala e são exigidos no nível indicado, inclusive na matriz de cada POP.'),
     # sem a construção "X, e não Y"
     ('e por isso a leitura parte do processo, e não do nível.', 'e por isso a leitura começa pelo processo.'),
     ('Mudanças no próprio sistema de gestão, e não no produto, seguem',

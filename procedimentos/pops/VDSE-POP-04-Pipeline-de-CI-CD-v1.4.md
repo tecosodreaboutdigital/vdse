@@ -118,7 +118,7 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 - [ ] Análise estática de código no pipeline
 - [ ] Testes de aceite, integração e contrato automatizados
 - [ ] DAST automatizado em homologação
-- [ ] Pipeline definido como código e logs retidos *(recomendado)*
+- [ ] Pipeline definido como código e logs retidos
 
 ### Nível 4 · Medido
 
@@ -131,9 +131,7 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 
 - [ ] Cadeia de suprimentos com SLSA
 - [ ] Entrega contínua até produção, com aprovação baseada em evidência
-- [ ] Proveniência assinada por plataforma de build hospedada, nível Build L2 ou superior da SLSA *(recomendado)*
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
+- [ ] Proveniência assinada por plataforma de build hospedada, nível Build L2 ou superior da SLSA
 
 ## 9. Registros e evidências
 
@@ -202,6 +200,10 @@ Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.abou
 - **Faça · Amazon: implantações seguras sem intervenção manual** (C39, passos 1, 2, 3, 4, 5, 6, 7). Fonte: AWS Builder Center, implantações seguras https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments
 - **Faça · Google: verificação de proveniência na implantação (Binary Authorization for Borg)** (C43, passos 7, 8). Fonte: Google Cloud, Binary Authorization for Borg https://docs.cloud.google.com/docs/security/binary-authorization-for-borg
 - **Faça · npm e GitHub, 2023: proveniência assinada de pacotes** (C44, passo 8). Fonte: GitHub, proveniência de pacotes npm https://github.blog/security/supply-chain-security/introducing-npm-package-provenance/
+- **Faça · DORA, 2016 e 2017: desenvolvimento baseado em trunk e branches de vida curta** (C52, passos 2, 4). Lição: Mantenha poucos branches ativos e integre ao trunk pelo menos uma vez por dia. Fonte: DORA, Capabilities: Trunk-based development https://dora.dev/capabilities/trunk-based-development/
+- **Evite · Rite Aid, 2021: agendamento de vacina inacessível a leitor de tela e teclado** (C57, passos 4, 5). Lição: Coloque a verificação de acessibilidade no pipeline e bloqueie a publicação de fluxo crítico com barreira conhecida. Fonte: DOJ, acordo com a Rite Aid sob o ADA (PDF) https://archive.ada.gov/rite_aid_sa.pdf
+- **Faça · Governo Digital, 2016: acessibilidade exigida e verificada na contratação de desenvolvimento web** (C61, passos 4, 5, 8). Lição: Torne a acessibilidade critério de aceite, com verificação automática no recebimento e amostra humana para o que a ferramenta não alcança. Fonte: Governo Digital, Boas Práticas para Acessibilidade Digital na Contratação de Desenvolvimento WEB (v1.0, 2016) https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/Cartilhaversao1.0.pdf
+- **Faça · Vercel: implantação de prévia e Instant Rollback** (C62, passo 5). Lição: Antes de implantar (POP-05, passo 4), confira a versão numa prévia ou numa implantação de produção ainda não promovida e deixe identificada a implantação anterior para a qual o Instant Rollback vai voltar no passo 6. Fonte: Vercel, documentação: Performing an Instant Rollback on a Deployment https://vercel.com/docs/instant-rollback
 
 ## 14. Aviso sobre certificação
 

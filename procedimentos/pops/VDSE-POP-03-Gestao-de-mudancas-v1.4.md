@@ -107,27 +107,25 @@ Cumpra as exigências até o nível declarado da equipe neste processo. As dos n
 ### Nível 2 · Gerenciado
 
 - [ ] Toda mudança em produção passa por controle de versão com revisão
-- [ ] Registro de cada mudança com aprovação de pessoa diferente do autor *(recomendado)*
+- [ ] Registro de cada mudança com aprovação de pessoa diferente do autor
 
 ### Nível 3 · Definido
 
 - [ ] Rollback documentado
 - [ ] Changelog
-- [ ] Classes de mudança (padrão, normal, emergencial) e critérios de risco publicados *(recomendado)*
-- [ ] Avaliação de impacto registrada nas mudanças normais *(recomendado)*
+- [ ] Classes de mudança (padrão, normal, emergencial) e critérios de risco publicados
+- [ ] Avaliação de impacto registrada nas mudanças normais
 
 ### Nível 4 · Medido
 
 - [ ] Deploy sem janela de manutenção
 - [ ] Métricas DORA acompanhadas, em especial taxa de falha de mudanças e tempo de recuperação
-- [ ] Mudanças padrão aprovadas pelo pipeline quando as verificações passam *(recomendado)*
+- [ ] Mudanças padrão aprovadas pelo pipeline quando as verificações passam
 
 ### Nível 5 · Otimizado
 
 - [ ] Aprovação baseada em evidência
 - [ ] Releases progressivas automatizadas, com reversão automática
-
-Itens marcados como recomendado detalham, em nível operacional, o que a escala de maturidade do VDSE pede, mas ainda não constam dela: são recomendações, propostas para a próxima revisão da escala. Os demais itens repetem a escala e são exigidos no nível indicado.
 
 ## 9. Registros e evidências
 
@@ -187,6 +185,11 @@ Casos públicos com fonte conferida, da seção Faça e Evite (https://vdse.abou
 - **Evite → Faça · Atlassian, 2022: script de exclusão com identificadores errados** (C13, passos 3, 4). Lição: A revisão cobre a intenção e os dados de entrada. Operações destrutivas devem ter exclusão reversível e ensaio de recuperação. Fonte: Atlassian, PIR https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage
 - **Evite → Faça · Replit, 2025: agente apaga banco de produção durante congelamento** (C27, passo 5). Lição: Congelamento declarado em texto não substitui bloqueio técnico. Ambientes separados e agente sem credencial de produção. Fonte: heise, Replit https://www.heise.de/en/news/Artificial-intelligence-Vibe-coding-service-Replit-deletes-production-database-10499597.html
 - **Faça · Google SRE: cultura de post-mortem sem culpa** (C42, passo 8). Fonte: Google SRE, cultura de post-mortem https://sre.google/sre-book/postmortem-culture/
+- **Evite → Faça · Amber Electric, 2021: defeito em rotina de dados multiplica a conta do DynamoDB** (C50, passos 3, 7, 8). Lição: Acompanhe o custo de cada serviço lado a lado com as métricas de uso e confira ambos depois de cada mudança. Fonte: Amber, It all started with a very large AWS bill https://www.amber.com.au/blog/amber-engineering-blog-it-all-started-with-a-very-large-aws-bill
+- **Evite · Ministério da Saúde, 2022: vulnerabilidade em sistema de cadastro e aviso tardio aos titulares** (C54, passo 8). Lição: Teste o controle de acesso de todo sistema com dados pessoais antes de publicar e mantenha um rito de resposta que comunique os titulares no prazo e com o conteúdo exigidos. Fonte: ANPD, Circuito Deliberativo 37/2025: Voto nº 47/2025/DIR-IM/CD (versão pública) https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2025/cd-37-2025-votos.pdf
+- **Faça · ANPD, 2024: regulamento de comunicação e registro de incidentes de segurança** (C56, passos 1, 8). Lição: Mantenha um registro de incidentes com os campos mínimos do regulamento e um rito de comunicação que caiba em três dias úteis. Fonte: Ministério da Justiça, Biblioteca Digital: Resolução CD/ANPD nº 15/2024 (texto integral) https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+- **Faça · Terraform: plano antes do apply e travamento do estado** (C64, passos 3, 6). Lição: Ao provisionar por código (POP-01, passo 4), gere e salve o plano, anexe-o à avaliação de impacto (POP-03, passo 3) e aplique esse mesmo arquivo pelo pipeline, num backend com travamento de estado ativo. Fonte: HashiCorp, documentação do Terraform: Command: plan https://developer.hashicorp.com/terraform/cli/commands/plan
+- **Faça · Azure DevOps: políticas de branch no pull request** (C65, passo 1). Lição: Configure na branch principal revisores mínimos sem autoaprovação, reinício dos votos a cada push, build de validação obrigatório e item de trabalho vinculado, para que a revisão (POP-02, passos 5 e 6) e o registro da mudança (POP-03, passo 1) sejam exigidos antes de integrar. Fonte: Microsoft Learn, documentação do Azure DevOps: Set and manage branch policies https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies
 
 ## 14. Aviso sobre certificação
 

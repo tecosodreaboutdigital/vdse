@@ -1,0 +1,1124 @@
+[
+ {
+  "lacuna": "L1",
+  "rotulo": "faca",
+  "titulo": "BBC Worldwide, 2012: limites de WIP a partir da restrição e lead time medido",
+  "ano": 2012,
+  "confianca": "A",
+  "resumo_intro": "Estudo de caso revisado por pares acompanhou uma equipe de software de nove pessoas da BBC Worldwide entre 2008 e 2009, depois da adoção de práticas lean com quadros kanban.",
+  "resumo_itens": [
+   "Ao desenhar todas as etapas do ciclo nos quadros, a equipe encontrou mais trabalho em andamento e mais gargalos do que imaginava.",
+   "Os limites de WIP de cada etapa partiram da capacidade das etapas com menos pessoas (testes e análise de negócio) e foram revistos conforme a restrição mudava.",
+   "O trabalho passou a ser puxado só quando havia capacidade, com início e fim do lead time definidos e acompanhados em gráfico de controle estatístico.",
+   "Em 12 meses, o lead time médio caiu 37% (de 22,8 para 14,4 dias úteis), a variação caiu 47% e os defeitos relatados por clientes caíram 24%.",
+   "Os autores registram como limitação o possível atrito com padrões corporativos existentes."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Derive o limite de WIP da etapa que é restrição e meça o lead time com início e fim definidos.",
+  "pops": [
+   {
+    "pop": "POP-06",
+    "passos": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08",
+   "10"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://pureadmin.qub.ac.uk/ws/files/724967/Lean%20Software%20Management%20BBC%20Worldwide%20Case%20Study%20Feb%202011.pdf",
+    "rotulo": "Middleton e Joyce, IEEE Transactions on Engineering Management, 2012 (versão revisada por pares no repositório da Queen's University Belfast)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched QUB repository PDF, extracted text with pdftotext. Confirmed: IEEE TEM 59(1) 2012, DOI 10.1109/TEM.2010.2081675 (DOI link itself not fetched), nine-person team, April 2008 start, value stream on kanban boards revealed more WIP/bottlenecks, WIP limits derived from QA/BA constraints and revised, pull, lead time clock definition, SPC chart, 37% (22.8->14.4 days), 47% variance (70.7->37.3), 24% defects, drawback re corporate standards.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L1",
+  "rotulo": "faca",
+  "titulo": "Siemens Health Services, 2014: fluxo contínuo com limite de WIP no lugar de velocidade",
+  "ano": 2014,
+  "confianca": "A",
+  "resumo_intro": "Em artigo assinado pelo responsável pela adoção de kanban na Siemens Health Services, a empresa relata a troca de sprints e pontos de história por fluxo contínuo em mais de 40 equipes de três continentes.",
+  "resumo_itens": [
+   "Antes da mudança, o fim de cada sprint concentrava pressão e horas extras, e muitas funcionalidades começavam cedo e só terminavam no fim da release.",
+   "O diagnóstico da própria equipe apontou o volume de trabalho em andamento como causa da baixa previsibilidade: mediana de 21 dias e percentil 85 de 71 dias.",
+   "As equipes passaram a puxar histórias por prioridade dentro de limites de WIP, que se tornaram obrigatórios a partir do terceiro mês.",
+   "Pontos e velocidade deram lugar a tempo de ciclo e vazão, com diagrama de fluxo cumulativo, gráfico de dispersão e previsão por simulação de Monte Carlo.",
+   "No piloto relatado, o percentil 85 do tempo de ciclo caiu de 71 para 43 dias e a vazão subiu 33% em 149 dias, segundo dados da própria empresa."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Limite o trabalho em andamento e acompanhe percentis do tempo de ciclo para tornar a entrega previsível.",
+  "pops": [
+   {
+    "pop": "POP-06",
+    "passos": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08",
+   "10"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://www.infoq.com/articles/kanban-siemens-health-services",
+    "rotulo": "Siemens Health Services (Bennet Vallet), InfoQ, Kanban at Scale"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched InfoQ article (Feb 28, 2014, by Bennet Vallet, Siemens). Confirmed: sprint-end rush/overtime, WIP named as cause, 21d median / 71d 85th pct, WIP limits mandatory from third month, pull by priority, cycle time + throughput, CFD, scatterplots, Monte Carlo, 40+ teams 3 continents, 85th pct 71->43 days, throughput +33% over 149 days. Graded A as self-report authored by the organization's own director (published on InfoQ).",
+  "ressalva": "Resultados informados pela própria empresa, de um programa piloto.",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L1",
+  "rotulo": "faca",
+  "titulo": "DORA: limites de trabalho em andamento e variabilidade do lead time",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "A página de capacidades do programa de pesquisa DORA associa limites de WIP a melhor desempenho de entrega, com efeito mais forte quando combinados a quadros visuais e retorno do monitoramento.",
+  "resumo_itens": [
+   "Recomenda tornar o trabalho visível, definir limite por coluna conforme a capacidade e puxar o item de maior prioridade só quando uma vaga abre.",
+   "Quando o trabalho trava, orienta melhorar o processo que causa o atraso em vez de aumentar o limite.",
+   "Aponta como armadilhas o trabalho invisível fora da equipe, limites altos demais e limites fáceis de cumprir, que escondem os problemas.",
+   "Como medida, indica o lead time da ideia ao cliente e a variabilidade dele, com baixa variabilidade como meta."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Use o limite de WIP para expor obstáculos e acompanhe a média e a variabilidade do lead time.",
+  "pops": [
+   {
+    "pop": "POP-06",
+    "passos": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08",
+   "10"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://dora.dev/capabilities/wip-limits/",
+    "rotulo": "DORA, Capabilities: Work in process limits"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched dora.dev/capabilities/wip-limits/. Confirmed: DORA research finds WIP limits improve delivery performance, stronger with visual displays and monitoring feedback; board, per-column limits, pull; do not raise limits when blocked; pitfalls (invisible work, limits too high, easy limits); measure lead time and variability. No date on page.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L4",
+  "rotulo": "faca",
+  "titulo": "Google Stadia, 2022: encerramento por falta de adesão, com reembolso e reaproveitamento",
+  "ano": 2022,
+  "confianca": "A",
+  "resumo_intro": "O vice-presidente e gerente-geral do Stadia anunciou no blog oficial do Google o encerramento do serviço de jogos por streaming.",
+  "resumo_itens": [
+   "O motivo declarado foi a adesão de usuários abaixo do esperado.",
+   "Os jogadores mantiveram acesso às bibliotecas até 18 de janeiro de 2023.",
+   "O Google anunciou reembolso do hardware comprado na Google Store e das compras de jogos e complementos na loja do Stadia.",
+   "A plataforma de streaming seria reaproveitada no YouTube, no Google Play e em realidade aumentada, além de oferecida a parceiros."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Defina antes do lançamento a métrica de adesão que sustenta o produto e planeje como encerrar, reembolsar e reaproveitar se ela não vier.",
+  "pops": [],
+  "dimensoes": [
+   "01",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/",
+    "rotulo": "Google, A message about Stadia and our long term streaming strategy"
+   }
+  ],
+  "local": "framework-maturidade",
+  "pendencia": "",
+  "verificacao": "Fetched blog.google post (Phil Harrison, Sep 29, 2022). Confirmed: reason 'hasn't gained the traction with users that we expected', access until Jan 18 2023, refunds of Google Store hardware and Stadia store purchases, tech reused for YouTube, Google Play, AR and offered to partners.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L4",
+  "rotulo": "evite-faca",
+  "titulo": "Google+, 2018: uso baixo medido e falha de API achada em auditoria levam ao encerramento",
+  "ano": 2018,
+  "confianca": "A",
+  "resumo_intro": "Ao divulgar os primeiros resultados do Project Strobe, revisão do acesso de terceiros a dados de contas Google, a empresa anunciou o encerramento da versão do Google+ para consumidores.",
+  "resumo_itens": [
+   "O Google informou uso e engajamento baixos: 90% das sessões de usuários duravam menos de cinco segundos.",
+   "A revisão encontrou uma falha em uma API do Google+ que permitia a aplicativos ler campos de perfil compartilhados com o usuário e não marcados como públicos.",
+   "A empresa estimou até 500 mil contas potencialmente afetadas e até 438 aplicativos com uso da API, sem evidência de abuso.",
+   "Como os registros eram guardados por apenas duas semanas, não foi possível confirmar quais usuários foram afetados."
+  ],
+  "correcao_titulo": "O que foi corrigido",
+  "correcao_intro": "",
+  "correcao_itens": [
+   "A falha da API foi corrigida em março de 2018.",
+   "A versão para consumidores entrou em encerramento planejado de dez meses, com orientação para baixar e migrar os dados.",
+   "O produto passou a ter foco em clientes corporativos."
+  ],
+  "licao": "Use métricas de uso para decidir a continuidade de um produto e inclua nessa conta o custo de manter APIs e controles seguros.",
+  "pops": [],
+  "dimensoes": [
+   "01",
+   "06",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/",
+    "rotulo": "Google, Project Strobe"
+   }
+  ],
+  "local": "framework-maturidade",
+  "pendencia": "",
+  "verificacao": "Fetched blog.google Project Strobe post (Ben Smith, Oct 8, 2018). Confirmed: low usage, 90% sessions < 5 s, shutdown of consumer version over 10 months, enterprise focus, data download/migration, People API bug, patched March 2018, up to 500k accounts and 438 apps, no evidence of misuse, logs kept two weeks. The later acceleration of the shutdown was not fetched, so it is not mentioned.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L5",
+  "rotulo": "evite-faca",
+  "titulo": "Amber Electric, 2021: defeito em rotina de dados multiplica a conta do DynamoDB",
+  "ano": 2021,
+  "confianca": "A",
+  "resumo_intro": "O blog de engenharia da Amber, empresa australiana de energia, relata a investigação de um aumento de custo no DynamoDB depois de uma mudança de código em dezembro de 2020.",
+  "resumo_itens": [
+   "O gasto mensal com DynamoDB passou de cerca de US$ 1 mil em novembro de 2020 para cerca de US$ 5 mil em dezembro e US$ 13 mil em janeiro de 2021.",
+   "Uma mudança no cálculo do cursor de datas falhava para clientes com mais de um medidor, e a rotina buscava e regravava os mesmos dados a cada meia hora.",
+   "Uma funcionalidade lançada na mesma época foi a primeira suspeita e se mostrou pista falsa.",
+   "A causa apareceu ao sobrepor a capacidade de escrita consumida da tabela, no CloudWatch, ao padrão da conta."
+  ],
+  "correcao_titulo": "O que foi corrigido",
+  "correcao_intro": "",
+  "correcao_itens": [
+   "O cálculo passou a dividir os dias válidos pelo número de medidores antes de comparar com os dias esperados.",
+   "Antes disso, a equipe moveu o envio de notificações para filas e passou a gravar registros só quando a notificação era enviada, o que reduziu escritas sem tratar a causa.",
+   "Dias depois da correção, o custo e a capacidade de escrita voltaram a níveis normais."
+  ],
+  "licao": "Acompanhe o custo de cada serviço lado a lado com as métricas de uso e confira ambos depois de cada mudança.",
+  "pops": [
+   {
+    "pop": "POP-03",
+    "passos": [
+     3,
+     7,
+     8
+    ]
+   }
+  ],
+  "dimensoes": [
+   "09",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Amazon DynamoDB",
+   "Amazon CloudWatch"
+  ],
+  "fontes": [
+   {
+    "url": "https://www.amber.com.au/blog/amber-engineering-blog-it-all-started-with-a-very-large-aws-bill",
+    "rotulo": "Amber, It all started with a very large AWS bill"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched amber.com.au engineering post (Apr 29, 2021). Confirmed: DynamoDB cost ~1k (Nov 2020), ~5k (Dec), 13k (Jan 2021); Dec 2020 cursor change broke for multiple meter channels, re-fetch/rewrite every half hour; red herring feature; CloudWatch WriteCapacityUnits overlay matched bill; fix divides valid days by number of meters; earlier queue/notification changes; costs 'looked a lot more normal'. Replaces Milkie Way 72k case (blog.tomilkieway.com DNS dead, archive not fetchable).",
+  "ressalva": "O artigo não informa os alertas de custo adicionados nem o valor da conta depois da correção.",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L5",
+  "rotulo": "faca",
+  "titulo": "37signals, 2023: saída da nuvem decidida pelo custo medido",
+  "ano": 2023,
+  "confianca": "A",
+  "resumo_intro": "O cofundador da 37signals relatou a conclusão da migração de sete aplicações da nuvem pública para servidores próprios, depois de cerca de seis meses de trabalho.",
+  "resumo_itens": [
+   "O orçamento de nuvem do ano anterior somava US$ 3,2 milhões.",
+   "A empresa comprou cerca de US$ 500 mil em servidores, amortizados em cinco anos.",
+   "A projeção declarada é economizar pelo menos US$ 1,5 milhão por ano.",
+   "A migração foi feita sem aumentar a equipe de operações, e as aplicações antigas ficaram mais rápidas no hardware novo, segundo a empresa."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Compare periodicamente o custo real da nuvem com alternativas e registre a decisão de arquitetura com os números que a sustentam.",
+  "pops": [],
+  "dimensoes": [
+   "02",
+   "12"
+  ],
+  "outros_lugares": [
+   "Playbook, modelo de ADR"
+  ],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://world.hey.com/dhh/we-have-left-the-cloud-251760fb",
+    "rotulo": "37signals (David Heinemeier Hansson), We have left the cloud"
+   }
+  ],
+  "local": "framework-maturidade",
+  "pendencia": "",
+  "verificacao": "Fetched world.hey.com post (DHH, Jun 23, 2023). Confirmed: seven apps (six heritage + HEY), cloud budget $3.2m prior year, ~$500k Dell servers amortized over five years, 'at least $1.5 million per year' savings, six months, ops team size unchanged, faster heritage apps. Post does not mention S3; not claimed.",
+  "ressalva": "A economia é projeção da própria empresa no momento da publicação.",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L7",
+  "rotulo": "faca",
+  "titulo": "DORA, 2016 e 2017: desenvolvimento baseado em trunk e branches de vida curta",
+  "ano": 2017,
+  "confianca": "A",
+  "resumo_intro": "A página de capacidades do DORA, com base nos dados dos relatórios State of DevOps de 2016 e 2017, associa o desenvolvimento baseado em trunk a melhor desempenho de entrega.",
+  "resumo_itens": [
+   "As equipes de melhor desempenho mantinham três ou menos branches ativos no repositório da aplicação.",
+   "Branches de funcionalidade costumam durar dias ou semanas; no modelo baseado em trunk, duram poucas horas.",
+   "As equipes de melhor resultado evitavam congelamentos de código e fases separadas de integração, comuns com branches longos e grandes merges.",
+   "A prática recomendada é integrar ao trunk pelo menos uma vez por dia.",
+   "A página trata o achado como associação nos dados da pesquisa, sem prova de causalidade."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Mantenha poucos branches ativos e integre ao trunk pelo menos uma vez por dia.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     1,
+     7
+    ]
+   },
+   {
+    "pop": "POP-04",
+    "passos": [
+     2,
+     4
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://dora.dev/capabilities/trunk-based-development/",
+    "rotulo": "DORA, Capabilities: Trunk-based development"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched dora.dev/capabilities/trunk-based-development/. Confirmed: based on 2016 and 2017 State of DevOps data; 'three or fewer active branches'; feature branches days/weeks vs hours; no code freezes or integration phases; merge to trunk at least once a day; association, not proof of causation.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L7",
+  "rotulo": "faca",
+  "titulo": "Vincent Driessen, 2020: o autor do git-flow recomenda fluxo mais simples para entrega contínua",
+  "ano": 2020,
+  "confianca": "A",
+  "resumo_intro": "Em nota de reflexão de março de 2020, acrescentada ao artigo original de 2010, o autor do modelo git-flow comenta o uso do modelo dez anos depois.",
+  "resumo_itens": [
+   "O autor observa que o git-flow passou a ser tratado por muitas equipes como padrão ou dogma.",
+   "Registra que o artigo original não foi escrito pensando em aplicações web entregues continuamente.",
+   "Para esse tipo de software, recomenda um fluxo bem mais simples, como o GitHub flow.",
+   "Considera que o git-flow ainda pode servir a software com versões explícitas ou com várias versões mantidas em paralelo."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Escolha o modelo de branches pelo tipo de entrega do produto e registre essa decisão.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     1,
+     7
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "git-flow",
+   "GitHub flow"
+  ],
+  "fontes": [
+   {
+    "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+    "rotulo": "Vincent Driessen, A successful Git branching model (nota de reflexão de 2020)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Fetched nvie.com post. Confirmed note dated March 5, 2020: model from 2010, treated as standard/dogma, continuously delivered web apps not the original target, recommends simpler workflow like GitHub flow, git-flow still fits explicitly versioned software / multiple versions in the wild, 'panaceas don't exist'.",
+  "ressalva": "",
+  "lote": "A"
+ },
+ {
+  "lacuna": "L2",
+  "rotulo": "evite",
+  "titulo": "Ministério da Saúde, 2022: vulnerabilidade em sistema de cadastro e aviso tardio aos titulares",
+  "ano": 2022,
+  "confianca": "A",
+  "resumo_intro": "O Ministério da Saúde comunicou à ANPD uma vulnerabilidade no Sistema de Cadastro e Permissão de Acesso (SCPA), relatada por denúncia à Ouvidoria. Segundo a comunicação do próprio órgão, a falha permitia consultar informações de qualquer CPF existente no cadastro da Receita Federal.",
+  "resumo_itens": [
+   "O incidente ocorreu em 3/5/2022, e a comunicação à ANPD chegou em 16/5/2022, de forma parcial e preliminar.",
+   "A ANPD determinou a comunicação aos titulares em julho de 2022; o aviso geral no site do ministério foi publicado em 16/9/2022 e não atendeu a todos os requisitos do art. 48 da LGPD.",
+   "A instrução do processo concluiu que faltavam controles suficientes para garantir a confidencialidade dos dados, o que contribuiu para o incidente (art. 49 da LGPD).",
+   "Em agosto de 2024, a ANPD aplicou duas advertências, cumuladas com medidas corretivas propostas pelo próprio ministério (Despacho Decisório nº 19/2024/FIS/CGF)."
+  ],
+  "correcao_titulo": "O que a ANPD decidiu",
+  "correcao_intro": "Em dezembro de 2025, o Conselho Diretor da ANPD negou o recurso e manteve as advertências e as medidas corretivas.",
+  "correcao_itens": [
+   "Manteve o prazo final de 31/12/2025 para as medidas pendentes, fixado a partir de cronograma apresentado pelo ministério.",
+   "Manteve obrigatórias a análise de comportamento de usuário na aplicação, para identificar ações maliciosas, e uma solução de gestão e proteção de API.",
+   "Devolveu o processo à fiscalização para monitorar o cumprimento das medidas."
+  ],
+  "licao": "Teste o controle de acesso de todo sistema com dados pessoais antes de publicar e mantenha um rito de resposta que comunique os titulares no prazo e com o conteúdo exigidos.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     3,
+     5
+    ]
+   },
+   {
+    "pop": "POP-03",
+    "passos": [
+     8
+    ]
+   }
+  ],
+  "dimensoes": [
+   "05",
+   "06"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2025/cd-37-2025-votos.pdf",
+    "rotulo": "ANPD, Circuito Deliberativo 37/2025: Voto nº 47/2025/DIR-IM/CD (versão pública)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "PDF baixado (via /@@download/file) e texto extraído: itens 3.1 a 3.29 (datas, arts. 48 e 49, DD 19/2024, prazo 31/12/2025), 4.2 (SCPA, citação sobre qualquer CPF), 4.11 (medidas pendentes: análise de comportamento e gestão/proteção de API), 5.1 e 5.2 (recurso não provido, sanções mantidas); votos assinados entre 18 e 22/12/2025.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L2",
+  "rotulo": "evite",
+  "titulo": "Iamspe, 2022: sistema acessível sem credenciais e sem registros de acesso",
+  "ano": 2022,
+  "confianca": "A",
+  "resumo_intro": "Uma denúncia apontou que um sistema do Instituto de Assistência Médica ao Servidor Público Estadual de São Paulo (Iamspe) permitia acessar informações da base de dados sem credenciais válidas.",
+  "resumo_itens": [
+   "Segundo a nota técnica da ANPD, a falta de mecanismo de autenticação permitiu, até 17/2/2022, o acesso de terceiros não autorizados a toda a base.",
+   "O denunciante comprovou o acesso a dados pessoais e a cópias de documentos, como CNH e comprovantes de residência e de renda.",
+   "Sem registros (logs) de acesso, o instituto não conseguiu demonstrar quais dados foram acessados nem quantas vezes a falha foi explorada; a ANPD tratou a ausência de logs como falha no dever de proteger os dados.",
+   "Em outubro de 2023, a ANPD aplicou duas advertências, por infração aos arts. 48 (comunicação aos titulares) e 49 (segurança dos sistemas) da LGPD."
+  ],
+  "correcao_titulo": "O que a ANPD decidiu",
+  "correcao_intro": "As advertências vieram com medidas corretivas e prazos de comprovação.",
+  "correcao_itens": [
+   "Ajustar o comunicado do incidente no site do instituto, com o texto definido na decisão, e mantê-lo por 90 dias, comprovado por capturas de tela periódicas.",
+   "Informar o andamento dos itens do plano de segurança apresentado nas alegações finais e entregar cronograma de no máximo um ano para os pendentes, com a forma de comprovação."
+  ],
+  "licao": "Exija autenticação em toda rota que expõe dados pessoais e guarde registros de acesso desde a primeira versão, para conseguir medir o alcance de um incidente.",
+  "pops": [
+   {
+    "pop": "POP-01",
+    "passos": [
+     2
+    ]
+   },
+   {
+    "pop": "POP-02",
+    "passos": [
+     3,
+     5
+    ]
+   }
+  ],
+  "dimensoes": [
+   "05",
+   "06",
+   "09"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos/iamspe-00261-0019692022-41.pdf",
+    "rotulo": "ANPD, autos públicos do processo sancionador nº 00261.001969/2022-41 (Iamspe)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "PDF de 224 páginas baixado e extraído: Nota Técnica 79/2022 itens 3.6 e 3.7 (sem autenticação até 17/02/2022, CNH e comprovantes), Relatório de Instrução 2/2023 itens 6.42 e 6.48 (ausência de logs), Despacho Decisório CGF assinado em 05/10/2023 (duas advertências, arts. 48 e 49, comunicado por 90 dias, cronograma de até 1 ano).",
+  "ressalva": "Partes do texto estão tarjadas nos autos públicos.",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L2",
+  "rotulo": "faca",
+  "titulo": "ANPD, 2024: regulamento de comunicação e registro de incidentes de segurança",
+  "ano": 2024,
+  "confianca": "A",
+  "resumo_intro": "A Resolução CD/ANPD nº 15, de 24/4/2024, aprovou o Regulamento de Comunicação de Incidente de Segurança e fixou prazos, conteúdo mínimo e guarda de registros.",
+  "resumo_itens": [
+   "O controlador comunica a ANPD e os titulares em três dias úteis, contados de quando soube que o incidente afetou dados pessoais.",
+   "Quando não for possível avisar cada titular, o aviso vai ao site, aos aplicativos, às redes sociais e aos canais de atendimento, com fácil visualização, por pelo menos três meses.",
+   "Todo incidente, inclusive o não comunicado, fica registrado por no mínimo cinco anos, com data de conhecimento, circunstâncias, dados e titulares afetados, avaliação de risco, medidas tomadas e, se for o caso, os motivos de não comunicar.",
+   "Para os órgãos públicos, o prazo de guarda segue as regras de documentos de guarda permanente da tabela de temporalidade própria ou do Conarq."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Mantenha um registro de incidentes com os campos mínimos do regulamento e um rito de comunicação que caiba em três dias úteis.",
+  "pops": [
+   {
+    "pop": "POP-03",
+    "passos": [
+     1,
+     8
+    ]
+   }
+  ],
+  "dimensoes": [
+   "06",
+   "10",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html",
+    "rotulo": "Ministério da Justiça, Biblioteca Digital: Resolução CD/ANPD nº 15/2024 (texto integral)"
+   },
+   {
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aprova-o-regulamento-de-comunicacao-de-incidente-de-seguranca",
+    "rotulo": "ANPD, ANPD aprova o Regulamento de Comunicação de Incidente de Segurança"
+   },
+   {
+    "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+    "rotulo": "ANPD, Comunicação de Incidente de Segurança"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Lidos na cópia do MJ os arts. 6º, 9º (caput e §3º, três meses) e 10 (cinco anos, oito campos mínimos, §2º órgãos públicos). Notícia da ANPD de 26/04/2024 confirma a guarda por cinco anos; página de incidentes confirma três dias úteis.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L3",
+  "rotulo": "evite",
+  "titulo": "Rite Aid, 2021: agendamento de vacina inacessível a leitor de tela e teclado",
+  "ano": 2021,
+  "confianca": "A",
+  "resumo_intro": "Uma revisão de conformidade do Departamento de Justiça dos EUA (DOJ), com base no ADA, concluiu que partes do portal de agendamento da vacina contra a COVID-19 da Rite Aid não eram plenamente acessíveis. Foi um de cinco acordos semelhantes do DOJ, com Rite Aid, Hy-Vee, Kroger, Meijer e CVS.",
+  "resumo_itens": [
+   "Imagens, botões, links, títulos e campos de formulário sem rótulo ou com texto alternativo incorreto.",
+   "Janelas e mensagens de erro não anunciadas ao leitor de tela, e tabelas sem cabeçalho.",
+   "Botões que não podiam ser acionados pelo teclado, e textos e links com baixo contraste."
+  ],
+  "correcao_titulo": "O que o acordo exigiu",
+  "correcao_intro": "O acordo com o DOJ foi assinado em novembro de 2021 e vale por 30 meses.",
+  "correcao_itens": [
+   "Conteúdo de vacinação em conformidade com a WCAG 2.1, níveis A e AA, em até 30 dias.",
+   "Ferramenta de teste automatizado como parte rotineira do desenvolvimento e do controle de qualidade, com correção em até 15 dias, ou 10 dias para barreira que impeça agendar.",
+   "Conteúdo novo com barreira crítica só é publicado depois da correção.",
+   "Auditoria manual por consultoria, com testes feitos por pessoas cegas, com baixa visão ou com dificuldade de usar mouse, além de treinamento anual da equipe e canal de retorno para os usuários."
+  ],
+  "licao": "Coloque a verificação de acessibilidade no pipeline e bloqueie a publicação de fluxo crítico com barreira conhecida.",
+  "pops": [
+   {
+    "pop": "POP-04",
+    "passos": [
+     4,
+     5
+    ]
+   },
+   {
+    "pop": "POP-05",
+    "passos": [
+     2
+    ]
+   }
+  ],
+  "dimensoes": [
+   "03",
+   "04"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://archive.ada.gov/rite_aid_sa.pdf",
+    "rotulo": "DOJ, acordo com a Rite Aid sob o ADA (PDF)"
+   },
+   {
+    "url": "https://archive.ada.gov/fact_sheet_vaccine_website_enforcement.pdf",
+    "rotulo": "DOJ, Fact Sheet: Accessibility of COVID-19 Vaccine Websites and the ADA (PDF)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "PDF do acordo extraído: parágrafos 4 (barreiras), 13.a (WCAG 2.1 A e AA em 30 dias), 15.a e 15.c (15/10 dias, não publicar com barreira crítica), 16.a (testes com usuários cegos, baixa visão, dificuldade com mouse), 14, 17 (treinamento anual), 21 (30 meses); assinaturas 27/10/2021 e 01/11/2021. Ficha do DOJ lista os cinco acordos.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L3",
+  "rotulo": "evite",
+  "titulo": "Domino's, 2019: site e aplicativo sem suporte a leitor de tela",
+  "ano": 2019,
+  "confianca": "A",
+  "resumo_intro": "Um usuário cego que navega com leitor de tela processou a Domino's, alegando que não conseguiu, em pelo menos duas ocasiões, pedir uma pizza personalizada pelo site e pelo aplicativo. A primeira instância extinguiu a ação.",
+  "resumo_itens": [
+   "Em janeiro de 2019, o Tribunal de Apelações do Nono Circuito dos EUA reformou a decisão e devolveu o caso à primeira instância.",
+   "O tribunal entendeu que o ADA se aplica ao site e ao aplicativo, porque eles ligam o cliente aos bens e serviços dos restaurantes físicos.",
+   "Para o tribunal, a falta de regulamento específico do DOJ não eliminava o dever legal, e uma ordem de conformidade com a WCAG 2.0 seria um remédio possível.",
+   "Em outubro de 2019, a Suprema Corte dos EUA negou o pedido de revisão apresentado pela Domino's."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Trate acessibilidade como requisito do produto desde a especificação, com critério de aceite verificável, como a WCAG.",
+  "pops": [],
+  "dimensoes": [
+   "01",
+   "03"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf",
+    "rotulo": "US Court of Appeals for the Ninth Circuit, Robles v. Domino's Pizza (17-55504)"
+   },
+   {
+    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/18-1539.html",
+    "rotulo": "Suprema Corte dos EUA, processo 18-1539, Domino's Pizza v. Robles"
+   }
+  ],
+  "local": "framework-maturidade",
+  "pendencia": "",
+  "verificacao": "PDF da decisão extraído: resumo do tribunal (ADA aplicável, WCAG 2.0 como remédio possível, falta de regulamento do DOJ não elimina o dever) e seção I (leitor de tela, duas tentativas, ação de setembro de 2016); decisão de 15/01/2019. Página da Suprema Corte: petição negada em 07/10/2019.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L8",
+  "rotulo": "faca",
+  "titulo": "Banco Central do Brasil, 2024: segurança do Pix por dispositivo cadastrado e gestão de risco de fraude",
+  "ano": 2024,
+  "confianca": "A",
+  "resumo_intro": "A Resolução BCB nº 403, de 22/7/2024, alterou o regulamento do Pix e reforçou os mecanismos mínimos de segurança exigidos dos participantes.",
+  "resumo_itens": [
+   "Solução de gerenciamento de risco de fraude que use as informações de segurança do DICT para identificar transações atípicas e, conforme o caso, alongar o tempo de autorização, rejeitar a transação ou bloquear recursos de forma cautelar.",
+   "Base de informações de segurança dos clientes atualizada ao menos a cada seis meses por consulta ao DICT, e documentação da solução de risco à disposição do Banco Central.",
+   "Iniciação de Pix por pessoa natural só em dispositivo de acesso cadastrado; em dispositivo nunca usado para Pix, o valor fica limitado ao definido pelo Banco Central. Essas regras produzem efeitos desde 1/11/2024.",
+   "Informações sobre cuidados contra fraude disponíveis no próprio canal em que o Pix é iniciado."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Documente o modelo de risco, deixe-o auditável e limite o que um acesso ainda sem confiança estabelecida pode fazer.",
+  "pops": [],
+  "dimensoes": [
+   "05",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=403",
+    "rotulo": "Banco Central do Brasil, Resolução BCB nº 403, de 22/7/2024"
+   }
+  ],
+  "local": "framework-maturidade",
+  "pendencia": "Os valores-limite para dispositivo não cadastrado ficam em documento específico do Banco Central, que ainda não foi conferido; por isso o card não cita valores.",
+  "verificacao": "Texto lido pelo serviço de normativos do próprio site do BCB (api/conteudo/app/normativos/exibenormativo, Resolução BCB 403): art. 89 §§1º a 9º do regulamento (risco de fraude com DICT, base semestral, documentação ao BCB, dispositivo cadastrado) e art. 4º (efeitos em 01/11/2024). DOU de 23/7/2024. A página pública responde 200.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L8",
+  "rotulo": "evite-faca",
+  "titulo": "Banco Central do Brasil, 2025: MED 2.0 rastreia recursos além da primeira conta",
+  "ano": 2025,
+  "confianca": "A",
+  "resumo_intro": "O Mecanismo Especial de Devolução (MED), em vigor desde novembro de 2021, bloqueia e devolve recursos de Pix com fundada suspeita de fraude ou falha operacional, e registra a marcação de fraude no DICT para todos os participantes.",
+  "resumo_itens": [
+   "Até junho de 2025, o MED viabilizou a devolução de cerca de R$ 1,4 bilhão.",
+   "O monitoramento da efetividade feito pelo Banco Central mostrou que o mecanismo alcançava só a primeira conta recebedora, enquanto os fraudadores pulverizavam rapidamente os recursos por outras contas."
+  ],
+  "correcao_titulo": "O que foi corrigido",
+  "correcao_intro": "O Voto 105/2025-BCB, de 27/8/2025, propôs a mudança no regulamento do Pix.",
+  "correcao_itens": [
+   "Nova funcionalidade de recuperação de valores no DICT, que rastreia transações suspeitas, bloqueia saldos nas contas receptoras e devolve os recursos à vítima.",
+   "Adoção facultativa a partir de 23/11/2025 e obrigatória a partir de 2/2/2026 para provedores de conta transacional e liquidantes especiais.",
+   "Grupo de segurança do Fórum Pix na definição de parâmetros, com indicadores acompanhados após a implantação para avaliar a efetividade."
+  ],
+  "licao": "Meça a efetividade de cada mecanismo em produção e ajuste o desenho quando os dados mostrarem onde ele deixa de alcançar o problema.",
+  "pops": [
+   {
+    "pop": "POP-06",
+    "passos": [
+     5,
+     6
+    ]
+   },
+   {
+    "pop": "POP-05",
+    "passos": [
+     5
+    ]
+   }
+  ],
+  "dimensoes": [
+   "05",
+   "09",
+   "10"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://normativos.bcb.gov.br/Votos/BCB/2025105/Voto_do_BC_105_2025.pdf",
+    "rotulo": "Banco Central do Brasil, Voto 105/2025-BCB (MED e chaves Pix)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "A resolução resultante do voto ainda não foi conferida; o card se apoia no voto aprovado.",
+  "verificacao": "PDF do voto extraído: itens 1 a 4 (MED desde nov/2021, R$ 1,4 bi até jun/2025, pulverização, recuperação de valores no DICT), 6 (GE-Seg, indicadores) e 9 (facultativo 23/11/2025, obrigatório 02/02/2026).",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L8",
+  "rotulo": "faca",
+  "titulo": "Governo Digital, 2016: acessibilidade exigida e verificada na contratação de desenvolvimento web",
+  "ano": 2016,
+  "confianca": "A",
+  "resumo_intro": "A cartilha do Departamento de Governo Digital orienta quem contrata e recebe produtos web a exigir o Modelo de Acessibilidade em Governo Eletrônico (eMAG) desde o termo de referência.",
+  "resumo_itens": [
+   "Índice de maturidade em três níveis: acessibilidade como requisito contratual, homologação com validação automática e homologação com validação humana.",
+   "O fornecedor entrega o relatório da ferramenta automática definida em contrato, e o fiscal confere o resultado na mesma ferramenta.",
+   "Os itens que exigem avaliação humana são conferidos por amostra que o fornecedor não conhece antes; achada uma falha, a verificação se estende a outras páginas.",
+   "O descumprimento do eMAG entra na tabela de desconformidades com severidade alta, com sanção prevista no termo de referência."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Torne a acessibilidade critério de aceite, com verificação automática no recebimento e amostra humana para o que a ferramenta não alcança.",
+  "pops": [
+   {
+    "pop": "POP-04",
+    "passos": [
+     4,
+     5,
+     8
+    ]
+   }
+  ],
+  "dimensoes": [
+   "03",
+   "04",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [],
+  "fontes": [
+   {
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/Cartilhaversao1.0.pdf",
+    "rotulo": "Governo Digital, Boas Práticas para Acessibilidade Digital na Contratação de Desenvolvimento WEB (v1.0, 2016)"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "A cartilha é de 2016 e cita a IN SLTI nº 4/2014 e o eMAG 3.1, baseado na WCAG 2.0; falta conferir se há versão mais recente.",
+  "verificacao": "PDF extraído: seção 5 (níveis 0 a 3 do índice de maturidade), 6 (termo de referência, desconformidade de severidade alta, sanção), 7 (relatório automático conferido pelo fiscal) e 8 (amostra desconhecida pela contratada, ampliação após falha). Datada de abril de 2016, versão 1.0.",
+  "ressalva": "",
+  "lote": "B"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Vercel: implantação de prévia e Instant Rollback",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "Cada push em branch diferente da de produção, cada pull request e cada implantação pela CLI sem --prod geram uma implantação de prévia em URL própria, com as variáveis do ambiente Preview, sem afetar o site em produção.",
+   "Com a atribuição automática de domínios de produção desligada, a implantação da branch de produção espera a promoção manual; a equipe confere a versão pela URL gerada antes de ela receber tráfego.",
+   "O Instant Rollback aponta de imediato os domínios de produção para uma implantação anterior que já esteve em produção, sem novo build; depois disso, novos pushes deixam de ir ao ar sozinhos até que alguém promova outra implantação.",
+   "A reversão não atualiza as variáveis de ambiente alteradas depois da implantação restaurada, e a tela de confirmação lembra que APIs externas, bancos de dados e CMS podem ter mudado entre as versões."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Antes de implantar (POP-05, passo 4), confira a versão numa prévia ou numa implantação de produção ainda não promovida e deixe identificada a implantação anterior para a qual o Instant Rollback vai voltar no passo 6.",
+  "pops": [
+   {
+    "pop": "POP-05",
+    "passos": [
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "pop": "POP-04",
+    "passos": [
+     5
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08",
+   "07"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Vercel"
+  ],
+  "fontes": [
+   {
+    "url": "https://vercel.com/docs/instant-rollback",
+    "rotulo": "Vercel, documentação: Performing an Instant Rollback on a Deployment"
+   },
+   {
+    "url": "https://vercel.com/docs/deployments/environments",
+    "rotulo": "Vercel, documentação: Environments"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscadas em 01/12/2026: instant-rollback (reversão instantânea, desligamento da atribuição automática após reversão, variáveis não atualizadas, elegibilidade por plano) e deployments/environments (prévia por branch, PR e CLI sem --prod; produção preparada sem promoção automática).",
+  "ressalva": "",
+  "lote": "C"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Netlify: Deploy Previews, reversão e deploy travado",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "Ao abrir um pull request ou merge request no repositório conectado, a Netlify gera um Deploy Preview em URL própria (prefixo deploy-preview e número do pedido) e publica o status no próprio pedido, para revisão antes de ir ao ar.",
+   "Os deploys são atômicos: nada aparece na URL pública antes de todos os arquivos estarem carregados, e cada deploy bem-sucedido ganha um permalink cujo conteúdo não muda.",
+   "Para reverter, publica-se um deploy anterior da lista como versão de produção; a operação não dispara novo build e é instantânea.",
+   "O deploy travado (Lock to stop auto publishing) fixa o site no deploy publicado; os novos continuam sendo construídos e ficam prontos, mas só vão ao ar quando alguém destravar ou publicar um deles."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Revise a mudança no Deploy Preview do pull request (POP-02, passo 5) e, depois de uma reversão em produção (POP-05, passo 6), trave o deploy publicado para que o próximo push com publicação automática não sobrescreva a versão restaurada.",
+  "pops": [
+   {
+    "pop": "POP-05",
+    "passos": [
+     4,
+     6
+    ]
+   },
+   {
+    "pop": "POP-02",
+    "passos": [
+     5
+    ]
+   }
+  ],
+  "dimensoes": [
+   "08",
+   "07"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Netlify"
+  ],
+  "fontes": [
+   {
+    "url": "https://docs.netlify.com/deploy/deploy-types/deploy-previews/",
+    "rotulo": "Netlify, documentação: Deploy Previews"
+   },
+   {
+    "url": "https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/",
+    "rotulo": "Netlify, documentação: Manage deploys"
+   },
+   {
+    "url": "https://docs.netlify.com/deploy/deploy-overview/",
+    "rotulo": "Netlify, documentação: Deploy overview"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscadas em 01/12/2026: deploy-previews (geração por PR/MR, URL deploy-preview-N, status no pedido), manage-deploys-overview (rollback instantâneo sem novo deploy; aviso de que deploys Git com auto publishing sobrescrevem a reversão; locked deploys) e deploy-overview (deploys atômicos, permalink imutável).",
+  "ressalva": "",
+  "lote": "C"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Terraform: plano antes do apply e travamento do estado",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "O terraform plan cria um plano de execução que mostra as mudanças previstas na infraestrutura sem executá-las, o que permite conferir e submeter a proposta à revisão.",
+   "O plano pode ser salvo em arquivo com -out e depois passado ao terraform apply, que executa as mudanças desse plano; a documentação alerta que esse arquivo pode conter dados sensíveis em texto claro.",
+   "A opção -detailed-exitcode devolve 0 quando não há mudanças, 1 em erro e 2 quando há mudanças, o que permite ao pipeline detectar alteração pendente.",
+   "Nos backends que suportam, o Terraform trava o estado em toda operação que possa escrevê-lo e interrompe a operação se não conseguir o travamento; o force-unlock serve só para liberar a própria trava quando a liberação automática falhou."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Ao provisionar por código (POP-01, passo 4), gere e salve o plano, anexe-o à avaliação de impacto (POP-03, passo 3) e aplique esse mesmo arquivo pelo pipeline, num backend com travamento de estado ativo.",
+  "pops": [
+   {
+    "pop": "POP-01",
+    "passos": [
+     4
+    ]
+   },
+   {
+    "pop": "POP-03",
+    "passos": [
+     3,
+     6
+    ]
+   }
+  ],
+  "dimensoes": [
+   "07",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Terraform"
+  ],
+  "fontes": [
+   {
+    "url": "https://developer.hashicorp.com/terraform/cli/commands/plan",
+    "rotulo": "HashiCorp, documentação do Terraform: Command: plan"
+   },
+   {
+    "url": "https://developer.hashicorp.com/terraform/language/state/locking",
+    "rotulo": "HashiCorp, documentação do Terraform: State locking"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscadas em 01/12/2026: cli/commands/plan (plano sem executar, -out passado depois ao apply, aviso de dados sensíveis, -detailed-exitcode 0/1/2) e language/state/locking (trava automática, falha interrompe, nem todo backend suporta, force-unlock só para a própria trava).",
+  "ressalva": "",
+  "lote": "C"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Azure DevOps: políticas de branch no pull request",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "Numa branch com políticas obrigatórias, toda mudança passa por pull request, e a branch não pode ser excluída.",
+   "A política de número mínimo de revisores impede concluir o pull request sem as aprovações exigidas; pode-se impedir que o voto do autor conte para o mínimo e zerar os votos quando a branch de origem recebe novos commits.",
+   "A validação de build enfileira um build a cada pull request ou novo push e usa o resultado para liberar ou bloquear a conclusão.",
+   "Outras políticas exigem itens de trabalho vinculados, todos os comentários resolvidos e revisores incluídos automaticamente conforme os arquivos alterados."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Configure na branch principal revisores mínimos sem autoaprovação, reinício dos votos a cada push, build de validação obrigatório e item de trabalho vinculado, para que a revisão (POP-02, passos 5 e 6) e o registro da mudança (POP-03, passo 1) sejam exigidos antes de integrar.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "pop": "POP-03",
+    "passos": [
+     1
+    ]
+   }
+  ],
+  "dimensoes": [
+   "04",
+   "12"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Azure DevOps"
+  ],
+  "fontes": [
+   {
+    "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies",
+    "rotulo": "Microsoft Learn, documentação do Azure DevOps: Set and manage branch policies"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscada em 01/12/2026 (página atualizada em 09/11/2026): mudanças só por PR e branch não excluível com políticas obrigatórias; mínimo de revisores, voto do autor opcional, reset de votos no push; linked work items; comment resolution; build validation; revisores automáticos por caminho.",
+  "ressalva": "",
+  "lote": "C"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Codex CLI: sandbox e política de aprovação",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "Localmente, o Codex roda num sandbox imposto pelo sistema operacional, que em geral limita o agente à pasta de trabalho atual; por padrão, o acesso à rede fica desligado.",
+   "No modo workspace-write, o agente lê, edita e executa comandos dentro da pasta de trabalho e pede aprovação para editar fora dela ou para rodar comandos que precisem de rede; o modo read-only, acionado por /permissions, permite conversar e planejar sem alterar arquivos.",
+   "Sandbox e aprovação são escolhidos juntos na linha de comando, como em --sandbox read-only --ask-for-approval on-request.",
+   "O modo danger-full-access, ou a opção --dangerously-bypass-approvals-and-sandbox, remove as restrições do sandbox, e --ask-for-approval never desliga os pedidos de aprovação; a documentação recomenda cautela antes de usar o acesso total."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Ao implementar com o agente (POP-02, passo 2), mantenha o sandbox restrito à pasta de trabalho, a rede desligada e a aprovação ativa, e registre como exceção aprovada qualquer uso de danger-full-access ou de --ask-for-approval never.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     2,
+     3
+    ]
+   }
+  ],
+  "dimensoes": [
+   "11",
+   "05"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Codex CLI"
+  ],
+  "fontes": [
+   {
+    "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+    "rotulo": "OpenAI, documentação do Codex: Agent approvals & security"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscada em 01/12/2026: developers.openai.com/codex/security redireciona (308) para learn.chatgpt.com/docs/security (Codex Security, scanner), que remete à página Agent approvals & security em learn.chatgpt.com/docs/agent-approvals-security; nela: sandbox do SO, rede desligada por padrão, workspace-write, read-only via /permissions, danger-full-access com cautela, -a never, flags combinadas.",
+  "ressalva": "",
+  "lote": "C"
+ },
+ {
+  "lacuna": "L6",
+  "rotulo": "faca",
+  "titulo": "Antigravity: permissões do agente e sandbox de terminal",
+  "ano": null,
+  "confianca": "A",
+  "resumo_intro": "",
+  "resumo_itens": [
+   "Um mecanismo único de permissões classifica cada ação do agente em três níveis: permitir sem perguntar, pedir aprovação explícita antes de prosseguir ou bloquear de imediato; em conflito entre regras, prevalece a ordem negar, perguntar, permitir.",
+   "Os comandos de terminal rodam num sandbox isolado, com acesso restrito à pasta de trabalho e às pastas temporárias; no preset padrão, rodam sem pedido dentro do sandbox e exigem aprovação para rodar fora dele.",
+   "Regras explícitas prevalecem sobre os padrões, e negar a leitura de um caminho bloqueia também a escrita nele; os caminhos e domínios liberados alimentam as listas de acesso a arquivos e a política de rede de saída do sandbox.",
+   "O preset Request Review, o mais restritivo, pede aprovação para todo comando de terminal e é indicado quando o sandbox de terminal não estiver disponível."
+  ],
+  "correcao_titulo": "",
+  "correcao_intro": "",
+  "correcao_itens": [],
+  "licao": "Ao implementar com o agente (POP-02, passo 2), declare regras de negação para segredos e caminhos sensíveis, mantenha os comandos no sandbox e use o preset Request Review onde o sandbox não estiver disponível.",
+  "pops": [
+   {
+    "pop": "POP-02",
+    "passos": [
+     2
+    ]
+   }
+  ],
+  "dimensoes": [
+   "11",
+   "05"
+  ],
+  "outros_lugares": [],
+  "ferramentas": [
+   "Antigravity"
+  ],
+  "fontes": [
+   {
+    "url": "https://antigravity.google/docs/permissions",
+    "rotulo": "Google Antigravity, documentação: Permissions"
+   }
+  ],
+  "local": "procedimentos",
+  "pendencia": "",
+  "verificacao": "Buscadas em 01/12/2026: antigravity.google/docs/getting-started (lista as páginas de permissões, sandbox e revisão) e antigravity.google/docs/permissions (Ask/Allow/Deny, precedência Deny > Ask > Allow, sandbox restrito à pasta de trabalho e temporárias, regras explícitas prevalecem, negar leitura bloqueia escrita, preset Request Review).",
+  "ressalva": "",
+  "lote": "C"
+ }
+]
